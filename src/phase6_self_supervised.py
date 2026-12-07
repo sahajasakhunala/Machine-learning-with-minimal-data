@@ -53,8 +53,8 @@ def pretrain_rotation_encoder(
     device: torch.device,
     epochs: int = PRETEXT_EPOCHS,
     seed: int = 42,
-) -> Dict[str, torch.Tensor]:
-    """Pretrain SmallCNN.features on 4-way rotation prediction (0/90/180/270) using unlabeled pool only."""
+) -> Tuple[Dict[str, torch.Tensor], Dict[str, object]]:
+    """Pretrain SmallCNN.features on 4-way rotation prediction using unlabeled pool only (9k train / 1k val)."""
     set_global_seed(seed)
     backbone = SmallCNN(num_classes=NUM_CLASSES, base_channels=32, dropout=0.0).to(device)
     rot_head = nn.Linear(128, 4).to(device)
@@ -68,9 +68,18 @@ def pretrain_rotation_encoder(
     criterion = nn.CrossEntropyLoss()
 
     x_unlabeled = unlabeled_ds.tensors[0]  # labels are -1 and never used
-    loader = DataLoader(TensorDataset(x_unlabeled), batch_size=PRETEXT_BATCH_SIZE, shuffle=True, num_workers=0)
+    perm = torch.randperm(len(x_unlabeled), generator=torch.Generator().manual_seed(seed))
+    x_pre_train = x_unlabeled[perm[:9000]]
+    x_pre_val = x_unlabeled[perm[9000:]]
+
+    loader = DataLoader(TensorDataset(x_pre_train), batch_size=PRETEXT_BATCH_SIZE, shuffle=True, num_workers=0)
+    val_loader = DataLoader(TensorDataset(x_pre_val), batch_size=256, shuffle=False, num_workers=0)
 
     t0 = time.perf_counter()
+    pretext_steps = 0
+    final_train_loss, final_train_acc = 0.0, 0.0
+    final_val_loss, final_val_acc = 0.0, 0.0
+
     for epoch in range(1, epochs + 1):
         backbone.train()
         rot_head.train()
@@ -79,7 +88,6 @@ def pretrain_rotation_encoder(
         total = 0
         for (xb,) in loader:
             xb = xb.to(device)
-            # Create all 4 rotations per image in batch for clean balanced pretext supervision
             x_rot = torch.cat(
                 [xb, torch.rot90(xb, 1, [2, 3]), torch.rot90(xb, 2, [2, 3]), torch.rot90(xb, 3, [2, 3])],
                 dim=0,
@@ -94,17 +102,56 @@ def pretrain_rotation_encoder(
             loss = criterion(logits, y_rot)
             loss.backward()
             optimizer.step()
+            pretext_steps += 1
             total_loss += float(loss.item()) * len(y_rot)
             correct += int((logits.argmax(dim=1) == y_rot).sum().item())
             total += len(y_rot)
         scheduler.step()
+        final_train_loss = total_loss / total
+        final_train_acc = correct / total
+
         if epoch % 10 == 0 or epoch == epochs:
+            backbone.eval()
+            rot_head.eval()
+            v_loss, v_corr, v_tot = 0.0, 0, 0
+            with torch.no_grad():
+                for (xb,) in val_loader:
+                    xb = xb.to(device)
+                    x_rot = torch.cat(
+                        [xb, torch.rot90(xb, 1, [2, 3]), torch.rot90(xb, 2, [2, 3]), torch.rot90(xb, 3, [2, 3])],
+                        dim=0,
+                    )
+                    y_rot = torch.cat(
+                        [torch.full((len(xb),), r, dtype=torch.long, device=device) for r in range(4)],
+                        dim=0,
+                    )
+                    logits = rot_head(backbone.features(x_rot).flatten(1))
+                    v_loss += float(criterion(logits, y_rot).item()) * len(y_rot)
+                    v_corr += int((logits.argmax(dim=1) == y_rot).sum().item())
+                    v_tot += len(y_rot)
+            final_val_loss = v_loss / v_tot
+            final_val_acc = v_corr / v_tot
             print(
-                f"  [Pretext RotNet epoch {epoch:>2}/{epochs}] loss={total_loss/total:.4f}, rot_acc={correct/total:.3f}",
+                f"  [Pretext RotNet epoch {epoch:>2}/{epochs}] "
+                f"train_loss={final_train_loss:.4f} (acc={final_train_acc:.3f}) | "
+                f"unlabeled_val_loss={final_val_loss:.4f} (acc={final_val_acc:.3f})",
                 flush=True,
             )
-    print(f"Pretext pretraining finished in {time.perf_counter() - t0:.1f}s", flush=True)
-    return copy.deepcopy(backbone.features.state_dict())
+    elapsed = time.perf_counter() - t0
+    pretext_info = {
+        "pretext_task": "4-way rotation (0/90/180/270)",
+        "unlabeled_train_size": len(x_pre_train),
+        "unlabeled_val_size": len(x_pre_val),
+        "epochs": epochs,
+        "pretext_steps": pretext_steps,
+        "final_train_loss": round(final_train_loss, 4),
+        "final_train_rot_acc": round(final_train_acc, 4),
+        "final_unlabeled_val_loss": round(final_val_loss, 4),
+        "final_unlabeled_val_rot_acc": round(final_val_acc, 4),
+        "pretrain_time_sec": round(elapsed, 2),
+    }
+    print(f"Pretext pretraining finished in {elapsed:.1f}s ({pretext_steps} steps)", flush=True)
+    return copy.deepcopy(backbone.features.state_dict()), pretext_info
 
 
 @torch.no_grad()
@@ -190,6 +237,15 @@ def run_ssl_finetune_single(
         [{"params": model.features.parameters(), "lr": 3e-4}, {"params": model.classifier.parameters(), "lr": 1e-3}],
         weight_decay=1e-4,
     )
+    warmup_steps = 100
+
+    def _lr_lambda(step_idx: int) -> float:
+        if step_idx < warmup_steps:
+            return float(step_idx + 1) / float(warmup_steps)
+        progress = float(step_idx - warmup_steps) / float(max(1, FIXED_STEPS - warmup_steps))
+        return 0.5 * (1.0 + float(np.cos(np.pi * progress)))
+
+    scheduler = torch.optim.lr_scheduler.LambdaLR(optimizer, lr_lambda=_lr_lambda)
     criterion = nn.CrossEntropyLoss()
 
     x_dev = train_ds.tensors[0].to(device)
@@ -205,6 +261,7 @@ def run_ssl_finetune_single(
         loss = criterion(model(x_dev[idx]), y_dev[idx])
         loss.backward()
         optimizer.step()
+        scheduler.step()
     elapsed = time.perf_counter() - t0
 
     val_acc, _ = _eval_model(model, val_loader, device)
@@ -273,13 +330,16 @@ def run_phase6(resume: bool = True) -> pd.DataFrame:
 
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     encoder_path = RESULTS_DIR / "phase6_rotnet_encoder.pt"
-    if resume and encoder_path.exists():
+    pretext_log_path = RESULTS_DIR / "phase6_pretext_log.json"
+    if resume and encoder_path.exists() and pretext_log_path.exists():
         features_state = torch.load(encoder_path, map_location="cpu", weights_only=True)
+        pretext_info = json.loads(pretext_log_path.read_text(encoding="utf-8"))
         print(f"Loaded pretrained RotNet encoder from {encoder_path}", flush=True)
     else:
         unlabeled_ds = make_normalized_tensor_dataset(bundle, bundle.unlabeled_idx, hide_labels=True)
-        features_state = pretrain_rotation_encoder(unlabeled_ds, device=device)
+        features_state, pretext_info = pretrain_rotation_encoder(unlabeled_ds, device=device)
         torch.save(features_state, encoder_path)
+        pretext_log_path.write_text(json.dumps(pretext_info, indent=2), encoding="utf-8")
         print(f"Saved pretrained RotNet encoder to {encoder_path}", flush=True)
 
     pool_ds = make_normalized_tensor_dataset(bundle, bundle.train_pool_idx)
@@ -378,7 +438,13 @@ def run_phase6(resume: bool = True) -> pd.DataFrame:
     for tech in (TECH_SSL_PROBE, TECH_SSL_FINETUNE):
         df_all = upsert_results_csv(df_p6[df_p6["technique"] == tech], tech, RESULTS_CSV)
 
-    summary = {"pretext_task": "4-way rotation", "pretext_epochs": PRETEXT_EPOCHS, "steps": FIXED_STEPS, "variants": {}}
+    summary = {
+        "pretext_info": pretext_info,
+        "compute_budget_note": f"{pretext_info['pretext_steps']} unlabeled pretext steps + {FIXED_STEPS} downstream steps vs. {FIXED_STEPS} scratch steps (Phase 2)",
+        "steps": FIXED_STEPS,
+        "checkpoint_policy": "final_step",
+        "variants": {},
+    }
     for tech in (TECH_SSL_PROBE, TECH_SSL_FINETUNE):
         sub_t = df_p6[df_p6["technique"] == tech]
         rungs_out = {}

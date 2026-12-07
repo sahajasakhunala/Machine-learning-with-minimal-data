@@ -1,4 +1,4 @@
-"""Tests for Phase 6 (Self-Supervised RotNet probe & fine-tuning)."""
+"""Tests for Phase 6 (Self-Supervised RotNet disjointness, probe & fine-tuning)."""
 
 from __future__ import annotations
 
@@ -7,6 +7,19 @@ import json
 import pandas as pd
 
 from src.config import DEFAULT_SEEDS, FIGURES_DIR, N_LADDER, RESULTS_CSV, RESULTS_DIR
+from src.data_pipeline import build_and_save_splits
+
+
+def test_phase6_pretraining_indices_disjoint_from_labeled_splits():
+    bundle = build_and_save_splits()
+    unlabeled = set(bundle.unlabeled_idx.tolist())
+    labeled_all = (
+        set(bundle.train_pool_idx.tolist())
+        | set(bundle.val_idx.tolist())
+        | set(bundle.test_idx.tolist())
+    )
+    assert len(unlabeled) == 10000
+    assert unlabeled.isdisjoint(labeled_all), "Unlabeled pretraining pool overlaps labeled splits!"
 
 
 def test_phase6_outputs_and_protocol():
@@ -24,4 +37,7 @@ def test_phase6_outputs_and_protocol():
 
     p6_summary = json.loads((RESULTS_DIR / "phase6_summary.json").read_text(encoding="utf-8"))
     assert set(p6_summary["variants"].keys()) == {"phase6_ssl_probe", "phase6_ssl_finetune"}
+    assert "pretext_info" in p6_summary
+    assert "compute_budget_note" in p6_summary
+    assert (RESULTS_DIR / "batch5_paired_analysis.json").exists()
     assert (FIGURES_DIR / "phase6_ssl_curve.png").exists()

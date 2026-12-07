@@ -1,0 +1,410 @@
+{
+  "splits_sha256": "bdf4060927cb27facb5de4bad4477d10727e8b8a281056819f5f0c3866c0c133",
+  "comparisons": {
+    "phase5_finetune__vs__phase5_linear_probe": {
+      "description": "Recipe comparison: fine-tune (128, light_aug) vs. frozen probe (224, no_aug)",
+      "rungs": [
+        {
+          "n": "1",
+          "mean_diff": 0.0,
+          "std_diff": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)"
+        },
+        {
+          "n": "2",
+          "mean_diff": -0.0396,
+          "std_diff": 0.0521,
+          "ci_95": [
+            -0.1043,
+            0.0251
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.0285,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)"
+        },
+        {
+          "n": "5",
+          "mean_diff": -0.1048,
+          "std_diff": 0.0144,
+          "ci_95": [
+            -0.1227,
+            -0.0869
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.1073,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase5_finetune"
+        },
+        {
+          "n": "10",
+          "mean_diff": -0.0798,
+          "std_diff": 0.0252,
+          "ci_95": [
+            -0.1111,
+            -0.0486
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.0795,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase5_finetune"
+        },
+        {
+          "n": "20",
+          "mean_diff": -0.0536,
+          "std_diff": 0.0181,
+          "ci_95": [
+            -0.0761,
+            -0.0311
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.0488,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase5_finetune"
+        },
+        {
+          "n": "50",
+          "mean_diff": -0.0164,
+          "std_diff": 0.0156,
+          "ci_95": [
+            -0.0357,
+            0.0029
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.0149,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)"
+        },
+        {
+          "n": "100",
+          "mean_diff": 0.0065,
+          "std_diff": 0.0157,
+          "ci_95": [
+            -0.013,
+            0.026
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0041,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)"
+        },
+        {
+          "n": "200",
+          "mean_diff": -0.0216,
+          "std_diff": 0.0469,
+          "ci_95": [
+            -0.0798,
+            0.0367
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.036,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)"
+        },
+        {
+          "n": "500",
+          "mean_diff": -0.0068,
+          "std_diff": 0.0224,
+          "ci_95": [
+            -0.0347,
+            0.021
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.0122,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)"
+        },
+        {
+          "n": "full",
+          "mean_diff": 0.0396,
+          "std_diff": 0.0026,
+          "ci_95": [
+            0.0364,
+            0.0429
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0408,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_finetune > phase5_linear_probe"
+        }
+      ]
+    },
+    "phase5_linear_probe__vs__phase2_baseline": {
+      "description": "Combined transfer probe recipe (ResNet-18 224) vs. 32x32 scratch control",
+      "rungs": [
+        {
+          "n": "1",
+          "mean_diff": 0.0,
+          "std_diff": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)"
+        },
+        {
+          "n": "2",
+          "mean_diff": 0.062,
+          "std_diff": 0.0587,
+          "ci_95": [
+            -0.0109,
+            0.1349
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0553,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)"
+        },
+        {
+          "n": "5",
+          "mean_diff": 0.2589,
+          "std_diff": 0.1019,
+          "ci_95": [
+            0.1323,
+            0.3854
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.2443,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase2_baseline"
+        },
+        {
+          "n": "10",
+          "mean_diff": 0.3263,
+          "std_diff": 0.0496,
+          "ci_95": [
+            0.2648,
+            0.3879
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.322,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase2_baseline"
+        },
+        {
+          "n": "20",
+          "mean_diff": 0.3211,
+          "std_diff": 0.0621,
+          "ci_95": [
+            0.244,
+            0.3982
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.3194,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase2_baseline"
+        },
+        {
+          "n": "50",
+          "mean_diff": 0.3281,
+          "std_diff": 0.0378,
+          "ci_95": [
+            0.2812,
+            0.375
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.3176,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase2_baseline"
+        },
+        {
+          "n": "100",
+          "mean_diff": 0.2966,
+          "std_diff": 0.0154,
+          "ci_95": [
+            0.2776,
+            0.3157
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.2997,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase2_baseline"
+        },
+        {
+          "n": "200",
+          "mean_diff": 0.286,
+          "std_diff": 0.0128,
+          "ci_95": [
+            0.2702,
+            0.3019
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.2916,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase2_baseline"
+        },
+        {
+          "n": "500",
+          "mean_diff": 0.2574,
+          "std_diff": 0.0189,
+          "ci_95": [
+            0.234,
+            0.2808
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.262,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase2_baseline"
+        },
+        {
+          "n": "full",
+          "mean_diff": 0.1839,
+          "std_diff": 0.038,
+          "ci_95": [
+            0.1367,
+            0.2311
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.1912,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase2_baseline"
+        }
+      ]
+    },
+    "phase5_finetune__vs__phase2_baseline": {
+      "description": "Combined transfer fine-tune recipe (ResNet-18 128, light_aug) vs. 32x32 scratch control",
+      "rungs": [
+        {
+          "n": "1",
+          "mean_diff": 0.0,
+          "std_diff": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)"
+        },
+        {
+          "n": "2",
+          "mean_diff": 0.0224,
+          "std_diff": 0.0184,
+          "ci_95": [
+            -0.0004,
+            0.0453
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0268,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)"
+        },
+        {
+          "n": "5",
+          "mean_diff": 0.1541,
+          "std_diff": 0.0937,
+          "ci_95": [
+            0.0377,
+            0.2705
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.1371,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_finetune > phase2_baseline"
+        },
+        {
+          "n": "10",
+          "mean_diff": 0.2465,
+          "std_diff": 0.0396,
+          "ci_95": [
+            0.1974,
+            0.2956
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.2426,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_finetune > phase2_baseline"
+        },
+        {
+          "n": "20",
+          "mean_diff": 0.2675,
+          "std_diff": 0.051,
+          "ci_95": [
+            0.2043,
+            0.3308
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.2705,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_finetune > phase2_baseline"
+        },
+        {
+          "n": "50",
+          "mean_diff": 0.3117,
+          "std_diff": 0.033,
+          "ci_95": [
+            0.2707,
+            0.3527
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.3027,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_finetune > phase2_baseline"
+        },
+        {
+          "n": "100",
+          "mean_diff": 0.3031,
+          "std_diff": 0.0046,
+          "ci_95": [
+            0.2974,
+            0.3088
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.3039,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_finetune > phase2_baseline"
+        },
+        {
+          "n": "200",
+          "mean_diff": 0.2645,
+          "std_diff": 0.042,
+          "ci_95": [
+            0.2123,
+            0.3166
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.2556,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_finetune > phase2_baseline"
+        },
+        {
+          "n": "500",
+          "mean_diff": 0.2506,
+          "std_diff": 0.0207,
+          "ci_95": [
+            0.2249,
+            0.2763
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.2498,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_finetune > phase2_baseline"
+        },
+        {
+          "n": "full",
+          "mean_diff": 0.2235,
+          "std_diff": 0.0391,
+          "ci_95": [
+            0.175,
+            0.2721
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.232,
+          "mean_steps_a": 2500.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_finetune > phase2_baseline"
+        }
+      ]
+    }
+  }
+}
