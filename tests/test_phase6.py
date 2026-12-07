@@ -1,0 +1,27 @@
+"""Tests for Phase 6 (Self-Supervised RotNet probe & fine-tuning)."""
+
+from __future__ import annotations
+
+import json
+
+import pandas as pd
+
+from src.config import DEFAULT_SEEDS, FIGURES_DIR, N_LADDER, RESULTS_CSV, RESULTS_DIR
+
+
+def test_phase6_outputs_and_protocol():
+    assert RESULTS_CSV.exists()
+    df = pd.read_csv(RESULTS_CSV)
+    expected_rows = len(N_LADDER) * len(DEFAULT_SEEDS)
+
+    for tech in ("phase6_ssl_probe", "phase6_ssl_finetune"):
+        sub = df[df["technique"] == tech]
+        assert len(sub) == expected_rows, f"{tech}: expected {expected_rows} rows, got {len(sub)}"
+        assert (sub["steps"] == 2500).all()
+        notes = sub["notes"].astype(str)
+        assert notes.str.contains("ckpt=final_step").all()
+        assert (sub[sub["n"] == "1"]["test_accuracy"] - 0.20).abs().max() < 1e-9
+
+    p6_summary = json.loads((RESULTS_DIR / "phase6_summary.json").read_text(encoding="utf-8"))
+    assert set(p6_summary["variants"].keys()) == {"phase6_ssl_probe", "phase6_ssl_finetune"}
+    assert (FIGURES_DIR / "phase6_ssl_curve.png").exists()
