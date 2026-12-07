@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 
 import pandas as pd
+import torch
 
 from src.config import DEFAULT_SEEDS, FIGURES_DIR, N_LADDER, RESULTS_CSV, RESULTS_DIR
 from src.data_pipeline import build_and_save_splits
@@ -20,6 +21,14 @@ def test_phase6_pretraining_indices_disjoint_from_labeled_splits():
     )
     assert len(unlabeled) == 10000
     assert unlabeled.isdisjoint(labeled_all), "Unlabeled pretraining pool overlaps labeled splits!"
+
+    # Also verify the 9,000 / 1,000 pretext train/val split stays strictly inside unlabeled_idx and disjoint
+    perm = torch.randperm(len(bundle.unlabeled_idx), generator=torch.Generator().manual_seed(42)).numpy()
+    pre_train = set(bundle.unlabeled_idx[perm[:9000]].tolist())
+    pre_val = set(bundle.unlabeled_idx[perm[9000:]].tolist())
+    assert len(pre_train) == 9000 and len(pre_val) == 1000
+    assert pre_train.isdisjoint(pre_val)
+    assert pre_train.isdisjoint(labeled_all) and pre_val.isdisjoint(labeled_all)
 
 
 def test_phase6_outputs_and_protocol():

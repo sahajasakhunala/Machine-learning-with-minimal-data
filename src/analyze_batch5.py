@@ -43,10 +43,20 @@ def main() -> None:
     report = {
         "splits_sha256": splits_sha,
         "compute_budget_note": p6_summary["compute_budget_note"],
+        "pretraining_seed_caveat": p6_summary["pretraining_seed_caveat"],
+        "falsification_rule": "CI95 entirely < 0 falsifies improvement over scratch; CI95 including 0 is inconclusive at 5 seeds; CI95 entirely > 0 confirms gain.",
         "comparisons": {},
     }
     for a, b, desc in pairs:
         res = paired_comparison(df, a, b)
+        for row in res:
+            ci_lo, ci_hi = row["ci_95"]
+            if ci_hi < 0.0:
+                row["verdict"] = f"falsified ({b} > {a})"
+            elif ci_lo > 0.0:
+                row["verdict"] = f"confirmed gain ({a} > {b})"
+            else:
+                row["verdict"] = "inconclusive at 5 seeds (CI crosses 0)"
         report["comparisons"][f"{a}__vs__{b}"] = {"description": desc, "rungs": res}
         print(f"\n=== Paired Intervals (df=4): {a} - {b} ({desc}) ===")
         for row in res:

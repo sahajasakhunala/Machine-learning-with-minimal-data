@@ -342,6 +342,15 @@ def run_phase6(resume: bool = True) -> pd.DataFrame:
         pretext_log_path.write_text(json.dumps(pretext_info, indent=2), encoding="utf-8")
         print(f"Saved pretrained RotNet encoder to {encoder_path}", flush=True)
 
+    # Precondition: encoder must beat 25% 4-class chance substantially on held-out unlabeled val
+    val_rot_acc = float(pretext_info["final_unlabeled_val_rot_acc"])
+    if val_rot_acc < 0.50:
+        raise RuntimeError(
+            f"Pretext precondition failed: held-out unlabeled rot_acc={val_rot_acc:.3f} < 0.50 "
+            "(near 25% chance). Stopping before downstream runs."
+        )
+    print(f"[Precondition PASSED] Held-out unlabeled rot_acc={val_rot_acc:.3f} >= 0.50", flush=True)
+
     pool_ds = make_normalized_tensor_dataset(bundle, bundle.train_pool_idx)
     val_ds = make_normalized_tensor_dataset(bundle, bundle.val_idx)
     test_ds = make_normalized_tensor_dataset(bundle, bundle.test_idx)
@@ -441,6 +450,7 @@ def run_phase6(resume: bool = True) -> pd.DataFrame:
     summary = {
         "pretext_info": pretext_info,
         "compute_budget_note": f"{pretext_info['pretext_steps']} unlabeled pretext steps + {FIXED_STEPS} downstream steps vs. {FIXED_STEPS} scratch steps (Phase 2)",
+        "pretraining_seed_caveat": "All 5 downstream seeds share 1 pretrained RotNet encoder (seed=42); reported std reflects downstream subset/init variance only and understates total uncertainty.",
         "steps": FIXED_STEPS,
         "checkpoint_policy": "final_step",
         "variants": {},
