@@ -1,0 +1,7 @@
+.venv/
+data/raw/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+colab_bundle.zip
+colab_outputs.zip

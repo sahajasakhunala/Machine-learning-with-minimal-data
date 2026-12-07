@@ -1,0 +1,533 @@
+{
+  "comparisons": {
+    "phase3_regularization__vs__phase2_baseline": [
+      {
+        "n": "1",
+        "mean_diff": 0.0,
+        "std_diff": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0,
+        "mean_steps_a": 800.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "2",
+        "mean_diff": 0.0072,
+        "std_diff": 0.0171,
+        "ci_95": [
+          -0.0141,
+          0.0285
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0098,
+        "mean_steps_a": 760.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "5",
+        "mean_diff": 0.0095,
+        "std_diff": 0.0345,
+        "ci_95": [
+          -0.0334,
+          0.0524
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0167,
+        "mean_steps_a": 1780.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "10",
+        "mean_diff": 0.017,
+        "std_diff": 0.024,
+        "ci_95": [
+          -0.0128,
+          0.0468
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0222,
+        "mean_steps_a": 2080.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "20",
+        "mean_diff": 0.0192,
+        "std_diff": 0.0191,
+        "ci_95": [
+          -0.0045,
+          0.0429
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0174,
+        "mean_steps_a": 2100.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "50",
+        "mean_diff": 0.0096,
+        "std_diff": 0.0069,
+        "ci_95": [
+          0.001,
+          0.0182
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.009,
+        "mean_steps_a": 1900.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "phase3_regularization > phase2_baseline"
+      },
+      {
+        "n": "100",
+        "mean_diff": 0.0006,
+        "std_diff": 0.0121,
+        "ci_95": [
+          -0.0144,
+          0.0156
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0004,
+        "mean_steps_a": 1420.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "200",
+        "mean_diff": -0.0224,
+        "std_diff": 0.0257,
+        "ci_95": [
+          -0.0543,
+          0.0095
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0284,
+        "mean_steps_a": 1320.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "500",
+        "mean_diff": -0.0345,
+        "std_diff": 0.0251,
+        "ci_95": [
+          -0.0656,
+          -0.0034
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0301,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "phase2_baseline > phase3_regularization"
+      },
+      {
+        "n": "full",
+        "mean_diff": -0.0047,
+        "std_diff": 0.0217,
+        "ci_95": [
+          -0.0316,
+          0.0222
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0064,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      }
+    ],
+    "phase4_aug_light__vs__phase3_regularization": [
+      {
+        "n": "1",
+        "mean_diff": 0.0,
+        "std_diff": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0,
+        "mean_steps_a": 1620.0,
+        "mean_steps_b": 800.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "2",
+        "mean_diff": -0.0031,
+        "std_diff": 0.0089,
+        "ci_95": [
+          -0.0142,
+          0.0079
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0021,
+        "mean_steps_a": 700.0,
+        "mean_steps_b": 760.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "5",
+        "mean_diff": 0.0075,
+        "std_diff": 0.0126,
+        "ci_95": [
+          -0.0082,
+          0.0232
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0075,
+        "mean_steps_a": 2100.0,
+        "mean_steps_b": 1780.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "10",
+        "mean_diff": -0.0017,
+        "std_diff": 0.0149,
+        "ci_95": [
+          -0.0202,
+          0.0168
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.001,
+        "mean_steps_a": 2360.0,
+        "mean_steps_b": 2080.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "20",
+        "mean_diff": -0.0106,
+        "std_diff": 0.0282,
+        "ci_95": [
+          -0.0455,
+          0.0244
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0029,
+        "mean_steps_a": 2200.0,
+        "mean_steps_b": 2100.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "50",
+        "mean_diff": -0.0071,
+        "std_diff": 0.0149,
+        "ci_95": [
+          -0.0255,
+          0.0114
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0058,
+        "mean_steps_a": 1640.0,
+        "mean_steps_b": 1900.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "100",
+        "mean_diff": -0.0114,
+        "std_diff": 0.0222,
+        "ci_95": [
+          -0.039,
+          0.0162
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0082,
+        "mean_steps_a": 960.0,
+        "mean_steps_b": 1420.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "200",
+        "mean_diff": 0.0117,
+        "std_diff": 0.0237,
+        "ci_95": [
+          -0.0177,
+          0.0412
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0177,
+        "mean_steps_a": 740.0,
+        "mean_steps_b": 1320.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "500",
+        "mean_diff": 0.0548,
+        "std_diff": 0.0254,
+        "ci_95": [
+          0.0233,
+          0.0863
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0487,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "phase4_aug_light > phase3_regularization"
+      },
+      {
+        "n": "full",
+        "mean_diff": -0.0126,
+        "std_diff": 0.0586,
+        "ci_95": [
+          -0.0853,
+          0.0601
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0132,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      }
+    ],
+    "phase4_aug_strong__vs__phase4_aug_light": [
+      {
+        "n": "1",
+        "mean_diff": 0.0,
+        "std_diff": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0,
+        "mean_steps_a": 920.0,
+        "mean_steps_b": 1620.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "2",
+        "mean_diff": -0.0026,
+        "std_diff": 0.015,
+        "ci_95": [
+          -0.0212,
+          0.0161
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0009,
+        "mean_steps_a": 1240.0,
+        "mean_steps_b": 700.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "5",
+        "mean_diff": -0.0077,
+        "std_diff": 0.0311,
+        "ci_95": [
+          -0.0464,
+          0.0309
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0029,
+        "mean_steps_a": 880.0,
+        "mean_steps_b": 2100.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "10",
+        "mean_diff": 0.0117,
+        "std_diff": 0.0038,
+        "ci_95": [
+          0.007,
+          0.0164
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0121,
+        "mean_steps_a": 1300.0,
+        "mean_steps_b": 2360.0,
+        "verdict": "phase4_aug_strong > phase4_aug_light"
+      },
+      {
+        "n": "20",
+        "mean_diff": 0.0066,
+        "std_diff": 0.042,
+        "ci_95": [
+          -0.0455,
+          0.0587
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0117,
+        "mean_steps_a": 1380.0,
+        "mean_steps_b": 2200.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "50",
+        "mean_diff": -0.0027,
+        "std_diff": 0.0287,
+        "ci_95": [
+          -0.0384,
+          0.0329
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0038,
+        "mean_steps_a": 980.0,
+        "mean_steps_b": 1640.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "100",
+        "mean_diff": 0.0108,
+        "std_diff": 0.026,
+        "ci_95": [
+          -0.0215,
+          0.043
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.007,
+        "mean_steps_a": 900.0,
+        "mean_steps_b": 960.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "200",
+        "mean_diff": 0.0131,
+        "std_diff": 0.0127,
+        "ci_95": [
+          -0.0027,
+          0.0288
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0141,
+        "mean_steps_a": 1060.0,
+        "mean_steps_b": 740.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "500",
+        "mean_diff": 0.0074,
+        "std_diff": 0.0256,
+        "ci_95": [
+          -0.0245,
+          0.0392
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0108,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "full",
+        "mean_diff": -0.0101,
+        "std_diff": 0.0612,
+        "ci_95": [
+          -0.0861,
+          0.0659
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.025,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      }
+    ],
+    "phase4_aug_strong__vs__phase2_baseline": [
+      {
+        "n": "1",
+        "mean_diff": 0.0,
+        "std_diff": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0,
+        "mean_steps_a": 920.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "2",
+        "mean_diff": 0.0015,
+        "std_diff": 0.0184,
+        "ci_95": [
+          -0.0213,
+          0.0243
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0086,
+        "mean_steps_a": 1240.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "5",
+        "mean_diff": 0.0093,
+        "std_diff": 0.0338,
+        "ci_95": [
+          -0.0328,
+          0.0513
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0213,
+        "mean_steps_a": 880.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "10",
+        "mean_diff": 0.027,
+        "std_diff": 0.0208,
+        "ci_95": [
+          0.0012,
+          0.0527
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0333,
+        "mean_steps_a": 1300.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "phase4_aug_strong > phase2_baseline"
+      },
+      {
+        "n": "20",
+        "mean_diff": 0.0152,
+        "std_diff": 0.0294,
+        "ci_95": [
+          -0.0213,
+          0.0517
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0028,
+        "mean_steps_a": 1380.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "50",
+        "mean_diff": -0.0002,
+        "std_diff": 0.015,
+        "ci_95": [
+          -0.0188,
+          0.0184
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0005,
+        "mean_steps_a": 980.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "100",
+        "mean_diff": -0.0,
+        "std_diff": 0.006,
+        "ci_95": [
+          -0.0074,
+          0.0074
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0009,
+        "mean_steps_a": 900.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "200",
+        "mean_diff": 0.0024,
+        "std_diff": 0.0168,
+        "ci_95": [
+          -0.0185,
+          0.0233
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0034,
+        "mean_steps_a": 1060.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "500",
+        "mean_diff": 0.0276,
+        "std_diff": 0.0233,
+        "ci_95": [
+          -0.0012,
+          0.0565
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0294,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      },
+      {
+        "n": "full",
+        "mean_diff": -0.0274,
+        "std_diff": 0.0486,
+        "ci_95": [
+          -0.0878,
+          0.033
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0182,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference"
+      }
+    ]
+  },
+  "tuning_bias_note": "Phase 3 selected per-n configs on seed 0 val_loss; heldout_seeds_1_4_mean_diff excludes seed 0."
+}

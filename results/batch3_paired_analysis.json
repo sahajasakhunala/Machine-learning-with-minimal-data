@@ -1,0 +1,535 @@
+{
+  "splits_sha256": "bdf4060927cb27facb5de4bad4477d10727e8b8a281056819f5f0c3866c0c133",
+  "protocol": "2500 fixed steps, batch=64, final-step evaluation",
+  "tuning_bias_note": "Phase 3 selected per-n configs on seed 0 val_loss; heldout_seeds_1_4_mean_diff excludes seed 0.",
+  "comparisons": {
+    "phase3_regularization__vs__phase2_baseline": [
+      {
+        "n": "1",
+        "mean_diff": 0.0,
+        "std_diff": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "2",
+        "mean_diff": 0.0014,
+        "std_diff": 0.0224,
+        "ci_95": [
+          -0.0264,
+          0.0291
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0047,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "5",
+        "mean_diff": 0.0015,
+        "std_diff": 0.0314,
+        "ci_95": [
+          -0.0375,
+          0.0405
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0086,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "10",
+        "mean_diff": 0.0086,
+        "std_diff": 0.0264,
+        "ci_95": [
+          -0.0241,
+          0.0413
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0175,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "20",
+        "mean_diff": 0.0035,
+        "std_diff": 0.0203,
+        "ci_95": [
+          -0.0217,
+          0.0288
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0102,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "50",
+        "mean_diff": 0.0011,
+        "std_diff": 0.01,
+        "ci_95": [
+          -0.0113,
+          0.0136
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0004,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "100",
+        "mean_diff": -0.0094,
+        "std_diff": 0.0201,
+        "ci_95": [
+          -0.0343,
+          0.0156
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0085,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "200",
+        "mean_diff": -0.0544,
+        "std_diff": 0.036,
+        "ci_95": [
+          -0.0991,
+          -0.0096
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0618,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "phase2_baseline > phase3_regularization"
+      },
+      {
+        "n": "500",
+        "mean_diff": -0.0379,
+        "std_diff": 0.017,
+        "ci_95": [
+          -0.059,
+          -0.0168
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0339,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "phase2_baseline > phase3_regularization"
+      },
+      {
+        "n": "full",
+        "mean_diff": -0.0096,
+        "std_diff": 0.0233,
+        "ci_95": [
+          -0.0385,
+          0.0193
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0122,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      }
+    ],
+    "phase4_aug_light__vs__phase3_regularization": [
+      {
+        "n": "1",
+        "mean_diff": 0.0,
+        "std_diff": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "2",
+        "mean_diff": -0.0074,
+        "std_diff": 0.0156,
+        "ci_95": [
+          -0.0267,
+          0.012
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0044,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "5",
+        "mean_diff": 0.0056,
+        "std_diff": 0.0167,
+        "ci_95": [
+          -0.0151,
+          0.0264
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0043,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "10",
+        "mean_diff": 0.0017,
+        "std_diff": 0.0151,
+        "ci_95": [
+          -0.0171,
+          0.0204
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.001,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "20",
+        "mean_diff": -0.0131,
+        "std_diff": 0.025,
+        "ci_95": [
+          -0.0442,
+          0.0179
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0098,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "50",
+        "mean_diff": -0.001,
+        "std_diff": 0.0162,
+        "ci_95": [
+          -0.0212,
+          0.0192
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0044,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "100",
+        "mean_diff": 0.0084,
+        "std_diff": 0.0155,
+        "ci_95": [
+          -0.0108,
+          0.0277
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0063,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "200",
+        "mean_diff": 0.0251,
+        "std_diff": 0.0206,
+        "ci_95": [
+          -0.0005,
+          0.0508
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0297,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "500",
+        "mean_diff": 0.0565,
+        "std_diff": 0.0178,
+        "ci_95": [
+          0.0344,
+          0.0785
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0499,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "phase4_aug_light > phase3_regularization"
+      },
+      {
+        "n": "full",
+        "mean_diff": -0.0037,
+        "std_diff": 0.0599,
+        "ci_95": [
+          -0.0781,
+          0.0708
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0231,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      }
+    ],
+    "phase4_aug_strong__vs__phase4_aug_light": [
+      {
+        "n": "1",
+        "mean_diff": 0.0,
+        "std_diff": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "2",
+        "mean_diff": 0.0138,
+        "std_diff": 0.0218,
+        "ci_95": [
+          -0.0132,
+          0.0408
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0177,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "5",
+        "mean_diff": -0.011,
+        "std_diff": 0.0369,
+        "ci_95": [
+          -0.0569,
+          0.0348
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0024,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "10",
+        "mean_diff": 0.0029,
+        "std_diff": 0.014,
+        "ci_95": [
+          -0.0145,
+          0.0203
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0067,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "20",
+        "mean_diff": 0.018,
+        "std_diff": 0.0433,
+        "ci_95": [
+          -0.0358,
+          0.0718
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0006,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "50",
+        "mean_diff": -0.0004,
+        "std_diff": 0.0211,
+        "ci_95": [
+          -0.0266,
+          0.0258
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.001,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "100",
+        "mean_diff": -0.0209,
+        "std_diff": 0.0396,
+        "ci_95": [
+          -0.07,
+          0.0282
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0141,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "200",
+        "mean_diff": 0.0231,
+        "std_diff": 0.0259,
+        "ci_95": [
+          -0.0091,
+          0.0553
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0211,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "500",
+        "mean_diff": 0.0097,
+        "std_diff": 0.0254,
+        "ci_95": [
+          -0.0219,
+          0.0413
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0131,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "full",
+        "mean_diff": -0.0169,
+        "std_diff": 0.0481,
+        "ci_95": [
+          -0.0766,
+          0.0429
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0287,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      }
+    ],
+    "phase4_aug_strong__vs__phase2_baseline": [
+      {
+        "n": "1",
+        "mean_diff": 0.0,
+        "std_diff": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "2",
+        "mean_diff": 0.0078,
+        "std_diff": 0.0315,
+        "ci_95": [
+          -0.0313,
+          0.0469
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.018,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "5",
+        "mean_diff": -0.0039,
+        "std_diff": 0.0357,
+        "ci_95": [
+          -0.0482,
+          0.0404
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0105,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "10",
+        "mean_diff": 0.0132,
+        "std_diff": 0.0332,
+        "ci_95": [
+          -0.028,
+          0.0544
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0232,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "20",
+        "mean_diff": 0.0084,
+        "std_diff": 0.0273,
+        "ci_95": [
+          -0.0255,
+          0.0422
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0002,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "50",
+        "mean_diff": -0.0003,
+        "std_diff": 0.0216,
+        "ci_95": [
+          -0.0271,
+          0.0265
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.003,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "100",
+        "mean_diff": -0.0219,
+        "std_diff": 0.0441,
+        "ci_95": [
+          -0.0767,
+          0.0329
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0164,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "200",
+        "mean_diff": -0.0061,
+        "std_diff": 0.0342,
+        "ci_95": [
+          -0.0486,
+          0.0363
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0109,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "500",
+        "mean_diff": 0.0283,
+        "std_diff": 0.0252,
+        "ci_95": [
+          -0.003,
+          0.0596
+        ],
+        "heldout_seeds_1_4_mean_diff": 0.0291,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      },
+      {
+        "n": "full",
+        "mean_diff": -0.0301,
+        "std_diff": 0.0487,
+        "ci_95": [
+          -0.0906,
+          0.0303
+        ],
+        "heldout_seeds_1_4_mean_diff": -0.0179,
+        "mean_steps_a": 2500.0,
+        "mean_steps_b": 2500.0,
+        "verdict": "no detectable difference (inconclusive at 5 seeds)"
+      }
+    ]
+  }
+}

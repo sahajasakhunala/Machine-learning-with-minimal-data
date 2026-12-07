@@ -1,0 +1,18 @@
+{
+  "anchor_technique": "phase2_baseline",
+  "anchor_rung": "full",
+  "anchor_n": 11000,
+  "steps_per_run": 2500,
+  "checkpoint_policy": "final_step_model_no_early_stopping",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "full_data_test_accuracy_mean": 0.7214333333333334,
+  "full_data_test_accuracy_std": 0.03707024113460524,
+  "reliability_fraction": 0.9,
+  "reliability_threshold_accuracy": 0.64929
+}

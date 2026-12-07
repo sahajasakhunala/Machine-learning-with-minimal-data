@@ -1,0 +1,62 @@
+{
+  "1": {
+    "name": "very_strong",
+    "wd": 0.01,
+    "dropout": 0.5,
+    "label_smoothing": 0.1
+  },
+  "2": {
+    "name": "light",
+    "wd": 0.0001,
+    "dropout": 0.1,
+    "label_smoothing": 0.1
+  },
+  "5": {
+    "name": "very_strong",
+    "wd": 0.01,
+    "dropout": 0.5,
+    "label_smoothing": 0.1
+  },
+  "10": {
+    "name": "strong",
+    "wd": 0.01,
+    "dropout": 0.4,
+    "label_smoothing": 0.1
+  },
+  "20": {
+    "name": "strong",
+    "wd": 0.01,
+    "dropout": 0.4,
+    "label_smoothing": 0.1
+  },
+  "50": {
+    "name": "light",
+    "wd": 0.0001,
+    "dropout": 0.1,
+    "label_smoothing": 0.1
+  },
+  "100": {
+    "name": "moderate",
+    "wd": 0.001,
+    "dropout": 0.25,
+    "label_smoothing": 0.1
+  },
+  "200": {
+    "name": "very_strong",
+    "wd": 0.01,
+    "dropout": 0.5,
+    "label_smoothing": 0.1
+  },
+  "500": {
+    "name": "light",
+    "wd": 0.0001,
+    "dropout": 0.1,
+    "label_smoothing": 0.1
+  },
+  "full": {
+    "name": "light",
+    "wd": 0.0001,
+    "dropout": 0.1,
+    "label_smoothing": 0.1
+  }
+}

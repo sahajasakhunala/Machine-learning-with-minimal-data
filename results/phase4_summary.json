@@ -1,0 +1,310 @@
+{
+  "max_steps": 2500,
+  "checkpoint_policy": "final_step",
+  "variants": {
+    "phase4_aug_light": {
+      "1": {
+        "n_numeric": 1,
+        "test_accuracy_mean": 0.2,
+        "test_accuracy_std": 0.0,
+        "test_accuracy_min": 0.2,
+        "test_accuracy_max": 0.2,
+        "per_seed_test_accuracy": {
+          "0": 0.2,
+          "1": 0.2,
+          "2": 0.2,
+          "3": 0.2,
+          "4": 0.2
+        },
+        "mean_steps_used": 2500.0
+      },
+      "2": {
+        "n_numeric": 2,
+        "test_accuracy_mean": 0.20816666666666667,
+        "test_accuracy_std": 0.011080513425729775,
+        "test_accuracy_min": 0.19333333333333333,
+        "test_accuracy_max": 0.22033333333333333,
+        "per_seed_test_accuracy": {
+          "0": 0.22033333333333333,
+          "1": 0.218,
+          "2": 0.19333333333333333,
+          "3": 0.204,
+          "4": 0.20516666666666666
+        },
+        "mean_steps_used": 2500.0
+      },
+      "5": {
+        "n_numeric": 5,
+        "test_accuracy_mean": 0.3000333333333333,
+        "test_accuracy_std": 0.040048304167176245,
+        "test_accuracy_min": 0.24566666666666667,
+        "test_accuracy_max": 0.35333333333333333,
+        "per_seed_test_accuracy": {
+          "0": 0.2911666666666667,
+          "1": 0.24566666666666667,
+          "2": 0.35333333333333333,
+          "3": 0.28933333333333333,
+          "4": 0.32066666666666666
+        },
+        "mean_steps_used": 2500.0
+      },
+      "10": {
+        "n_numeric": 10,
+        "test_accuracy_mean": 0.3233666666666667,
+        "test_accuracy_std": 0.04061119851031788,
+        "test_accuracy_min": 0.2835,
+        "test_accuracy_max": 0.3905,
+        "per_seed_test_accuracy": {
+          "0": 0.2835,
+          "1": 0.3905,
+          "2": 0.30133333333333334,
+          "3": 0.32166666666666666,
+          "4": 0.31983333333333336
+        },
+        "mean_steps_used": 2500.0
+      },
+      "20": {
+        "n_numeric": 20,
+        "test_accuracy_mean": 0.37879999999999997,
+        "test_accuracy_std": 0.05067891847482321,
+        "test_accuracy_min": 0.32266666666666666,
+        "test_accuracy_max": 0.4568333333333333,
+        "per_seed_test_accuracy": {
+          "0": 0.3616666666666667,
+          "1": 0.4568333333333333,
+          "2": 0.35733333333333334,
+          "3": 0.3955,
+          "4": 0.32266666666666666
+        },
+        "mean_steps_used": 2500.0
+      },
+      "50": {
+        "n_numeric": 50,
+        "test_accuracy_mean": 0.4589333333333333,
+        "test_accuracy_std": 0.027135104364805544,
+        "test_accuracy_min": 0.428,
+        "test_accuracy_max": 0.501,
+        "per_seed_test_accuracy": {
+          "0": 0.46216666666666667,
+          "1": 0.501,
+          "2": 0.4445,
+          "3": 0.459,
+          "4": 0.428
+        },
+        "mean_steps_used": 2500.0
+      },
+      "100": {
+        "n_numeric": 100,
+        "test_accuracy_mean": 0.5219666666666667,
+        "test_accuracy_std": 0.014043286256745193,
+        "test_accuracy_min": 0.5088333333333334,
+        "test_accuracy_max": 0.5445,
+        "per_seed_test_accuracy": {
+          "0": 0.5445,
+          "1": 0.5196666666666667,
+          "2": 0.5246666666666666,
+          "3": 0.5121666666666667,
+          "4": 0.5088333333333334
+        },
+        "mean_steps_used": 2500.0
+      },
+      "200": {
+        "n_numeric": 200,
+        "test_accuracy_mean": 0.5246666666666666,
+        "test_accuracy_std": 0.02491624860295877,
+        "test_accuracy_min": 0.48733333333333334,
+        "test_accuracy_max": 0.551,
+        "per_seed_test_accuracy": {
+          "0": 0.551,
+          "1": 0.5431666666666667,
+          "2": 0.48733333333333334,
+          "3": 0.5173333333333333,
+          "4": 0.5245
+        },
+        "mean_steps_used": 2500.0
+      },
+      "500": {
+        "n_numeric": 500,
+        "test_accuracy_mean": 0.6223,
+        "test_accuracy_std": 0.01889275287275815,
+        "test_accuracy_min": 0.6041666666666666,
+        "test_accuracy_max": 0.6491666666666667,
+        "per_seed_test_accuracy": {
+          "0": 0.6491666666666667,
+          "1": 0.6058333333333333,
+          "2": 0.62,
+          "3": 0.6323333333333333,
+          "4": 0.6041666666666666
+        },
+        "mean_steps_used": 2500.0
+      },
+      "full": {
+        "n_numeric": 11000,
+        "test_accuracy_mean": 0.7081666666666667,
+        "test_accuracy_std": 0.0458684713792237,
+        "test_accuracy_min": 0.6406666666666667,
+        "test_accuracy_max": 0.7533333333333333,
+        "per_seed_test_accuracy": {
+          "0": 0.6406666666666667,
+          "1": 0.6868333333333333,
+          "2": 0.7443333333333333,
+          "3": 0.7533333333333333,
+          "4": 0.7156666666666667
+        },
+        "mean_steps_used": 2500.0
+      }
+    },
+    "phase4_aug_strong": {
+      "1": {
+        "n_numeric": 1,
+        "test_accuracy_mean": 0.2,
+        "test_accuracy_std": 0.0,
+        "test_accuracy_min": 0.2,
+        "test_accuracy_max": 0.2,
+        "per_seed_test_accuracy": {
+          "0": 0.2,
+          "1": 0.2,
+          "2": 0.2,
+          "3": 0.2,
+          "4": 0.2
+        },
+        "mean_steps_used": 2500.0
+      },
+      "2": {
+        "n_numeric": 2,
+        "test_accuracy_mean": 0.2219666666666667,
+        "test_accuracy_std": 0.024961192101161978,
+        "test_accuracy_min": 0.182,
+        "test_accuracy_max": 0.24933333333333332,
+        "per_seed_test_accuracy": {
+          "0": 0.21866666666666668,
+          "1": 0.232,
+          "2": 0.182,
+          "3": 0.22783333333333333,
+          "4": 0.24933333333333332
+        },
+        "mean_steps_used": 2500.0
+      },
+      "5": {
+        "n_numeric": 5,
+        "test_accuracy_mean": 0.289,
+        "test_accuracy_std": 0.03467007194813545,
+        "test_accuracy_min": 0.24566666666666667,
+        "test_accuracy_max": 0.3396666666666667,
+        "per_seed_test_accuracy": {
+          "0": 0.24566666666666667,
+          "1": 0.27416666666666667,
+          "2": 0.30033333333333334,
+          "3": 0.2851666666666667,
+          "4": 0.3396666666666667
+        },
+        "mean_steps_used": 2500.0
+      },
+      "10": {
+        "n_numeric": 10,
+        "test_accuracy_mean": 0.3263,
+        "test_accuracy_std": 0.043720291500502245,
+        "test_accuracy_min": 0.2715,
+        "test_accuracy_max": 0.3855,
+        "per_seed_test_accuracy": {
+          "0": 0.2715,
+          "1": 0.3855,
+          "2": 0.298,
+          "3": 0.3433333333333333,
+          "4": 0.33316666666666667
+        },
+        "mean_steps_used": 2500.0
+      },
+      "20": {
+        "n_numeric": 20,
+        "test_accuracy_mean": 0.3967666666666666,
+        "test_accuracy_std": 0.050231491892813396,
+        "test_accuracy_min": 0.3353333333333333,
+        "test_accuracy_max": 0.4538333333333333,
+        "per_seed_test_accuracy": {
+          "0": 0.4538333333333333,
+          "1": 0.4425,
+          "2": 0.3685,
+          "3": 0.38366666666666666,
+          "4": 0.3353333333333333
+        },
+        "mean_steps_used": 2500.0
+      },
+      "50": {
+        "n_numeric": 50,
+        "test_accuracy_mean": 0.4585,
+        "test_accuracy_std": 0.03607322799220743,
+        "test_accuracy_min": 0.4026666666666667,
+        "test_accuracy_max": 0.49133333333333334,
+        "per_seed_test_accuracy": {
+          "0": 0.456,
+          "1": 0.49133333333333334,
+          "2": 0.4528333333333333,
+          "3": 0.48966666666666664,
+          "4": 0.4026666666666667
+        },
+        "mean_steps_used": 2500.0
+      },
+      "100": {
+        "n_numeric": 100,
+        "test_accuracy_mean": 0.5010333333333333,
+        "test_accuracy_std": 0.03580103195284862,
+        "test_accuracy_min": 0.45666666666666667,
+        "test_accuracy_max": 0.5458333333333333,
+        "per_seed_test_accuracy": {
+          "0": 0.49633333333333335,
+          "1": 0.5458333333333333,
+          "2": 0.4795,
+          "3": 0.45666666666666667,
+          "4": 0.5268333333333334
+        },
+        "mean_steps_used": 2500.0
+      },
+      "200": {
+        "n_numeric": 200,
+        "test_accuracy_mean": 0.5477666666666666,
+        "test_accuracy_std": 0.04080230113336473,
+        "test_accuracy_min": 0.496,
+        "test_accuracy_max": 0.582,
+        "per_seed_test_accuracy": {
+          "0": 0.582,
+          "1": 0.5803333333333334,
+          "2": 0.5116666666666667,
+          "3": 0.496,
+          "4": 0.5688333333333333
+        },
+        "mean_steps_used": 2500.0
+      },
+      "500": {
+        "n_numeric": 500,
+        "test_accuracy_mean": 0.6320333333333333,
+        "test_accuracy_std": 0.033713539976955524,
+        "test_accuracy_min": 0.586,
+        "test_accuracy_max": 0.6783333333333333,
+        "per_seed_test_accuracy": {
+          "0": 0.6455,
+          "1": 0.586,
+          "2": 0.6231666666666666,
+          "3": 0.6783333333333333,
+          "4": 0.6271666666666667
+        },
+        "mean_steps_used": 2500.0
+      },
+      "full": {
+        "n_numeric": 11000,
+        "test_accuracy_mean": 0.6912999999999999,
+        "test_accuracy_std": 0.02407003669849023,
+        "test_accuracy_min": 0.661,
+        "test_accuracy_max": 0.7183333333333334,
+        "per_seed_test_accuracy": {
+          "0": 0.6713333333333333,
+          "1": 0.7028333333333333,
+          "2": 0.661,
+          "3": 0.703,
+          "4": 0.7183333333333334
+        },
+        "mean_steps_used": 2500.0
+      }
+    }
+  }
+}

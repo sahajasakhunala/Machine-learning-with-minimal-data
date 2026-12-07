@@ -1,0 +1,161 @@
+{
+  "splits_file": "/content/project/data/splits/cifar10_5class_splits.json",
+  "total_images": 30000,
+  "split_sizes": {
+    "test": 6000,
+    "val": 3000,
+    "unlabeled": 10000,
+    "train_pool": 11000
+  },
+  "split_class_counts": {
+    "test": {
+      "airplane": 1200,
+      "automobile": 1200,
+      "bird": 1200,
+      "cat": 1200,
+      "dog": 1200
+    },
+    "val": {
+      "airplane": 600,
+      "automobile": 600,
+      "bird": 600,
+      "cat": 600,
+      "dog": 600
+    },
+    "unlabeled": {
+      "airplane": 2000,
+      "automobile": 2000,
+      "bird": 2000,
+      "cat": 2000,
+      "dog": 2000
+    },
+    "train_pool": {
+      "airplane": 2200,
+      "automobile": 2200,
+      "bird": 2200,
+      "cat": 2200,
+      "dog": 2200
+    }
+  },
+  "eval_dataset_lengths": {
+    "val": 3000,
+    "test": 6000,
+    "unlabeled": 10000
+  },
+  "channel_mean": [
+    0.4953761398792267,
+    0.485179603099823,
+    0.4589935541152954
+  ],
+  "channel_std": [
+    0.2515738010406494,
+    0.24835562705993652,
+    0.2667015790939331
+  ],
+  "notes": {
+    "normalization": "Channel mean and std are computed solely from train_pool and shared identically across train_pool, val, test, and unlabeled.",
+    "tiny_rungs": "With 5 classes, n=1 (1 class) and n=2 (2 classes) cannot cover all 5 classes; they measure missing-class collapse (accuracy ceilings 20% and 40%) rather than full 5-class discrimination."
+  },
+  "ladder_seed0": {
+    "1": {
+      "size": 1,
+      "class_counts": {
+        "airplane": 0,
+        "automobile": 0,
+        "bird": 1,
+        "cat": 0,
+        "dog": 0
+      }
+    },
+    "2": {
+      "size": 2,
+      "class_counts": {
+        "airplane": 0,
+        "automobile": 0,
+        "bird": 1,
+        "cat": 0,
+        "dog": 1
+      }
+    },
+    "5": {
+      "size": 5,
+      "class_counts": {
+        "airplane": 1,
+        "automobile": 1,
+        "bird": 1,
+        "cat": 1,
+        "dog": 1
+      }
+    },
+    "10": {
+      "size": 10,
+      "class_counts": {
+        "airplane": 2,
+        "automobile": 2,
+        "bird": 2,
+        "cat": 2,
+        "dog": 2
+      }
+    },
+    "20": {
+      "size": 20,
+      "class_counts": {
+        "airplane": 4,
+        "automobile": 4,
+        "bird": 4,
+        "cat": 4,
+        "dog": 4
+      }
+    },
+    "50": {
+      "size": 50,
+      "class_counts": {
+        "airplane": 10,
+        "automobile": 10,
+        "bird": 10,
+        "cat": 10,
+        "dog": 10
+      }
+    },
+    "100": {
+      "size": 100,
+      "class_counts": {
+        "airplane": 20,
+        "automobile": 20,
+        "bird": 20,
+        "cat": 20,
+        "dog": 20
+      }
+    },
+    "200": {
+      "size": 200,
+      "class_counts": {
+        "airplane": 40,
+        "automobile": 40,
+        "bird": 40,
+        "cat": 40,
+        "dog": 40
+      }
+    },
+    "500": {
+      "size": 500,
+      "class_counts": {
+        "airplane": 100,
+        "automobile": 100,
+        "bird": 100,
+        "cat": 100,
+        "dog": 100
+      }
+    },
+    "full": {
+      "size": 11000,
+      "class_counts": {
+        "airplane": 2200,
+        "automobile": 2200,
+        "bird": 2200,
+        "cat": 2200,
+        "dog": 2200
+      }
+    }
+  }
+}

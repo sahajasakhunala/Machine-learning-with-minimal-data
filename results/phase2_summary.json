@@ -1,0 +1,218 @@
+{
+  "technique": "phase2_baseline",
+  "config": {
+    "architecture": "SmallCNN(base_channels=32, dropout=0.0)",
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "steps": 2500,
+    "batch_size": 64,
+    "sampling": "with_replacement",
+    "augmentation": "none",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "reliability_threshold": {
+    "anchor_technique": "phase2_baseline",
+    "anchor_rung": "full",
+    "anchor_n": 11000,
+    "steps_per_run": 2500,
+    "checkpoint_policy": "final_step_model_no_early_stopping",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "full_data_test_accuracy_mean": 0.7214333333333334,
+    "full_data_test_accuracy_std": 0.03707024113460524,
+    "reliability_fraction": 0.9,
+    "reliability_threshold_accuracy": 0.64929,
+    "full_data_per_seed_test_accuracy": {
+      "0": 0.7505,
+      "1": 0.6595,
+      "2": 0.7296666666666667,
+      "3": 0.7188333333333333,
+      "4": 0.7486666666666667
+    },
+    "threshold_uncertainty_note": "90% threshold (0.6493) carries roughly +/- 2 percentage points of seed-level uncertainty given full-data spread (0.6595 to 0.7505, std=0.0371)."
+  },
+  "rungs": {
+    "1": {
+      "n_numeric": 1,
+      "steps": 2500,
+      "test_accuracy_mean": 0.2,
+      "test_accuracy_std": 0.0,
+      "test_accuracy_min": 0.2,
+      "test_accuracy_max": 0.2,
+      "macro_f1_mean": 0.0666666666666666,
+      "note": "steps=2500; n < C (1 < 5): missing-class ceiling 20%",
+      "per_seed_test_accuracy": {
+        "0": 0.2,
+        "1": 0.2,
+        "2": 0.2,
+        "3": 0.2,
+        "4": 0.2
+      }
+    },
+    "2": {
+      "n_numeric": 2,
+      "steps": 2500,
+      "test_accuracy_mean": 0.21416666666666667,
+      "test_accuracy_std": 0.028417277608290815,
+      "test_accuracy_min": 0.184,
+      "test_accuracy_max": 0.2515,
+      "macro_f1_mean": 0.11207869208669734,
+      "note": "steps=2500; n < C (2 < 5): missing-class ceiling 40%",
+      "per_seed_test_accuracy": {
+        "0": 0.2515,
+        "1": 0.2361666666666666,
+        "2": 0.184,
+        "3": 0.1966666666666666,
+        "4": 0.2025
+      }
+    },
+    "5": {
+      "n_numeric": 5,
+      "steps": 2500,
+      "test_accuracy_mean": 0.2929,
+      "test_accuracy_std": 0.030904107961384167,
+      "test_accuracy_min": 0.2513333333333333,
+      "test_accuracy_max": 0.3271666666666666,
+      "macro_f1_mean": 0.2708790796250429,
+      "note": "steps=2500; batch=64; no_aug; no_reg",
+      "per_seed_test_accuracy": {
+        "0": 0.3073333333333333,
+        "1": 0.2708333333333333,
+        "2": 0.3078333333333333,
+        "3": 0.2513333333333333,
+        "4": 0.3271666666666666
+      }
+    },
+    "10": {
+      "n_numeric": 10,
+      "steps": 2500,
+      "test_accuracy_mean": 0.31310000000000004,
+      "test_accuracy_std": 0.037842620005608604,
+      "test_accuracy_min": 0.2778333333333333,
+      "test_accuracy_max": 0.3728333333333333,
+      "macro_f1_mean": 0.30604077379195604,
+      "note": "steps=2500; batch=64; no_aug; no_reg",
+      "per_seed_test_accuracy": {
+        "0": 0.2981666666666667,
+        "1": 0.3728333333333333,
+        "2": 0.2903333333333333,
+        "3": 0.2778333333333333,
+        "4": 0.3263333333333333
+      }
+    },
+    "20": {
+      "n_numeric": 20,
+      "steps": 2500,
+      "test_accuracy_mean": 0.38839999999999997,
+      "test_accuracy_std": 0.04117756266058818,
+      "test_accuracy_min": 0.3565,
+      "test_accuracy_max": 0.4503333333333333,
+      "macro_f1_mean": 0.3832095801205847,
+      "note": "steps=2500; batch=64; no_aug; no_reg",
+      "per_seed_test_accuracy": {
+        "0": 0.4113333333333333,
+        "1": 0.4503333333333333,
+        "2": 0.3623333333333333,
+        "3": 0.3565,
+        "4": 0.3615
+      }
+    },
+    "50": {
+      "n_numeric": 50,
+      "steps": 2500,
+      "test_accuracy_mean": 0.4588,
+      "test_accuracy_std": 0.021199253131498123,
+      "test_accuracy_min": 0.4346666666666666,
+      "test_accuracy_max": 0.4906666666666666,
+      "macro_f1_mean": 0.45715427946378207,
+      "note": "steps=2500; batch=64; no_aug; no_reg",
+      "per_seed_test_accuracy": {
+        "0": 0.4455,
+        "1": 0.4906666666666666,
+        "2": 0.4596666666666666,
+        "3": 0.4635,
+        "4": 0.4346666666666666
+      }
+    },
+    "100": {
+      "n_numeric": 100,
+      "steps": 2500,
+      "test_accuracy_mean": 0.5229,
+      "test_accuracy_std": 0.014086340901738832,
+      "test_accuracy_min": 0.5071666666666667,
+      "test_accuracy_max": 0.5401666666666667,
+      "macro_f1_mean": 0.5197690327976583,
+      "note": "steps=2500; batch=64; no_aug; no_reg",
+      "per_seed_test_accuracy": {
+        "0": 0.5401666666666667,
+        "1": 0.514,
+        "2": 0.535,
+        "3": 0.5181666666666667,
+        "4": 0.5071666666666667
+      }
+    },
+    "200": {
+      "n_numeric": 200,
+      "steps": 2500,
+      "test_accuracy_mean": 0.5539,
+      "test_accuracy_std": 0.009903422528488717,
+      "test_accuracy_min": 0.546,
+      "test_accuracy_max": 0.5691666666666667,
+      "macro_f1_mean": 0.5525201074864377,
+      "note": "steps=2500; batch=64; no_aug; no_reg",
+      "per_seed_test_accuracy": {
+        "0": 0.5691666666666667,
+        "1": 0.5586666666666666,
+        "2": 0.546,
+        "3": 0.5473333333333333,
+        "4": 0.5483333333333333
+      }
+    },
+    "500": {
+      "n_numeric": 500,
+      "steps": 2500,
+      "test_accuracy_mean": 0.6037,
+      "test_accuracy_std": 0.01702832607418853,
+      "test_accuracy_min": 0.5766666666666667,
+      "test_accuracy_max": 0.6201666666666666,
+      "macro_f1_mean": 0.6013710731395087,
+      "note": "steps=2500; batch=64; no_aug; no_reg",
+      "per_seed_test_accuracy": {
+        "0": 0.6201666666666666,
+        "1": 0.5766666666666667,
+        "2": 0.6146666666666667,
+        "3": 0.6078333333333333,
+        "4": 0.5991666666666666
+      }
+    },
+    "full": {
+      "n_numeric": 11000,
+      "steps": 2500,
+      "test_accuracy_mean": 0.7214333333333334,
+      "test_accuracy_std": 0.03707024113460524,
+      "test_accuracy_min": 0.6595,
+      "test_accuracy_max": 0.7505,
+      "macro_f1_mean": 0.7165967766156093,
+      "note": "steps=2500; batch=64; no_aug; no_reg",
+      "per_seed_test_accuracy": {
+        "0": 0.7505,
+        "1": 0.6595,
+        "2": 0.7296666666666667,
+        "3": 0.7188333333333333,
+        "4": 0.7486666666666667
+      }
+    }
+  }
+}
