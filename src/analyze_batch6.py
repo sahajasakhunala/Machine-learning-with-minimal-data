@@ -7,7 +7,7 @@ import json
 import pandas as pd
 
 from src.analyze_batch3 import compute_splits_sha256, paired_comparison
-from src.analyze_batch5 import apply_holm_correction
+from src.analyze_batch5 import apply_holm_family
 from src.config import DEFAULT_SEEDS, N_LADDER, RESULTS_CSV, RESULTS_DIR
 
 PHASE7_TECHNIQUES = ("phase2_baseline", "phase4_aug_strong", "phase7_pseudo_label", "phase7_fixmatch")
@@ -34,23 +34,44 @@ def main() -> None:
     print("Phase 7 protocol match PASSED (steps=2500, ckpt=final_step).")
     print(f"Splits SHA-256: {splits_sha}")
 
-    pairs = [
+    holm_pairs = [
         ("phase7_fixmatch", "phase4_aug_strong", "Primary: FixMatch vs. Strong Aug (same strong-aug family, isolates unlabeled consistency)"),
         ("phase7_pseudo_label", "phase2_baseline", "Secondary: 3-round Pseudo-Labeling vs. Scratch Baseline (same no-aug SmallCNN)"),
-        ("phase7_fixmatch", "phase2_baseline", "Secondary (recipe-level): FixMatch (with aug) vs. Scratch Baseline (no aug)"),
-        ("phase7_fixmatch", "phase7_pseudo_label", "FixMatch vs. 3-round Pseudo-Labeling"),
+        ("phase7_fixmatch", "phase7_pseudo_label", "Direct SSL comparison: FixMatch vs. 3-round Pseudo-Labeling"),
     ]
-    report = {"splits_sha256": splits_sha, "comparisons": {}}
-    for a, b, desc in pairs:
-        res = paired_comparison(df, a, b)
-        apply_holm_correction(res, df, a, b)
+    descriptive_pairs = [
+        ("phase7_fixmatch", "phase2_baseline", "Descriptive recipe-level reference (outside 30-test Holm family; confounds aug + SSL)"),
+    ]
+    report = {
+        "splits_sha256": splits_sha,
+        "holm_family": "3_contrasts_x_10_rungs (30 tests)",
+        "pseudo_label_small_n_note": (
+            "At n=1 and n=2, round 0 trains on 1-2 examples so pseudo-labeling starts from a near-random model; "
+            "report those rungs as pseudo-labeling from a near-random model rather than evidence against self-training "
+            "(informative rungs begin around n>=50)."
+        ),
+        "comparisons": {},
+        "descriptive_references": {},
+    }
+
+    prepared = [(a, b, desc, paired_comparison(df, a, b)) for a, b, desc in holm_pairs]
+    apply_holm_family([(a, b, res) for a, b, _, res in prepared], df)
+
+    for a, b, desc, res in prepared:
         report["comparisons"][f"{a}__vs__{b}"] = {"description": desc, "rungs": res}
-        print(f"\n=== Paired Intervals (df=4, Holm-adjusted): {a} - {b} ({desc}) ===")
+        print(f"\n=== Paired Intervals (df=4, Holm m=30): {a} - {b} ({desc}) ===")
         for row in res:
             print(
                 f"  n={row['n']:>4}: diff={row['mean_diff']:+.4f} ± {row['std_diff']:.4f} "
                 f"CI95={row['ci_95']} p_holm={row['p_holm']:.4f} -> {row['verdict_holm']}"
             )
+
+    for a, b, desc in descriptive_pairs:
+        res = paired_comparison(df, a, b)
+        report["descriptive_references"][f"{a}__vs__{b}"] = {"description": desc, "rungs": res}
+        print(f"\n=== Descriptive Recipe Reference (unadjusted): {a} - {b} ===")
+        for row in res:
+            print(f"  n={row['n']:>4}: diff={row['mean_diff']:+.4f} ± {row['std_diff']:.4f} CI95={row['ci_95']}")
 
     out_path = RESULTS_DIR / "batch6_paired_analysis.json"
     out_path.write_text(json.dumps(report, indent=2), encoding="utf-8")

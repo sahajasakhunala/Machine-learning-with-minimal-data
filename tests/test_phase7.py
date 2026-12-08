@@ -23,6 +23,11 @@ def test_phase7_unlabeled_disjoint_and_hidden():
     unlab_ds = make_normalized_tensor_dataset(bundle, bundle.unlabeled_idx, hide_labels=True)
     assert (unlab_ds.tensors[1] == -1).all(), "Unlabeled tensor dataset leaked ground-truth labels!"
 
+    from torch.utils.data import DataLoader
+    loader = DataLoader(unlab_ds, batch_size=256, shuffle=False)
+    for _, yb in loader:
+        assert (yb == -1).all(), "Training batch loaded non-hidden labels from unlabeled pool!"
+
 
 def test_phase7_outputs_and_protocol():
     assert RESULTS_CSV.exists()
