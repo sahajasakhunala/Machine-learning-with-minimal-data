@@ -399,21 +399,21 @@ phase5_linear_probe,full,11000,1,0.907,0.9070164369767004,0.8976666666666666,2.7
 phase5_linear_probe,full,11000,2,0.9063333333333332,0.906658430345914,0.8953333333333333,2.74,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
 phase5_linear_probe,full,11000,3,0.9043333333333332,0.9039584864342798,0.8936666666666667,2.653,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
 phase5_linear_probe,full,11000,4,0.9038333333333334,0.9038215049757364,0.8953333333333333,2.927,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,1,1,0,0.2,0.06666666666666667,0.2,99.19,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,1,1,1,0.2,0.06666666666666667,0.2,102.638,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,1,1,2,0.2,0.06666666666666667,0.2,102.711,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,1,1,3,0.2,0.06666666666666667,0.2,102.697,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,1,1,4,0.2,0.06666666666666667,0.2,102.594,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,2,2,0,0.2565,0.1386937627411022,0.25133333333333335,102.749,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,2,2,1,0.2698333333333333,0.16654122487926548,0.2663333333333333,102.526,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,2,2,2,0.22166666666666668,0.11226580796252927,0.21733333333333332,102.561,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,2,2,3,0.23266666666666666,0.11751329427601494,0.22633333333333333,102.701,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,2,2,4,0.20233333333333334,0.07496290873071416,0.20166666666666666,102.682,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,1,1,0,0.2,0.0666666666666666,0.2,99.19,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,1,1,1,0.2,0.0666666666666666,0.2,102.638,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,1,1,2,0.2,0.0666666666666666,0.2,102.711,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,1,1,3,0.2,0.0666666666666666,0.2,102.697,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,1,1,4,0.2,0.0666666666666666,0.2,102.594,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,2,2,0,0.2565,0.1386937627411022,0.2513333333333333,102.749,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,2,2,1,0.2698333333333333,0.1665412248792654,0.2663333333333333,102.526,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,2,2,2,0.2216666666666666,0.1122658079625292,0.2173333333333333,102.561,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,2,2,3,0.2326666666666666,0.1175132942760149,0.2263333333333333,102.701,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,2,2,4,0.2023333333333333,0.0749629087307141,0.2016666666666666,102.682,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
 phase5_finetune,5,5,0,0.5293333333333333,0.5303424904258397,0.5293333333333333,102.592,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,5,5,1,0.4503333333333333,0.4065461490656185,0.44566666666666666,102.645,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,5,5,2,0.4711666666666667,0.45015639624582204,0.4553333333333333,102.603,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,5,5,3,0.4648333333333333,0.43337145572665536,0.4503333333333333,102.629,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,5,5,4,0.31916666666666665,0.3107302249517244,0.30866666666666664,102.659,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,5,5,1,0.4503333333333333,0.4065461490656185,0.4456666666666666,102.645,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,5,5,2,0.4711666666666667,0.450156396245822,0.4553333333333333,102.603,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,5,5,3,0.4648333333333333,0.4333714557266553,0.4503333333333333,102.629,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,5,5,4,0.3191666666666666,0.3107302249517244,0.3086666666666666,102.659,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
 phase5_finetune,10,10,0,0.5603333333333333,0.5666792755939548,0.5586666666666666,102.89,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
 phase5_finetune,10,10,1,0.5821666666666667,0.567053875754419,0.5793333333333334,102.776,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
 phase5_finetune,10,10,2,0.5723333333333334,0.5761538562204603,0.55,102.719,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
@@ -444,8 +444,108 @@ phase5_finetune,500,500,1,0.8476666666666667,0.8463390474233922,0.83733333333333
 phase5_finetune,500,500,2,0.8313333333333334,0.8314655349500863,0.815,102.664,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
 phase5_finetune,500,500,3,0.8698333333333333,0.8692661892062293,0.851,102.655,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
 phase5_finetune,500,500,4,0.8485,0.8477367038500437,0.8396666666666667,102.689,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,full,11000,0,0.9403333333333334,0.9406127072174767,0.9316666666666666,102.649,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,full,11000,1,0.9471666666666667,0.9471487776126606,0.931,102.792,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,full,11000,0,0.9403333333333334,0.9406127072174768,0.9316666666666666,102.649,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,full,11000,1,0.9471666666666668,0.9471487776126606,0.931,102.792,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
 phase5_finetune,full,11000,2,0.9475,0.947424670201265,0.936,102.856,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,full,11000,3,0.9461666666666667,0.9465066616224206,0.939,102.981,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,full,11000,4,0.9436666666666667,0.9439013857148888,0.9343333333333333,102.772,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,full,11000,3,0.9461666666666668,0.9465066616224206,0.939,102.981,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase5_finetune,full,11000,4,0.9436666666666668,0.9439013857148888,0.9343333333333332,102.772,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,1,1,0,0.2,0.0666666666666666,0.2,2.659,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,1,1,1,0.2,0.0666666666666666,0.2,2.677,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,1,1,2,0.2,0.0666666666666666,0.2,2.67,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,1,1,3,0.2,0.0666666666666666,0.2,2.857,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,1,1,4,0.2,0.0666666666666666,0.2,2.923,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,2,2,0,0.266,0.1522738157436433,0.2653333333333333,2.662,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,2,2,1,0.3396666666666667,0.194941113196571,0.341,2.855,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,2,2,2,0.2553333333333333,0.1497130778267701,0.2566666666666666,2.611,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,2,2,3,0.2335,0.1366621174338853,0.224,3.047,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,2,2,4,0.2033333333333333,0.1154307061878094,0.2083333333333333,2.824,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,5,5,0,0.3845,0.3800991857591448,0.3806666666666666,2.76,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,5,5,1,0.4168333333333333,0.3788705542131551,0.4123333333333333,2.796,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,5,5,2,0.4281666666666666,0.4177589112287297,0.4363333333333333,2.833,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,5,5,3,0.3508333333333333,0.3118104281932242,0.3506666666666667,2.829,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,5,5,4,0.2858333333333333,0.2769926843940436,0.2756666666666666,2.764,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,10,10,0,0.4293333333333333,0.4327914352403182,0.429,2.792,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,10,10,1,0.4593333333333333,0.435160361399778,0.4393333333333333,2.79,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,10,10,2,0.4591666666666666,0.4576753540764742,0.4586666666666666,2.955,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,10,10,3,0.3188333333333333,0.3217955607869878,0.3076666666666666,2.759,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,10,10,4,0.3955,0.3925361912083954,0.386,2.665,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,20,20,0,0.4898333333333333,0.4989831328643745,0.4826666666666667,2.638,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,20,20,1,0.4888333333333333,0.471783254999243,0.488,2.639,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,20,20,2,0.4983333333333333,0.4911066848915431,0.5043333333333333,2.974,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,20,20,3,0.3958333333333333,0.3919448798744449,0.3866666666666666,2.829,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,20,20,4,0.4643333333333333,0.4631420770784652,0.473,2.938,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,50,50,0,0.4945,0.4969865835145594,0.4946666666666666,2.685,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,50,50,1,0.5173333333333333,0.5091226030552437,0.5163333333333333,3.053,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,50,50,2,0.5163333333333333,0.514320360232152,0.5133333333333333,2.861,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,50,50,3,0.5046666666666667,0.5077594433606482,0.518,2.686,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,50,50,4,0.4691666666666667,0.4683619261493702,0.47,2.785,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,100,100,0,0.5438333333333333,0.54596976127288,0.5376666666666666,2.801,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,100,100,1,0.5433333333333333,0.5380774586315645,0.5486666666666666,3.011,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,100,100,2,0.5443333333333333,0.5433570253807176,0.525,2.729,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,100,100,3,0.5193333333333333,0.5149300636400433,0.523,2.734,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,100,100,4,0.507,0.5036908207315456,0.5136666666666667,2.704,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,200,200,0,0.551,0.5547227387719033,0.5423333333333333,2.714,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,200,200,1,0.564,0.5580356364784088,0.5523333333333333,2.844,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,200,200,2,0.557,0.5557479564560388,0.5726666666666667,2.883,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,200,200,3,0.54,0.5340317676727876,0.5573333333333333,2.889,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,200,200,4,0.5563333333333333,0.554239736516005,0.5533333333333333,2.854,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,500,500,0,0.5921666666666666,0.595643834394527,0.5956666666666667,3.111,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,500,500,1,0.5911666666666666,0.5877650132890004,0.5833333333333334,2.969,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,500,500,2,0.589,0.586113630431054,0.5913333333333334,2.797,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,500,500,3,0.5786666666666667,0.5734536239646223,0.5786666666666667,2.858,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,500,500,4,0.5898333333333333,0.5882761083228967,0.582,2.971,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,full,11000,0,0.6213333333333333,0.6185848673893009,0.623,3.107,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,full,11000,1,0.6201666666666666,0.6193547612961872,0.6203333333333333,2.629,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,full,11000,2,0.6205,0.6147183874553848,0.6186666666666667,2.62,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,full,11000,3,0.6213333333333333,0.6185285253833877,0.6236666666666667,2.624,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_probe,full,11000,4,0.6168333333333333,0.6109982817415042,0.621,2.835,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,1,1,0,0.2,0.06666666666666667,0.2,8.493,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,1,1,1,0.2,0.06666666666666667,0.2,8.752,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,1,1,2,0.2,0.06666666666666667,0.2,8.865,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,1,1,3,0.2,0.06666666666666667,0.2,8.621,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,1,1,4,0.2,0.06666666666666667,0.2,8.794,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,2,2,0,0.21266666666666667,0.09156626506024097,0.21566666666666667,8.791,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,2,2,1,0.224,0.11231443640459651,0.223,8.598,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,2,2,2,0.22366666666666668,0.12810634439895913,0.22966666666666666,8.754,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,2,2,3,0.2095,0.10112183243321926,0.20133333333333334,8.752,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,2,2,4,0.19783333333333333,0.09434357857196796,0.20366666666666666,8.552,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,5,5,0,0.32216666666666666,0.2974420607793723,0.32133333333333336,8.851,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,5,5,1,0.32,0.2748745211902635,0.31166666666666665,8.707,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,5,5,2,0.334,0.31622920243081004,0.318,8.53,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,5,5,3,0.28633333333333333,0.2836858536962744,0.274,8.709,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,5,5,4,0.3318333333333333,0.3029699310568935,0.32366666666666666,8.747,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,10,10,0,0.338,0.3284605202389782,0.3363333333333333,8.6,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,10,10,1,0.38516666666666666,0.36179856076213823,0.37533333333333335,8.629,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,10,10,2,0.3436666666666667,0.3334451694243751,0.33666666666666667,8.729,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,10,10,3,0.3115,0.31191596190546167,0.29133333333333333,8.668,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,10,10,4,0.36766666666666664,0.36432828256243566,0.374,8.639,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,20,20,0,0.426,0.4230822843181901,0.436,8.905,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,20,20,1,0.465,0.4467622335227297,0.464,8.767,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,20,20,2,0.408,0.4003792720943878,0.39966666666666667,8.455,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,20,20,3,0.36033333333333334,0.3573718039029571,0.35233333333333333,8.741,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,20,20,4,0.4003333333333333,0.4067299649153001,0.412,8.755,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,50,50,0,0.4678333333333333,0.45918620849721775,0.47833333333333333,8.443,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,50,50,1,0.5111666666666667,0.5018959305346314,0.5096666666666667,8.731,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,50,50,2,0.4861666666666667,0.4859727440796946,0.49466666666666664,8.71,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,50,50,3,0.4866666666666667,0.4854550637494775,0.49433333333333335,8.596,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,50,50,4,0.46166666666666667,0.45588100469784437,0.46366666666666667,8.864,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,100,100,0,0.57,0.5639789149960748,0.5636666666666666,8.738,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,100,100,1,0.5425,0.536762880065478,0.548,8.578,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,100,100,2,0.5285,0.531420660270027,0.521,8.613,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,100,100,3,0.5308333333333334,0.5287803044704751,0.527,8.772,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,100,100,4,0.5276666666666666,0.5248411786840826,0.5396666666666666,8.718,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,200,200,0,0.5926666666666667,0.5914457871344386,0.5966666666666667,8.514,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,200,200,1,0.5833333333333334,0.579565562884573,0.5783333333333334,8.821,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,200,200,2,0.5708333333333333,0.5727423290701117,0.5756666666666667,8.719,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,200,200,3,0.565,0.5632624702460676,0.5623333333333334,8.489,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,200,200,4,0.5675,0.5631317362770114,0.5766666666666667,8.749,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,500,500,0,0.637,0.6361290376724443,0.6456666666666667,8.708,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,500,500,1,0.6163333333333333,0.6128182115935737,0.6136666666666667,8.536,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,500,500,2,0.627,0.6258078586280627,0.6346666666666667,8.788,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,500,500,3,0.6308333333333334,0.6293143572724849,0.6206666666666667,8.749,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,500,500,4,0.6105,0.6092382362828497,0.6153333333333333,8.597,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,full,11000,0,0.7501666666666666,0.7485422947101898,0.743,8.616,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,full,11000,1,0.7495,0.7488555202208715,0.7473333333333333,8.664,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,full,11000,2,0.7568333333333334,0.7560112173712225,0.7423333333333333,8.681,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,full,11000,3,0.7496666666666667,0.7490672897968792,0.7376666666666667,8.557,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+phase6_ssl_finetune,full,11000,4,0.7488333333333334,0.7474303573685409,0.7453333333333333,8.731,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0

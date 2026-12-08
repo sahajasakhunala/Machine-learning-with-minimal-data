@@ -1,0 +1,12 @@
+{
+  "pretext_task": "4-way rotation (0/90/180/270)",
+  "unlabeled_train_size": 9000,
+  "unlabeled_val_size": 1000,
+  "epochs": 40,
+  "pretext_steps": 2840,
+  "final_train_loss": 0.5485,
+  "final_train_rot_acc": 0.8004,
+  "final_unlabeled_val_loss": 0.7988,
+  "final_unlabeled_val_rot_acc": 0.6757,
+  "pretrain_time_sec": 58.04
+}

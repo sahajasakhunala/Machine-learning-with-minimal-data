@@ -4,12 +4,55 @@ from __future__ import annotations
 
 import json
 
+import numpy as np
 import pandas as pd
+from scipy import stats
 
 from src.analyze_batch3 import compute_splits_sha256, paired_comparison
 from src.config import DEFAULT_SEEDS, N_LADDER, RESULTS_CSV, RESULTS_DIR
 
 PHASE6_TECHNIQUES = ("phase2_baseline", "phase6_ssl_probe", "phase6_ssl_finetune")
+
+
+def apply_holm_correction(rows: list[dict], df_all: pd.DataFrame, tech_a: str, tech_b: str) -> list[dict]:
+    """Compute paired two-sided p-values and Holm-Bonferroni adjusted p-values across rungs."""
+    a_df = df_all[df_all["technique"] == tech_a].copy()
+    b_df = df_all[df_all["technique"] == tech_b].copy()
+    a_df["n"] = a_df["n"].astype(str)
+    b_df["n"] = b_df["n"].astype(str)
+
+    p_raw = []
+    for row in rows:
+        nk = row["n"]
+        sa = a_df[a_df["n"] == nk].sort_values("seed")
+        sb = b_df[b_df["n"] == nk].sort_values("seed")
+        diffs = (sa["test_accuracy"].to_numpy() - sb["test_accuracy"].to_numpy())
+        if np.std(diffs, ddof=1) < 1e-12:
+            p_val = 1.0
+        else:
+            _, p_val = stats.ttest_1samp(diffs, 0.0)
+        p_raw.append(float(p_val))
+
+    m = len(p_raw)
+    order = np.argsort(p_raw)
+    p_holm = np.zeros(m, dtype=float)
+    running_max = 0.0
+    for rank, idx in enumerate(order):
+        adj = min(1.0, (m - rank) * p_raw[idx])
+        running_max = max(running_max, adj)
+        p_holm[idx] = running_max
+
+    for i, row in enumerate(rows):
+        row["p_raw"] = round(p_raw[i], 5)
+        row["p_holm"] = round(float(p_holm[i]), 5)
+        ci_lo, ci_hi = row["ci_95"]
+        if p_holm[i] < 0.05 and row["mean_diff"] < 0:
+            row["verdict_holm"] = f"falsified ({tech_b} > {tech_a}, Holm p={p_holm[i]:.4f})"
+        elif p_holm[i] < 0.05 and row["mean_diff"] > 0:
+            row["verdict_holm"] = f"confirmed gain ({tech_a} > {tech_b}, Holm p={p_holm[i]:.4f})"
+        else:
+            row["verdict_holm"] = f"inconclusive after Holm (p_holm={p_holm[i]:.4f})"
+    return rows
 
 
 def assert_phase6_protocol_matched(df: pd.DataFrame, expected_steps: int = 2500) -> None:
@@ -49,6 +92,7 @@ def main() -> None:
     }
     for a, b, desc in pairs:
         res = paired_comparison(df, a, b)
+        apply_holm_correction(res, df, a, b)
         for row in res:
             ci_lo, ci_hi = row["ci_95"]
             if ci_hi < 0.0:
@@ -58,11 +102,11 @@ def main() -> None:
             else:
                 row["verdict"] = "inconclusive at 5 seeds (CI crosses 0)"
         report["comparisons"][f"{a}__vs__{b}"] = {"description": desc, "rungs": res}
-        print(f"\n=== Paired Intervals (df=4): {a} - {b} ({desc}) ===")
+        print(f"\n=== Paired Intervals (df=4, shared encoder caveat): {a} - {b} ({desc}) ===")
         for row in res:
             print(
                 f"  n={row['n']:>4}: diff={row['mean_diff']:+.4f} ± {row['std_diff']:.4f} "
-                f"CI95={row['ci_95']} -> {row['verdict']}"
+                f"CI95={row['ci_95']} p_holm={row['p_holm']:.4f} -> {row['verdict_holm']}"
             )
 
     out_path = RESULTS_DIR / "batch5_paired_analysis.json"
