@@ -178,6 +178,7 @@ def plot_phase8_curves() -> None:
 def main() -> None:
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     print(f"Running Phase 8 on device={device}")
+    bundle = build_and_save_splits()
     train_pool, val_data, test_data = _load_or_extract_features(device)
 
     all_rows: List[dict] = []
@@ -187,7 +188,7 @@ def main() -> None:
             n_num = TRAIN_POOL_SIZE if nk == "full" else int(nk)
             for seed in DEFAULT_SEEDS:
                 t0 = time.time()
-                pos = get_subset_indices(n_num, seed)
+                pos = get_subset_indices(bundle, nk, seed)
                 x_sup = train_pool["x"][pos]
                 y_sup = train_pool["y"][pos]
 
