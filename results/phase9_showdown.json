@@ -1,0 +1,106 @@
+{
+  "locked_threshold_accuracy": 0.64929,
+  "cross_phase_holm_policy": "Minimum-n threshold crossings are descriptive across phases (not cross-phase Holm-corrected); each row's paired contrast against its matched reference uses its within-phase Holm-corrected df=4 interval.",
+  "n_lt_C_note": "Rungs n=1 and n=2 are below C=5 classes (ceiling-limited).",
+  "showdown_table": [
+    {
+      "technique": "phase2_baseline",
+      "label": "Phase 2: Scratch Baseline",
+      "protocol": "32x32 SmallCNN, 2500 steps",
+      "min_n_mean_crossing": "full",
+      "mean_acc_at_crossing": 72.14,
+      "std_acc_at_crossing": 3.71,
+      "matched_reference": "\u2014 (Anchor)",
+      "paired_diff_ci95": "\u2014",
+      "within_phase_holm_verdict": "Anchor (0.90 x full)"
+    },
+    {
+      "technique": "phase4_aug_light",
+      "label": "Phase 4a: Light Aug (Crop+Flip)",
+      "protocol": "32x32 SmallCNN, 2500 steps",
+      "min_n_mean_crossing": "full",
+      "mean_acc_at_crossing": 70.82,
+      "std_acc_at_crossing": 4.59,
+      "matched_reference": "phase2_baseline",
+      "paired_diff_ci95": "\u2014",
+      "within_phase_holm_verdict": "\u2014"
+    },
+    {
+      "technique": "phase4_aug_strong",
+      "label": "Phase 4b: Strong Aug (+Jitter+Cutout)",
+      "protocol": "32x32 SmallCNN, 2500 steps",
+      "min_n_mean_crossing": "full",
+      "mean_acc_at_crossing": 69.13,
+      "std_acc_at_crossing": 2.41,
+      "matched_reference": "phase2_baseline",
+      "paired_diff_ci95": "-3.01 pts [-9.06, +3.03]",
+      "within_phase_holm_verdict": "no detectable difference (inconclusive at 5 seeds)"
+    },
+    {
+      "technique": "phase5_linear_probe",
+      "label": "Phase 5a: ResNet-18 Linear Probe",
+      "protocol": "224x224 frozen ResNet-18, 2500 steps",
+      "min_n_mean_crossing": "20",
+      "mean_acc_at_crossing": 70.95,
+      "std_acc_at_crossing": 3.05,
+      "matched_reference": "phase2_baseline (recipe)",
+      "paired_diff_ci95": "+32.11 pts [+24.40, +39.82]",
+      "within_phase_holm_verdict": "phase5_linear_probe > phase2_baseline"
+    },
+    {
+      "technique": "phase5_finetune",
+      "label": "Phase 5b: ResNet-18 Fine-Tune",
+      "protocol": "128x128 ResNet-18, 2500 steps",
+      "min_n_mean_crossing": "20",
+      "mean_acc_at_crossing": 65.59,
+      "std_acc_at_crossing": 1.34,
+      "matched_reference": "phase2_baseline (recipe)",
+      "paired_diff_ci95": "+26.75 pts [+20.43, +33.08]",
+      "within_phase_holm_verdict": "phase5_finetune > phase2_baseline"
+    },
+    {
+      "technique": "phase6_ssl_probe",
+      "label": "Phase 6a: RotNet Frozen Probe",
+      "protocol": "32x32, 2840 pretext + 2500 steps (1 enc seed)",
+      "min_n_mean_crossing": "Not reached",
+      "mean_acc_at_crossing": null,
+      "std_acc_at_crossing": null,
+      "matched_reference": "phase2_baseline",
+      "paired_diff_ci95": "\u2014",
+      "within_phase_holm_verdict": "\u2014"
+    },
+    {
+      "technique": "phase6_ssl_finetune",
+      "label": "Phase 6b: RotNet Fine-Tune",
+      "protocol": "32x32, 2840 pretext + 2500 steps (1 enc seed)",
+      "min_n_mean_crossing": "full",
+      "mean_acc_at_crossing": 75.1,
+      "std_acc_at_crossing": 0.33,
+      "matched_reference": "phase2_baseline",
+      "paired_diff_ci95": "+2.96 pts [-1.61, +7.53]",
+      "within_phase_holm_verdict": "inconclusive after Holm (p_holm=1.0000, m=30)"
+    },
+    {
+      "technique": "phase8_protonet_frozen",
+      "label": "Phase 8a: Frozen ProtoNet",
+      "protocol": "224x224 frozen ResNet-18, 0 steps",
+      "min_n_mean_crossing": "20",
+      "mean_acc_at_crossing": 71.81,
+      "std_acc_at_crossing": 2.37,
+      "matched_reference": "phase5_linear_probe",
+      "paired_diff_ci95": "+0.86 pts [-2.34, +4.07]",
+      "within_phase_holm_verdict": "inconclusive after Holm (p_holm=1.0000, m=20)"
+    },
+    {
+      "technique": "phase8_knn_cosine",
+      "label": "Phase 8b: Frozen Cosine k-NN",
+      "protocol": "224x224 frozen ResNet-18, 0 steps",
+      "min_n_mean_crossing": "20",
+      "mean_acc_at_crossing": 68.38,
+      "std_acc_at_crossing": 3.65,
+      "matched_reference": "phase5_linear_probe",
+      "paired_diff_ci95": "-2.57 pts [-4.20, -0.94]",
+      "within_phase_holm_verdict": "inconclusive after Holm (p_holm=0.1533, m=20)"
+    }
+  ]
+}

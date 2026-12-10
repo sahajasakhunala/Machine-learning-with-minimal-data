@@ -1,0 +1,474 @@
+{
+  "splits_sha256": "c81a81538bc607b15c6b40738104c8d8ca510806638e0837bacc9c665bf45513",
+  "holm_family": "2_contrasts_x_10_rungs (20 tests)",
+  "protocol_exception_note": "Non-parametric methods (steps=0, ckpt=non_parametric) are compared to parametric phase5_linear_probe (steps=2500) on identical cached frozen 224x224 ResNet-18 features, not on step budget.",
+  "comparisons": {
+    "phase8_protonet_frozen__vs__phase5_linear_probe": {
+      "description": "Parametric vs. non-parametric on identical frozen ResNet-18 features (ProtoNet 0 steps vs. Probe 2500 SGD steps)",
+      "rungs": [
+        {
+          "n": "1",
+          "mean_diff": 0.0,
+          "std_diff": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)",
+          "p_raw": 1.0,
+          "p_holm": 1.0,
+          "verdict_holm": "inconclusive after Holm (p_holm=1.0000, m=20)"
+        },
+        {
+          "n": "2",
+          "mean_diff": -0.0011,
+          "std_diff": 0.0349,
+          "ci_95": [
+            -0.0444,
+            0.0421
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0036,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)",
+          "p_raw": 0.94552,
+          "p_holm": 1.0,
+          "verdict_holm": "inconclusive after Holm (p_holm=1.0000, m=20)"
+        },
+        {
+          "n": "5",
+          "mean_diff": 0.0173,
+          "std_diff": 0.0455,
+          "ci_95": [
+            -0.0392,
+            0.0739
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0161,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)",
+          "p_raw": 0.44266,
+          "p_holm": 1.0,
+          "verdict_holm": "inconclusive after Holm (p_holm=1.0000, m=20)"
+        },
+        {
+          "n": "10",
+          "mean_diff": 0.0068,
+          "std_diff": 0.021,
+          "ci_95": [
+            -0.0193,
+            0.0328
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0044,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)",
+          "p_raw": 0.51095,
+          "p_holm": 1.0,
+          "verdict_holm": "inconclusive after Holm (p_holm=1.0000, m=20)"
+        },
+        {
+          "n": "20",
+          "mean_diff": 0.0086,
+          "std_diff": 0.0258,
+          "ci_95": [
+            -0.0234,
+            0.0407
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0131,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)",
+          "p_raw": 0.49584,
+          "p_holm": 1.0,
+          "verdict_holm": "inconclusive after Holm (p_holm=1.0000, m=20)"
+        },
+        {
+          "n": "50",
+          "mean_diff": 0.0051,
+          "std_diff": 0.0059,
+          "ci_95": [
+            -0.0022,
+            0.0124
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0065,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)",
+          "p_raw": 0.12272,
+          "p_holm": 1.0,
+          "verdict_holm": "inconclusive after Holm (p_holm=1.0000, m=20)"
+        },
+        {
+          "n": "100",
+          "mean_diff": 0.0037,
+          "std_diff": 0.013,
+          "ci_95": [
+            -0.0124,
+            0.0198
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.004,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)",
+          "p_raw": 0.56158,
+          "p_holm": 1.0,
+          "verdict_holm": "inconclusive after Holm (p_holm=1.0000, m=20)"
+        },
+        {
+          "n": "200",
+          "mean_diff": -0.0052,
+          "std_diff": 0.0101,
+          "ci_95": [
+            -0.0177,
+            0.0073
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.0058,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)",
+          "p_raw": 0.31511,
+          "p_holm": 1.0,
+          "verdict_holm": "inconclusive after Holm (p_holm=1.0000, m=20)"
+        },
+        {
+          "n": "500",
+          "mean_diff": -0.0155,
+          "std_diff": 0.0057,
+          "ci_95": [
+            -0.0225,
+            -0.0085
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.0147,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase8_protonet_frozen",
+          "p_raw": 0.0036,
+          "p_holm": 0.05762,
+          "verdict_holm": "inconclusive after Holm (p_holm=0.0576, m=20)"
+        },
+        {
+          "n": "full",
+          "mean_diff": -0.055,
+          "std_diff": 0.0013,
+          "ci_95": [
+            -0.0566,
+            -0.0534
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.055,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase8_protonet_frozen",
+          "p_raw": 0.0,
+          "p_holm": 0.0,
+          "verdict_holm": "falsified (phase5_linear_probe > phase8_protonet_frozen, Holm p=0.0000, m=20)"
+        }
+      ]
+    },
+    "phase8_knn_cosine__vs__phase5_linear_probe": {
+      "description": "Parametric vs. non-parametric on identical frozen ResNet-18 features (Cosine k-NN 0 steps vs. Probe 2500 SGD steps)",
+      "rungs": [
+        {
+          "n": "1",
+          "mean_diff": 0.0,
+          "std_diff": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)",
+          "p_raw": 1.0,
+          "p_holm": 1.0,
+          "verdict_holm": "inconclusive after Holm (p_holm=1.0000, m=20)"
+        },
+        {
+          "n": "2",
+          "mean_diff": -0.0011,
+          "std_diff": 0.0349,
+          "ci_95": [
+            -0.0444,
+            0.0421
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0036,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)",
+          "p_raw": 0.94552,
+          "p_holm": 1.0,
+          "verdict_holm": "inconclusive after Holm (p_holm=1.0000, m=20)"
+        },
+        {
+          "n": "5",
+          "mean_diff": 0.0173,
+          "std_diff": 0.0455,
+          "ci_95": [
+            -0.0392,
+            0.0739
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0161,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)",
+          "p_raw": 0.44266,
+          "p_holm": 1.0,
+          "verdict_holm": "inconclusive after Holm (p_holm=1.0000, m=20)"
+        },
+        {
+          "n": "10",
+          "mean_diff": -0.0089,
+          "std_diff": 0.0193,
+          "ci_95": [
+            -0.0329,
+            0.0151
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.014,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)",
+          "p_raw": 0.35959,
+          "p_holm": 1.0,
+          "verdict_holm": "inconclusive after Holm (p_holm=1.0000, m=20)"
+        },
+        {
+          "n": "20",
+          "mean_diff": -0.0257,
+          "std_diff": 0.0131,
+          "ci_95": [
+            -0.042,
+            -0.0094
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.0286,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase8_knn_cosine",
+          "p_raw": 0.01179,
+          "p_holm": 0.15327,
+          "verdict_holm": "inconclusive after Holm (p_holm=0.1533, m=20)"
+        },
+        {
+          "n": "50",
+          "mean_diff": -0.0422,
+          "std_diff": 0.0161,
+          "ci_95": [
+            -0.0622,
+            -0.0222
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.0386,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase8_knn_cosine",
+          "p_raw": 0.00423,
+          "p_holm": 0.06201,
+          "verdict_holm": "inconclusive after Holm (p_holm=0.0620, m=20)"
+        },
+        {
+          "n": "100",
+          "mean_diff": -0.0396,
+          "std_diff": 0.0088,
+          "ci_95": [
+            -0.0505,
+            -0.0286
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.037,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase8_knn_cosine",
+          "p_raw": 0.00055,
+          "p_holm": 0.00989,
+          "verdict_holm": "falsified (phase5_linear_probe > phase8_knn_cosine, Holm p=0.0099, m=20)"
+        },
+        {
+          "n": "200",
+          "mean_diff": -0.0436,
+          "std_diff": 0.0165,
+          "ci_95": [
+            -0.0641,
+            -0.0231
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.0497,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase8_knn_cosine",
+          "p_raw": 0.00413,
+          "p_holm": 0.06201,
+          "verdict_holm": "inconclusive after Holm (p_holm=0.0620, m=20)"
+        },
+        {
+          "n": "500",
+          "mean_diff": -0.033,
+          "std_diff": 0.0077,
+          "ci_95": [
+            -0.0426,
+            -0.0235
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.0354,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase8_knn_cosine",
+          "p_raw": 0.00066,
+          "p_holm": 0.01117,
+          "verdict_holm": "falsified (phase5_linear_probe > phase8_knn_cosine, Holm p=0.0112, m=20)"
+        },
+        {
+          "n": "full",
+          "mean_diff": -0.0157,
+          "std_diff": 0.0013,
+          "ci_95": [
+            -0.0173,
+            -0.014
+          ],
+          "heldout_seeds_1_4_mean_diff": -0.0157,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase5_linear_probe > phase8_knn_cosine",
+          "p_raw": 1e-05,
+          "p_holm": 0.00023,
+          "verdict_holm": "falsified (phase5_linear_probe > phase8_knn_cosine, Holm p=0.0002, m=20)"
+        }
+      ]
+    }
+  },
+  "descriptive_references": {
+    "phase8_protonet_frozen__vs__phase2_baseline": {
+      "description": "Descriptive recipe-level reference (outside 20-test Holm family; 224x224 frozen ResNet-18 vs. 32x32 scratch SmallCNN)",
+      "rungs": [
+        {
+          "n": "1",
+          "mean_diff": 0.0,
+          "std_diff": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "no detectable difference (inconclusive at 5 seeds)"
+        },
+        {
+          "n": "2",
+          "mean_diff": 0.0609,
+          "std_diff": 0.0399,
+          "ci_95": [
+            0.0113,
+            0.1105
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.0589,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase8_protonet_frozen > phase2_baseline"
+        },
+        {
+          "n": "5",
+          "mean_diff": 0.2762,
+          "std_diff": 0.0769,
+          "ci_95": [
+            0.1808,
+            0.3716
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.2604,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase8_protonet_frozen > phase2_baseline"
+        },
+        {
+          "n": "10",
+          "mean_diff": 0.3331,
+          "std_diff": 0.0397,
+          "ci_95": [
+            0.2838,
+            0.3824
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.3265,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase8_protonet_frozen > phase2_baseline"
+        },
+        {
+          "n": "20",
+          "mean_diff": 0.3297,
+          "std_diff": 0.0595,
+          "ci_95": [
+            0.2559,
+            0.4036
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.3325,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase8_protonet_frozen > phase2_baseline"
+        },
+        {
+          "n": "50",
+          "mean_diff": 0.3332,
+          "std_diff": 0.0391,
+          "ci_95": [
+            0.2846,
+            0.3818
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.324,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase8_protonet_frozen > phase2_baseline"
+        },
+        {
+          "n": "100",
+          "mean_diff": 0.3003,
+          "std_diff": 0.0133,
+          "ci_95": [
+            0.2838,
+            0.3168
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.3037,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase8_protonet_frozen > phase2_baseline"
+        },
+        {
+          "n": "200",
+          "mean_diff": 0.2809,
+          "std_diff": 0.0144,
+          "ci_95": [
+            0.2629,
+            0.2988
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.2858,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase8_protonet_frozen > phase2_baseline"
+        },
+        {
+          "n": "500",
+          "mean_diff": 0.2419,
+          "std_diff": 0.0177,
+          "ci_95": [
+            0.22,
+            0.2639
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.2473,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase8_protonet_frozen > phase2_baseline"
+        },
+        {
+          "n": "full",
+          "mean_diff": 0.1289,
+          "std_diff": 0.0371,
+          "ci_95": [
+            0.0829,
+            0.1749
+          ],
+          "heldout_seeds_1_4_mean_diff": 0.1362,
+          "mean_steps_a": 0.0,
+          "mean_steps_b": 2500.0,
+          "verdict": "phase8_protonet_frozen > phase2_baseline"
+        }
+      ]
+    }
+  }
+}

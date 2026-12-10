@@ -1,551 +1,651 @@
-technique,n,n_numeric,seed,test_accuracy,macro_f1,val_accuracy,train_time_sec,notes,steps
-phase2_baseline,1,1,0,0.2,0.0666666666666666,0.2,629.691,steps=2500; n < C (1 < 5): missing-class ceiling 20%,2500.0
-phase2_baseline,1,1,1,0.2,0.0666666666666666,0.2,428.251,steps=2500; n < C (1 < 5): missing-class ceiling 20%,2500.0
-phase2_baseline,1,1,2,0.2,0.0666666666666666,0.2,274.97,steps=2500; n < C (1 < 5): missing-class ceiling 20%,2500.0
-phase2_baseline,1,1,3,0.2,0.0666666666666666,0.2,234.51,steps=2500; n < C (1 < 5): missing-class ceiling 20%,2500.0
-phase2_baseline,1,1,4,0.2,0.0666666666666666,0.2,226.937,steps=2500; n < C (1 < 5): missing-class ceiling 20%,2500.0
-phase2_baseline,2,2,0,0.2515,0.1471905031337078,0.2523333333333333,224.028,steps=2500; n < C (2 < 5): missing-class ceiling 40%,2500.0
-phase2_baseline,2,2,1,0.2361666666666666,0.1291279069767442,0.2316666666666666,213.522,steps=2500; n < C (2 < 5): missing-class ceiling 40%,2500.0
-phase2_baseline,2,2,2,0.184,0.1059528043226376,0.184,213.724,steps=2500; n < C (2 < 5): missing-class ceiling 40%,2500.0
-phase2_baseline,2,2,3,0.1966666666666666,0.0897986875845792,0.1893333333333333,219.496,steps=2500; n < C (2 < 5): missing-class ceiling 40%,2500.0
-phase2_baseline,2,2,4,0.2025,0.0883235584158179,0.2103333333333333,219.793,steps=2500; n < C (2 < 5): missing-class ceiling 40%,2500.0
-phase2_baseline,5,5,0,0.3073333333333333,0.2871046369926865,0.3206666666666666,210.381,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,5,5,1,0.2708333333333333,0.2169382134243299,0.2606666666666666,162.372,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,5,5,2,0.3078333333333333,0.2851383264222558,0.2906666666666667,175.018,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,5,5,3,0.2513333333333333,0.2434303782346013,0.2466666666666666,173.277,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,5,5,4,0.3271666666666666,0.3217838430513409,0.332,158.372,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,10,10,0,0.2981666666666667,0.2805604516146373,0.2883333333333333,132.781,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,10,10,1,0.3728333333333333,0.3611243134786479,0.369,100.162,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,10,10,2,0.2903333333333333,0.2844523516210953,0.295,147.257,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,10,10,3,0.2778333333333333,0.2805136122018538,0.277,173.204,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,10,10,4,0.3263333333333333,0.323553140043546,0.331,164.181,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,20,20,0,0.4113333333333333,0.4073955954012421,0.4216666666666667,164.579,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,20,20,1,0.4503333333333333,0.4343209605722068,0.433,165.401,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,20,20,2,0.3623333333333333,0.3596562895432446,0.3663333333333333,157.83,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,20,20,3,0.3565,0.3509353823435415,0.3476666666666667,154.639,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,20,20,4,0.3615,0.3637396727426886,0.3746666666666666,157.764,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,50,50,0,0.4455,0.4447199270237171,0.4446666666666666,159.645,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,50,50,1,0.4906666666666666,0.4855278193291638,0.494,158.015,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,50,50,2,0.4596666666666666,0.4582708570584386,0.4573333333333333,159.076,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,50,50,3,0.4635,0.463746460236186,0.471,215.16,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,50,50,4,0.4346666666666666,0.4335063336714045,0.44,233.174,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,100,100,0,0.5401666666666667,0.5343370342676568,0.5376666666666666,267.881,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,100,100,1,0.514,0.5095476484091865,0.53,251.969,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,100,100,2,0.535,0.5354341168951638,0.5396666666666666,287.949,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,100,100,3,0.5181666666666667,0.5152434689024915,0.5143333333333333,252.518,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,100,100,4,0.5071666666666667,0.5042828955137928,0.5073333333333333,251.258,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,200,200,0,0.5691666666666667,0.5701395716560781,0.565,252.955,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,200,200,1,0.5586666666666666,0.5586805958892539,0.56,237.171,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,200,200,2,0.546,0.546649977301964,0.558,248.245,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,200,200,3,0.5473333333333333,0.5438854903946768,0.5466666666666666,244.759,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,200,200,4,0.5483333333333333,0.5432449021902153,0.5603333333333333,255.833,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,500,500,0,0.6201666666666666,0.621139964401028,0.6246666666666667,251.623,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,500,500,1,0.5766666666666667,0.5733569067778836,0.5856666666666667,244.084,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,500,500,2,0.6146666666666667,0.6137919469139225,0.62,263.778,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,500,500,3,0.6078333333333333,0.6046703401763025,0.6106666666666667,251.393,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,500,500,4,0.5991666666666666,0.5938962074284067,0.6103333333333333,240.433,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,full,11000,0,0.7505,0.7475472332826745,0.7433333333333333,248.262,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,full,11000,1,0.6595,0.6434626121868898,0.6636666666666666,251.924,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,full,11000,2,0.7296666666666667,0.7316699199718618,0.7226666666666667,250.19,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,full,11000,3,0.7188333333333333,0.7128855220149285,0.7063333333333334,248.71,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase2_baseline,full,11000,4,0.7486666666666667,0.7474185956216918,0.7353333333333333,180.521,steps=2500; batch=64; no_aug; no_reg,2500.0
-phase3_regularization_es,1,1,0,0.2,0.0666666666666666,0.2,88.732,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=800,800.0
-phase3_regularization_es,1,1,1,0.2,0.0666666666666666,0.2,81.267,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=700,700.0
-phase3_regularization_es,1,1,2,0.2,0.0666666666666666,0.2,119.101,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=1100,1100.0
-phase3_regularization_es,1,1,3,0.2,0.0666666666666666,0.2,80.589,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=700,700.0
-phase3_regularization_es,1,1,4,0.2,0.0666666666666666,0.2,76.838,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=700,700.0
-phase3_regularization_es,2,2,0,0.2481666666666666,0.1380905307365144,0.2496666666666666,76.199,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=700,700.0
-phase3_regularization_es,2,2,1,0.238,0.1318397080722843,0.2326666666666666,77.091,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=700,700.0
-phase3_regularization_es,2,2,2,0.2216666666666666,0.1281879760337508,0.234,108.605,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=1000,1000.0
-phase3_regularization_es,2,2,3,0.1976666666666666,0.0927426657585752,0.1943333333333333,68.862,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=700,700.0
-phase3_regularization_es,2,2,4,0.2013333333333333,0.0858031173809037,0.2066666666666666,70.82,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=700,700.0
-phase3_regularization_es,5,5,0,0.2881666666666667,0.2625558122008001,0.2943333333333333,167.605,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=1500,1500.0
-phase3_regularization_es,5,5,1,0.2745,0.2352881517714164,0.2693333333333333,130.523,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=1200,1200.0
-phase3_regularization_es,5,5,2,0.3473333333333333,0.3179731286839304,0.3256666666666666,144.389,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=1300,1300.0
-phase3_regularization_es,5,5,3,0.3018333333333333,0.2987973726590102,0.294,276.013,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,5,5,4,0.3001666666666667,0.2736564848497338,0.296,264.043,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=2400,2400.0
-phase3_regularization_es,10,10,0,0.2943333333333333,0.289128465377016,0.2886666666666667,157.577,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=2000,2000.0
-phase3_regularization_es,10,10,1,0.3743333333333333,0.3634118728283306,0.3713333333333333,133.767,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=1700,1700.0
-phase3_regularization_es,10,10,2,0.3275,0.3241940241365704,0.31,198.394,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,10,10,3,0.3263333333333333,0.3097626684380956,0.3173333333333333,180.266,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,10,10,4,0.328,0.3336591605812166,0.333,124.011,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=1700,1700.0
-phase3_regularization_es,20,20,0,0.4376666666666666,0.4367569342017178,0.4303333333333333,116.864,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=1500,1500.0
-phase3_regularization_es,20,20,1,0.4595,0.4377750616838626,0.4526666666666666,135.095,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=1700,1700.0
-phase3_regularization_es,20,20,2,0.4096666666666667,0.4053392690073303,0.4043333333333333,198.032,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,20,20,3,0.3531666666666667,0.350746849833223,0.3483333333333333,181.382,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=2300,2300.0
-phase3_regularization_es,20,20,4,0.3778333333333333,0.3804462181022029,0.3846666666666666,201.773,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,50,50,0,0.4575,0.4583500259381207,0.455,161.222,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2000,2000.0
-phase3_regularization_es,50,50,1,0.4916666666666666,0.4797860754788192,0.4873333333333333,201.52,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,50,50,2,0.4635,0.4551702817533585,0.472,121.068,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=1500,1500.0
-phase3_regularization_es,50,50,3,0.4808333333333333,0.477241022370647,0.4756666666666667,78.703,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=1000,1000.0
-phase3_regularization_es,50,50,4,0.4485,0.4445255872811502,0.4466666666666666,197.185,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,100,100,0,0.5418333333333333,0.5385148737702385,0.5373333333333333,172.874,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; early_stop_steps=2200,2200.0
-phase3_regularization_es,100,100,1,0.5311666666666667,0.5208438629065831,0.537,148.615,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; early_stop_steps=1900,1900.0
-phase3_regularization_es,100,100,2,0.519,0.5205952108338119,0.523,71.549,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; early_stop_steps=900,900.0
-phase3_regularization_es,100,100,3,0.5143333333333333,0.5030170158697083,0.518,79.801,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; early_stop_steps=1000,1000.0
-phase3_regularization_es,100,100,4,0.5113333333333333,0.5171396218247247,0.509,87.335,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; early_stop_steps=1100,1100.0
-phase3_regularization_es,200,200,0,0.5706666666666667,0.5711832629898705,0.5653333333333334,196.043,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,200,200,1,0.5453333333333333,0.5399130702269223,0.5413333333333333,55.301,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=700,700.0
-phase3_regularization_es,200,200,2,0.5446666666666666,0.5383740527906753,0.555,158.252,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=2000,2000.0
-phase3_regularization_es,200,200,3,0.4915,0.4488873092054761,0.4996666666666666,56.792,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=700,700.0
-phase3_regularization_es,200,200,4,0.5053333333333333,0.4927320842642315,0.515,64.566,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=700,700.0
-phase3_regularization_es,500,500,0,0.568,0.5171151743577561,0.553,13.198,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,500,500,1,0.5793333333333334,0.5765779888359859,0.5806666666666667,9.385,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,500,500,2,0.5521666666666667,0.5338128935703367,0.543,9.426,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,500,500,3,0.5766666666666667,0.561731312939112,0.5666666666666667,9.324,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,500,500,4,0.5698333333333333,0.5775900425836209,0.5786666666666667,9.272,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,full,11000,0,0.7526666666666667,0.7524370207549238,0.7436666666666667,9.503,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,full,11000,1,0.664,0.659257729639918,0.6593333333333333,9.515,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,full,11000,2,0.7286666666666667,0.7253822007024671,0.72,9.63,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,full,11000,3,0.732,0.7260978561766727,0.7266666666666667,9.361,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0
-phase3_regularization_es,full,11000,4,0.7063333333333334,0.7048914055274103,0.6983333333333334,9.55,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0
-phase4_aug_light_es,1,1,0,0.2,0.0666666666666666,0.2,279.203,n < C (1 < 5); aug=light; reg=very_strong; early_stop_steps=2300,2300.0
-phase4_aug_light_es,1,1,1,0.2,0.0666666666666666,0.2,112.452,n < C (1 < 5); aug=light; reg=very_strong; early_stop_steps=900,900.0
-phase4_aug_light_es,1,1,2,0.2,0.0666666666666666,0.2,223.305,n < C (1 < 5); aug=light; reg=very_strong; early_stop_steps=1900,1900.0
-phase4_aug_light_es,1,1,3,0.2,0.0666666666666666,0.2,85.242,n < C (1 < 5); aug=light; reg=very_strong; early_stop_steps=700,700.0
-phase4_aug_light_es,1,1,4,0.2,0.0666666666666666,0.2,283.938,n < C (1 < 5); aug=light; reg=very_strong; early_stop_steps=2300,2300.0
-phase4_aug_light_es,2,2,0,0.241,0.1294366269539185,0.2413333333333333,86.018,n < C (2 < 5); aug=light; reg=light; early_stop_steps=700,700.0
-phase4_aug_light_es,2,2,1,0.2398333333333333,0.1340814008256448,0.2353333333333333,84.941,n < C (2 < 5); aug=light; reg=light; early_stop_steps=700,700.0
-phase4_aug_light_es,2,2,2,0.2046666666666666,0.1200831586253206,0.2103333333333333,85.335,n < C (2 < 5); aug=light; reg=light; early_stop_steps=700,700.0
-phase4_aug_light_es,2,2,3,0.2018333333333333,0.0967403602304487,0.194,88.724,n < C (2 < 5); aug=light; reg=light; early_stop_steps=700,700.0
-phase4_aug_light_es,2,2,4,0.2038333333333333,0.0894213756090909,0.2076666666666666,87.652,n < C (2 < 5); aug=light; reg=light; early_stop_steps=700,700.0
-phase4_aug_light_es,5,5,0,0.2955,0.2842215664510811,0.309,298.291,aug=light; reg=very_strong; early_stop_steps=2500,2500.0
-phase4_aug_light_es,5,5,1,0.2776666666666667,0.2277123947499372,0.273,179.536,aug=light; reg=very_strong; early_stop_steps=1500,1500.0
-phase4_aug_light_es,5,5,2,0.3563333333333333,0.3387405359823074,0.3373333333333333,298.393,aug=light; reg=very_strong; early_stop_steps=2500,2500.0
-phase4_aug_light_es,5,5,3,0.2933333333333333,0.2967660684375841,0.283,235.556,aug=light; reg=very_strong; early_stop_steps=2500,2500.0
-phase4_aug_light_es,5,5,4,0.3266666666666666,0.3168837185514815,0.3313333333333333,133.496,aug=light; reg=very_strong; early_stop_steps=1500,1500.0
-phase4_aug_light_es,10,10,0,0.2898333333333333,0.2755302928537805,0.2766666666666666,155.797,aug=light; reg=strong; early_stop_steps=1800,1800.0
-phase4_aug_light_es,10,10,1,0.3798333333333333,0.3722050887763106,0.3893333333333333,212.868,aug=light; reg=strong; early_stop_steps=2500,2500.0
-phase4_aug_light_es,10,10,2,0.3016666666666667,0.2909949176762743,0.2986666666666667,214.09,aug=light; reg=strong; early_stop_steps=2500,2500.0
-phase4_aug_light_es,10,10,3,0.3291666666666666,0.3318682551540236,0.3313333333333333,230.586,aug=light; reg=strong; early_stop_steps=2500,2500.0
-phase4_aug_light_es,10,10,4,0.3413333333333333,0.3500871602931206,0.336,287.408,aug=light; reg=strong; early_stop_steps=2500,2500.0
-phase4_aug_light_es,20,20,0,0.3963333333333333,0.4061628409658867,0.402,200.844,aug=light; reg=strong; early_stop_steps=1800,1800.0
-phase4_aug_light_es,20,20,1,0.4656666666666667,0.4544519426880207,0.4616666666666666,273.011,aug=light; reg=strong; early_stop_steps=2500,2500.0
-phase4_aug_light_es,20,20,2,0.3751666666666666,0.3659000338326507,0.3853333333333333,231.863,aug=light; reg=strong; early_stop_steps=2100,2100.0
-phase4_aug_light_es,20,20,3,0.3796666666666666,0.3669615394646496,0.3793333333333333,277.314,aug=light; reg=strong; early_stop_steps=2500,2500.0
-phase4_aug_light_es,20,20,4,0.3681666666666666,0.3682945255972247,0.3883333333333333,234.315,aug=light; reg=strong; early_stop_steps=2100,2100.0
-phase4_aug_light_es,50,50,0,0.4453333333333333,0.4338756780677754,0.4386666666666666,78.614,aug=light; reg=light; early_stop_steps=700,700.0
-phase4_aug_light_es,50,50,1,0.4968333333333333,0.4880568275210738,0.5016666666666667,224.688,aug=light; reg=light; early_stop_steps=2000,2000.0
-phase4_aug_light_es,50,50,2,0.4328333333333333,0.4233635889115665,0.431,77.794,aug=light; reg=light; early_stop_steps=700,700.0
-phase4_aug_light_es,50,50,3,0.4846666666666667,0.4856000638522405,0.4773333333333333,264.451,aug=light; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_light_es,50,50,4,0.447,0.4434659140708973,0.4413333333333333,141.431,aug=light; reg=light; early_stop_steps=2300,2300.0
-phase4_aug_light_es,100,100,0,0.5178333333333334,0.5147142630640628,0.518,43.111,aug=light; reg=moderate; early_stop_steps=700,700.0
-phase4_aug_light_es,100,100,1,0.5231666666666667,0.5251661168242009,0.5256666666666666,81.837,aug=light; reg=moderate; early_stop_steps=1200,1200.0
-phase4_aug_light_es,100,100,2,0.5181666666666667,0.5176030541139856,0.5133333333333333,87.322,aug=light; reg=moderate; early_stop_steps=1400,1400.0
-phase4_aug_light_es,100,100,3,0.4731666666666667,0.4774269671683003,0.469,43.663,aug=light; reg=moderate; early_stop_steps=700,700.0
-phase4_aug_light_es,100,100,4,0.5283333333333333,0.5220300004618488,0.5296666666666666,75.778,aug=light; reg=moderate; early_stop_steps=800,800.0
-phase4_aug_light_es,200,200,0,0.5586666666666666,0.5555857266089351,0.5526666666666666,73.307,aug=light; reg=very_strong; early_stop_steps=700,700.0
-phase4_aug_light_es,200,200,1,0.5428333333333333,0.5270322547014274,0.541,85.685,aug=light; reg=very_strong; early_stop_steps=800,800.0
-phase4_aug_light_es,200,200,2,0.5443333333333333,0.5105184890670695,0.55,77.206,aug=light; reg=very_strong; early_stop_steps=700,700.0
-phase4_aug_light_es,200,200,3,0.5348333333333334,0.5375989395154622,0.548,93.388,aug=light; reg=very_strong; early_stop_steps=800,800.0
-phase4_aug_light_es,200,200,4,0.5355,0.5029118112900338,0.542,83.35,aug=light; reg=very_strong; early_stop_steps=700,700.0
-phase4_aug_light_es,500,500,0,0.6471666666666667,0.6410210303448539,0.6556666666666666,15.962,aug=light; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_light_es,500,500,1,0.6053333333333333,0.5988827122765824,0.603,15.412,aug=light; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_light_es,500,500,2,0.63,0.630421480812019,0.6243333333333333,15.37,aug=light; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_light_es,500,500,3,0.637,0.6311598701797387,0.6203333333333333,15.005,aug=light; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_light_es,500,500,4,0.6003333333333334,0.6058623892561043,0.5993333333333334,14.958,aug=light; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_light_es,full,11000,0,0.6368333333333334,0.6241373268138829,0.6346666666666667,14.996,aug=light; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_light_es,full,11000,1,0.6785,0.6677334549342596,0.6786666666666666,15.408,aug=light; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_light_es,full,11000,2,0.7503333333333333,0.7533140019245811,0.7466666666666667,15.272,aug=light; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_light_es,full,11000,3,0.7523333333333333,0.7512024912956065,0.7373333333333333,15.039,aug=light; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_light_es,full,11000,4,0.7026666666666667,0.7011368880091686,0.6946666666666667,14.98,aug=light; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_strong_es,1,1,0,0.2,0.0666666666666666,0.2,92.147,n < C (1 < 5); aug=strong; reg=very_strong; early_stop_steps=700,700.0
-phase4_aug_strong_es,1,1,1,0.2,0.0666666666666666,0.2,92.591,n < C (1 < 5); aug=strong; reg=very_strong; early_stop_steps=700,700.0
-phase4_aug_strong_es,1,1,2,0.2,0.0666666666666666,0.2,156.255,n < C (1 < 5); aug=strong; reg=very_strong; early_stop_steps=1200,1200.0
-phase4_aug_strong_es,1,1,3,0.2,0.0666666666666666,0.2,94.135,n < C (1 < 5); aug=strong; reg=very_strong; early_stop_steps=700,700.0
-phase4_aug_strong_es,1,1,4,0.2,0.0666666666666666,0.2,171.394,n < C (1 < 5); aug=strong; reg=very_strong; early_stop_steps=1300,1300.0
-phase4_aug_strong_es,2,2,0,0.2246666666666666,0.1150750636391867,0.2306666666666666,118.121,n < C (2 < 5); aug=strong; reg=light; early_stop_steps=900,900.0
-phase4_aug_strong_es,2,2,1,0.2346666666666666,0.1264531046281855,0.232,161.126,n < C (2 < 5); aug=strong; reg=light; early_stop_steps=1200,1200.0
-phase4_aug_strong_es,2,2,2,0.1885,0.1134091581067772,0.1953333333333333,209.89,n < C (2 < 5); aug=strong; reg=light; early_stop_steps=1400,1400.0
-phase4_aug_strong_es,2,2,3,0.2203333333333333,0.1271178542187437,0.2186666666666666,306.907,n < C (2 < 5); aug=strong; reg=light; early_stop_steps=2000,2000.0
-phase4_aug_strong_es,2,2,4,0.2101666666666666,0.1149002597363197,0.2046666666666666,106.923,n < C (2 < 5); aug=strong; reg=light; early_stop_steps=700,700.0
-phase4_aug_strong_es,5,5,0,0.2685,0.2486887239501383,0.2766666666666666,110.878,aug=strong; reg=very_strong; early_stop_steps=700,700.0
-phase4_aug_strong_es,5,5,1,0.2648333333333333,0.245654561489863,0.2616666666666666,104.112,aug=strong; reg=very_strong; early_stop_steps=700,700.0
-phase4_aug_strong_es,5,5,2,0.3166666666666666,0.2782396401366455,0.319,130.277,aug=strong; reg=very_strong; early_stop_steps=900,900.0
-phase4_aug_strong_es,5,5,3,0.2928333333333333,0.3057615782866312,0.2906666666666667,132.112,aug=strong; reg=very_strong; early_stop_steps=1300,1300.0
-phase4_aug_strong_es,5,5,4,0.368,0.3598721062984517,0.3713333333333333,75.518,aug=strong; reg=very_strong; early_stop_steps=800,800.0
-phase4_aug_strong_es,10,10,0,0.3,0.2919612268732837,0.3013333333333333,142.581,aug=strong; reg=strong; early_stop_steps=1500,1500.0
-phase4_aug_strong_es,10,10,1,0.3953333333333333,0.3982377938680693,0.3953333333333333,161.011,aug=strong; reg=strong; early_stop_steps=1700,1700.0
-phase4_aug_strong_es,10,10,2,0.311,0.2939449314811979,0.3016666666666667,114.948,aug=strong; reg=strong; early_stop_steps=1200,1200.0
-phase4_aug_strong_es,10,10,3,0.3366666666666666,0.3458505797756862,0.3393333333333333,131.914,aug=strong; reg=strong; early_stop_steps=1400,1400.0
-phase4_aug_strong_es,10,10,4,0.3573333333333333,0.3380160306765728,0.37,67.672,aug=strong; reg=strong; early_stop_steps=700,700.0
-phase4_aug_strong_es,20,20,0,0.4761666666666667,0.4631025287567005,0.487,177.166,aug=strong; reg=strong; early_stop_steps=1600,1600.0
-phase4_aug_strong_es,20,20,1,0.4646666666666667,0.459177688231391,0.457,201.559,aug=strong; reg=strong; early_stop_steps=1300,1300.0
-phase4_aug_strong_es,20,20,2,0.3706666666666666,0.3651886591556817,0.363,186.559,aug=strong; reg=strong; early_stop_steps=1200,1200.0
-phase4_aug_strong_es,20,20,3,0.3565,0.3433071167759371,0.3613333333333333,266.091,aug=strong; reg=strong; early_stop_steps=1700,1700.0
-phase4_aug_strong_es,20,20,4,0.35,0.3485830090213493,0.38,159.832,aug=strong; reg=strong; early_stop_steps=1100,1100.0
-phase4_aug_strong_es,50,50,0,0.4466666666666666,0.4441608080168081,0.4646666666666667,104.666,aug=strong; reg=light; early_stop_steps=700,700.0
-phase4_aug_strong_es,50,50,1,0.4755,0.4518377461739331,0.4756666666666667,99.957,aug=strong; reg=light; early_stop_steps=700,700.0
-phase4_aug_strong_es,50,50,2,0.4716666666666667,0.4751683815451837,0.4843333333333333,218.275,aug=strong; reg=light; early_stop_steps=1500,1500.0
-phase4_aug_strong_es,50,50,3,0.4478333333333333,0.448901279701977,0.4463333333333333,102.727,aug=strong; reg=light; early_stop_steps=700,700.0
-phase4_aug_strong_es,50,50,4,0.4513333333333333,0.4463037558344372,0.45,182.72,aug=strong; reg=light; early_stop_steps=1300,1300.0
-phase4_aug_strong_es,100,100,0,0.5436666666666666,0.543227914608658,0.5503333333333333,153.441,aug=strong; reg=moderate; early_stop_steps=1100,1100.0
-phase4_aug_strong_es,100,100,1,0.5091666666666667,0.4992304722938138,0.52,98.228,aug=strong; reg=moderate; early_stop_steps=700,700.0
-phase4_aug_strong_es,100,100,2,0.5278333333333334,0.5191160344100203,0.5276666666666666,119.542,aug=strong; reg=moderate; early_stop_steps=800,800.0
-phase4_aug_strong_es,100,100,3,0.5193333333333333,0.51532975009999,0.5196666666666667,178.809,aug=strong; reg=moderate; early_stop_steps=1200,1200.0
-phase4_aug_strong_es,100,100,4,0.5145,0.4951268445988296,0.517,114.355,aug=strong; reg=moderate; early_stop_steps=700,700.0
-phase4_aug_strong_es,200,200,0,0.5676666666666667,0.5478232886362264,0.5723333333333334,134.325,aug=strong; reg=very_strong; early_stop_steps=900,900.0
-phase4_aug_strong_es,200,200,1,0.5356666666666666,0.5223956696400492,0.54,119.495,aug=strong; reg=very_strong; early_stop_steps=800,800.0
-phase4_aug_strong_es,200,200,2,0.5691666666666667,0.5588413059716856,0.585,243.07,aug=strong; reg=very_strong; early_stop_steps=1500,1500.0
-phase4_aug_strong_es,200,200,3,0.5543333333333333,0.542231282917869,0.564,191.425,aug=strong; reg=very_strong; early_stop_steps=1200,1200.0
-phase4_aug_strong_es,200,200,4,0.5546666666666666,0.5486456780287111,0.5643333333333334,150.038,aug=strong; reg=very_strong; early_stop_steps=900,900.0
-phase4_aug_strong_es,500,500,0,0.6408333333333334,0.6352372388423558,0.648,20.392,aug=strong; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_strong_es,500,500,1,0.5856666666666667,0.5758738453279284,0.5783333333333334,19.532,aug=strong; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_strong_es,500,500,2,0.6231666666666666,0.6140254279548149,0.62,20.337,aug=strong; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_strong_es,500,500,3,0.672,0.6723604082221069,0.6676666666666666,19.718,aug=strong; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_strong_es,500,500,4,0.635,0.634716144277073,0.6433333333333333,20.089,aug=strong; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_strong_es,full,11000,0,0.6863333333333334,0.6747907831776391,0.6826666666666666,20.38,aug=strong; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_strong_es,full,11000,1,0.704,0.6997828939859142,0.71,19.581,aug=strong; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_strong_es,full,11000,2,0.6505,0.6172764019710995,0.6453333333333333,20.166,aug=strong; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_strong_es,full,11000,3,0.7071666666666667,0.7015845020487478,0.702,19.559,aug=strong; reg=light; early_stop_steps=2500,2500.0
-phase4_aug_strong_es,full,11000,4,0.7221666666666666,0.7101384330697696,0.7126666666666667,20.181,aug=strong; reg=light; early_stop_steps=2500,2500.0
-phase3_regularization,1,1,0,0.2,0.0666666666666666,0.2,11.532,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,1,1,1,0.2,0.0666666666666666,0.2,9.544,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,1,1,2,0.2,0.0666666666666666,0.2,9.436,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,1,1,3,0.2,0.0666666666666666,0.2,9.257,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,1,1,4,0.2,0.0666666666666666,0.2,9.529,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,2,2,0,0.2395,0.1354323607427055,0.2353333333333333,9.554,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,2,2,1,0.2161666666666666,0.0977715576457028,0.2126666666666666,9.461,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,2,2,2,0.2221666666666666,0.1268005175036895,0.234,9.439,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,2,2,3,0.1993333333333333,0.0949606867596939,0.1953333333333333,9.557,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,2,2,4,0.2005,0.0844636844636844,0.2036666666666666,9.868,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,5,5,0,0.2803333333333333,0.2431384910130135,0.2863333333333333,9.803,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,5,5,1,0.2623333333333333,0.2207339713441519,0.2546666666666666,9.459,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,5,5,2,0.3311666666666666,0.2977723146681125,0.313,9.85,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,5,5,3,0.296,0.2985099775616843,0.2886666666666667,9.791,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,5,5,4,0.3021666666666666,0.2710538678151014,0.294,9.782,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,10,10,0,0.2713333333333333,0.2418790910139273,0.258,9.52,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,10,10,1,0.375,0.3565672525859656,0.3716666666666666,9.696,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,10,10,2,0.323,0.3145399630862012,0.308,9.836,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,10,10,3,0.3146666666666666,0.3104868077374219,0.31,9.773,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,10,10,4,0.3245,0.3234776529937962,0.317,9.757,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,20,20,0,0.3881666666666666,0.3765398289244336,0.3856666666666666,9.778,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,20,20,1,0.4518333333333333,0.4195838428710871,0.4453333333333333,10.19,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,20,20,2,0.3911666666666666,0.3871596644489442,0.392,9.915,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,20,20,3,0.3738333333333333,0.3530820049437548,0.3706666666666666,9.953,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,20,20,4,0.3546666666666667,0.3566512585125011,0.3623333333333333,9.85,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,50,50,0,0.4496666666666666,0.4481169161757863,0.443,9.972,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,50,50,1,0.4856666666666667,0.4482777028135089,0.4806666666666667,9.885,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,50,50,2,0.4536666666666666,0.4487111720916628,0.4546666666666666,9.78,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,50,50,3,0.4585,0.4462325889968186,0.452,9.658,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,50,50,4,0.4521666666666666,0.4455888579346996,0.4546666666666666,9.53,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,100,100,0,0.5273333333333333,0.4861415467571915,0.5276666666666666,9.689,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,100,100,1,0.5325,0.5198561911006554,0.5403333333333333,9.849,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,100,100,2,0.497,0.4975013316526162,0.4933333333333333,10.143,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,100,100,3,0.5115,0.4712172761654275,0.5083333333333333,9.47,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,100,100,4,0.4993333333333333,0.4825766014815628,0.5046666666666667,9.622,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,200,200,0,0.5443333333333333,0.5296366832918141,0.5413333333333333,9.682,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,200,200,1,0.5391666666666667,0.523508456271933,0.5416666666666666,9.694,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,200,200,2,0.4413333333333333,0.4375147908021116,0.4446666666666666,9.449,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,200,200,3,0.4705,0.4421336255968402,0.4813333333333333,9.592,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,200,200,4,0.5023333333333333,0.4719322525719894,0.4943333333333333,9.663,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,500,500,0,0.5663333333333334,0.5171228170366641,0.5526666666666666,9.777,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,500,500,1,0.5591666666666667,0.5545573182090185,0.5726666666666667,9.378,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,500,500,2,0.5575,0.536320402513305,0.55,9.561,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,500,500,3,0.5776666666666667,0.5678334995217202,0.5673333333333334,9.676,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,500,500,4,0.5685,0.5728986836276835,0.569,9.69,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,full,11000,0,0.7513333333333333,0.7504741852989871,0.7446666666666667,9.518,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,full,11000,1,0.66,0.6540308458104028,0.6603333333333333,9.493,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,full,11000,2,0.7215,0.718318337476107,0.714,9.635,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,full,11000,3,0.7275,0.7225545656974608,0.713,9.714,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase3_regularization,full,11000,4,0.6988333333333333,0.6969883488811893,0.6956666666666667,9.722,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,1,1,0,0.2,0.0666666666666666,0.2,16.838,n < C (1 < 5); aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,1,1,1,0.2,0.0666666666666666,0.2,15.593,n < C (1 < 5); aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,1,1,2,0.2,0.0666666666666666,0.2,15.55,n < C (1 < 5); aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,1,1,3,0.2,0.0666666666666666,0.2,16.048,n < C (1 < 5); aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,1,1,4,0.2,0.0666666666666666,0.2,16.415,n < C (1 < 5); aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,2,2,0,0.2203333333333333,0.1050769672593827,0.2226666666666666,15.838,n < C (2 < 5); aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,2,2,1,0.218,0.1006440969850039,0.219,15.649,n < C (2 < 5); aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,2,2,2,0.1933333333333333,0.1146880366999318,0.204,15.899,n < C (2 < 5); aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,2,2,3,0.204,0.0972658185175904,0.1973333333333333,16.264,n < C (2 < 5); aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,2,2,4,0.2051666666666666,0.0976954560694336,0.2126666666666666,15.711,n < C (2 < 5); aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,5,5,0,0.2911666666666667,0.2751391517840847,0.3046666666666666,15.738,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,5,5,1,0.2456666666666666,0.192962311116294,0.2413333333333333,15.748,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,5,5,2,0.3533333333333333,0.3370137051347936,0.3366666666666666,16.343,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,5,5,3,0.2893333333333333,0.288562825369585,0.281,15.864,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,5,5,4,0.3206666666666666,0.3118332596852335,0.3283333333333333,16.282,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,10,10,0,0.2835,0.2654820324144616,0.2723333333333333,15.805,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,10,10,1,0.3905,0.3778951689488845,0.3903333333333333,16.29,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,10,10,2,0.3013333333333333,0.2898465072801154,0.3026666666666666,15.746,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,10,10,3,0.3216666666666666,0.3275072911487767,0.319,16.144,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,10,10,4,0.3198333333333333,0.3267064285773943,0.32,15.967,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,20,20,0,0.3616666666666667,0.358313948945734,0.364,16.394,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,20,20,1,0.4568333333333333,0.4372147741163801,0.4556666666666666,16.041,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,20,20,2,0.3573333333333333,0.3461453211324528,0.354,15.835,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,20,20,3,0.3955,0.3772226285832632,0.4013333333333333,16.179,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,20,20,4,0.3226666666666666,0.324512356838392,0.3453333333333333,16.285,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,50,50,0,0.4621666666666666,0.4627525758729311,0.4603333333333333,15.943,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,50,50,1,0.501,0.4838849305940186,0.498,15.907,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,50,50,2,0.4445,0.440956317992435,0.4443333333333333,16.641,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,50,50,3,0.459,0.457135469201875,0.457,16.206,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,50,50,4,0.428,0.4132156575086959,0.439,16.016,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,100,100,0,0.5445,0.5446634147077074,0.5443333333333333,16.057,aug=light; reg=moderate; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,100,100,1,0.5196666666666667,0.5059375021556154,0.5253333333333333,16.302,aug=light; reg=moderate; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,100,100,2,0.5246666666666666,0.5205087219088329,0.52,16.24,aug=light; reg=moderate; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,100,100,3,0.5121666666666667,0.50828682091813,0.5196666666666667,16.169,aug=light; reg=moderate; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,100,100,4,0.5088333333333334,0.5088893436375621,0.4983333333333333,16.109,aug=light; reg=moderate; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,200,200,0,0.551,0.5514215155010098,0.5546666666666666,16.915,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,200,200,1,0.5431666666666667,0.5200941257902407,0.5493333333333333,15.872,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,200,200,2,0.4873333333333333,0.4789483795290533,0.4756666666666667,15.751,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,200,200,3,0.5173333333333333,0.5152518872593087,0.5236666666666666,15.414,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,200,200,4,0.5245,0.5231961673192788,0.5216666666666666,16.511,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,500,500,0,0.6491666666666667,0.6425919401462111,0.6526666666666666,15.608,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,500,500,1,0.6058333333333333,0.5952567552695489,0.6016666666666667,15.565,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,500,500,2,0.62,0.6154130190208977,0.6213333333333333,15.543,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,500,500,3,0.6323333333333333,0.6312016502257933,0.6233333333333333,16.166,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,500,500,4,0.6041666666666666,0.6075706900865759,0.6106666666666667,15.697,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,full,11000,0,0.6406666666666667,0.6276267716766781,0.6413333333333333,15.503,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,full,11000,1,0.6868333333333333,0.6786105578094751,0.7003333333333334,15.409,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,full,11000,2,0.7443333333333333,0.7476303577516601,0.7386666666666667,16.1,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,full,11000,3,0.7533333333333333,0.7517011645243032,0.7423333333333333,15.731,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_light,full,11000,4,0.7156666666666667,0.7145613616317126,0.7026666666666667,15.488,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,1,1,0,0.2,0.0666666666666666,0.2,21.001,n < C (1 < 5); aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,1,1,1,0.2,0.0666666666666666,0.2,20.018,n < C (1 < 5); aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,1,1,2,0.2,0.0666666666666666,0.2,20.77,n < C (1 < 5); aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,1,1,3,0.2,0.0666666666666666,0.2,20.178,n < C (1 < 5); aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,1,1,4,0.2,0.0666666666666666,0.2,20.978,n < C (1 < 5); aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,2,2,0,0.2186666666666666,0.1141221585305015,0.2266666666666666,20.753,n < C (2 < 5); aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,2,2,1,0.232,0.1225544242618561,0.231,20.028,n < C (2 < 5); aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,2,2,2,0.182,0.1104106557319097,0.1903333333333333,20.941,n < C (2 < 5); aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,2,2,3,0.2278333333333333,0.1314012657738494,0.2243333333333333,20.201,n < C (2 < 5); aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,2,2,4,0.2493333333333333,0.1529646285710665,0.241,20.584,n < C (2 < 5); aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,5,5,0,0.2456666666666666,0.2300822462253981,0.2533333333333333,20.791,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,5,5,1,0.2741666666666666,0.2548901299875933,0.2706666666666666,20.07,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,5,5,2,0.3003333333333333,0.2842208438816038,0.3073333333333333,20.889,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,5,5,3,0.2851666666666667,0.2814493550952065,0.2806666666666667,20.233,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,5,5,4,0.3396666666666667,0.295826420845994,0.3303333333333333,20.595,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,10,10,0,0.2715,0.2776768509625045,0.2733333333333333,20.735,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,10,10,1,0.3855,0.3869410897564813,0.3903333333333333,19.94,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,10,10,2,0.298,0.282682549751461,0.2836666666666667,21.03,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,10,10,3,0.3433333333333333,0.338758684742524,0.3383333333333333,20.732,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,10,10,4,0.3331666666666666,0.3332296173884573,0.3373333333333333,20.895,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,20,20,0,0.4538333333333333,0.465038829059995,0.479,21.355,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,20,20,1,0.4425,0.4326782334342394,0.4306666666666666,21.306,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,20,20,2,0.3685,0.359796934138454,0.3646666666666666,21.709,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,20,20,3,0.3836666666666666,0.3535985129143608,0.3856666666666666,21.585,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,20,20,4,0.3353333333333333,0.338682876572761,0.3456666666666667,20.525,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,50,50,0,0.456,0.4475046320119601,0.478,20.606,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,50,50,1,0.4913333333333333,0.4737896237368267,0.489,20.902,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,50,50,2,0.4528333333333333,0.4487260922271547,0.4466666666666666,20.114,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,50,50,3,0.4896666666666666,0.4867608846848035,0.5,20.995,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,50,50,4,0.4026666666666667,0.3911872167532274,0.399,20.067,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,100,100,0,0.4963333333333333,0.4831202799449384,0.4976666666666666,20.821,aug=strong; reg=moderate; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,100,100,1,0.5458333333333333,0.5432585435188837,0.5556666666666666,20.902,aug=strong; reg=moderate; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,100,100,2,0.4795,0.4880844555732195,0.4806666666666667,20.055,aug=strong; reg=moderate; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,100,100,3,0.4566666666666666,0.4307849045955574,0.4493333333333333,21.045,aug=strong; reg=moderate; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,100,100,4,0.5268333333333334,0.5342896715422456,0.52,20.868,aug=strong; reg=moderate; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,200,200,0,0.582,0.5818509474450494,0.5816666666666667,20.535,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,200,200,1,0.5803333333333334,0.572919593785634,0.5776666666666667,20.932,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,200,200,2,0.5116666666666667,0.4810967765447641,0.521,19.909,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,200,200,3,0.496,0.4836272731971011,0.5133333333333333,20.85,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,200,200,4,0.5688333333333333,0.575407876132426,0.574,20.624,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,500,500,0,0.6455,0.6384489864834049,0.646,20.284,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,500,500,1,0.586,0.5767499699014181,0.576,20.982,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,500,500,2,0.6231666666666666,0.6143499735816236,0.6213333333333333,20.178,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,500,500,3,0.6783333333333333,0.6780587370052036,0.6696666666666666,21.923,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,500,500,4,0.6271666666666667,0.6284876571816351,0.6383333333333333,21.934,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,full,11000,0,0.6713333333333333,0.6564589960898278,0.671,21.087,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,full,11000,1,0.7028333333333333,0.6991622880634708,0.7106666666666667,20.875,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,full,11000,2,0.661,0.6343333640457857,0.649,21.28,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,full,11000,3,0.703,0.695732920864369,0.698,20.37,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase4_aug_strong,full,11000,4,0.7183333333333334,0.7025515856979767,0.7096666666666667,21.192,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,1,1,0,0.2,0.0666666666666666,0.2,3.099,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,1,1,1,0.2,0.0666666666666666,0.2,2.801,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,1,1,2,0.2,0.0666666666666666,0.2,2.902,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,1,1,3,0.2,0.0666666666666666,0.2,2.913,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,1,1,4,0.2,0.0666666666666666,0.2,3.182,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,2,2,0,0.3401666666666667,0.1945869712356737,0.331,2.973,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,2,2,1,0.2885,0.1638821349724988,0.2943333333333333,2.941,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,2,2,2,0.3268333333333333,0.1906724738439858,0.3203333333333333,2.807,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,2,2,3,0.2386666666666666,0.1259646502364949,0.2353333333333333,2.977,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,2,2,4,0.1866666666666666,0.1067939035169518,0.1923333333333333,2.839,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,5,5,0,0.6243333333333333,0.6129220927675536,0.6353333333333333,2.823,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,5,5,1,0.5625,0.5372148405921835,0.5586666666666666,2.753,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,5,5,2,0.5943333333333334,0.5871497960892744,0.5853333333333334,2.772,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,5,5,3,0.572,0.5318174713423509,0.5666666666666667,3.046,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,5,5,4,0.4056666666666667,0.3829954757510594,0.387,2.856,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,10,10,0,0.6416666666666667,0.6347589558338962,0.65,2.682,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,10,10,1,0.6223333333333333,0.6054086603546576,0.6223333333333333,2.815,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,10,10,2,0.6646666666666666,0.6688694774190184,0.67,2.913,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,10,10,3,0.6351666666666667,0.6235547441906855,0.6336666666666667,2.957,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,10,10,4,0.6333333333333333,0.6140044568676712,0.6233333333333333,2.696,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,20,20,0,0.7393333333333333,0.7377246984359367,0.7386666666666667,2.781,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,20,20,1,0.665,0.6586722523887995,0.6543333333333333,2.671,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,20,20,2,0.735,0.7362039339569076,0.7373333333333333,3.159,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,20,20,3,0.7121666666666666,0.7076758737846105,0.6986666666666667,2.623,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,20,20,4,0.696,0.6883177848257187,0.6843333333333333,2.819,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,50,50,0,0.8155,0.814181687672907,0.813,2.741,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,50,50,1,0.7596666666666667,0.7571290928744133,0.7493333333333333,2.772,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,50,50,2,0.7826666666666666,0.7837787351769452,0.7643333333333333,3.019,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,50,50,3,0.793,0.7899317159516062,0.79,2.757,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,50,50,4,0.7835,0.7769971207220816,0.7746666666666666,2.721,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,100,100,0,0.8243333333333334,0.8230000548367343,0.8303333333333334,2.65,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,100,100,1,0.8236666666666667,0.8230835614723508,0.8026666666666666,2.857,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,100,100,2,0.8126666666666666,0.8125808585858193,0.8003333333333333,2.744,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,100,100,3,0.8173333333333334,0.8167613156148847,0.8116666666666666,2.702,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,100,100,4,0.8196666666666667,0.8155459143530855,0.807,2.72,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,200,200,0,0.833,0.8327628264964755,0.8343333333333334,2.89,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,200,200,1,0.8503333333333334,0.8502563045169349,0.8333333333333334,2.879,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,200,200,2,0.8355,0.8351002924071154,0.8303333333333334,2.743,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,200,200,3,0.8361666666666666,0.8358404961866543,0.825,2.786,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,200,200,4,0.8446666666666667,0.8437025035957267,0.828,2.961,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,500,500,0,0.8595,0.859785661156784,0.8523333333333334,3.032,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,500,500,1,0.862,0.8622475877531282,0.8496666666666667,2.739,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,500,500,2,0.8656666666666667,0.8661271406403783,0.8563333333333333,2.727,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,500,500,3,0.852,0.8513441670418052,0.8436666666666667,2.703,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,500,500,4,0.8665,0.866429423942962,0.8533333333333334,2.811,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,full,11000,0,0.9051666666666668,0.905495636778642,0.8913333333333333,2.907,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,full,11000,1,0.907,0.9070164369767004,0.8976666666666666,2.744,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,full,11000,2,0.9063333333333332,0.906658430345914,0.8953333333333333,2.74,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,full,11000,3,0.9043333333333332,0.9039584864342798,0.8936666666666667,2.653,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_linear_probe,full,11000,4,0.9038333333333334,0.9038215049757364,0.8953333333333333,2.927,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,1,1,0,0.2,0.0666666666666666,0.2,99.19,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,1,1,1,0.2,0.0666666666666666,0.2,102.638,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,1,1,2,0.2,0.0666666666666666,0.2,102.711,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,1,1,3,0.2,0.0666666666666666,0.2,102.697,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,1,1,4,0.2,0.0666666666666666,0.2,102.594,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,2,2,0,0.2565,0.1386937627411022,0.2513333333333333,102.749,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,2,2,1,0.2698333333333333,0.1665412248792654,0.2663333333333333,102.526,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,2,2,2,0.2216666666666666,0.1122658079625292,0.2173333333333333,102.561,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,2,2,3,0.2326666666666666,0.1175132942760149,0.2263333333333333,102.701,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,2,2,4,0.2023333333333333,0.0749629087307141,0.2016666666666666,102.682,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,5,5,0,0.5293333333333333,0.5303424904258397,0.5293333333333333,102.592,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,5,5,1,0.4503333333333333,0.4065461490656185,0.4456666666666666,102.645,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,5,5,2,0.4711666666666667,0.450156396245822,0.4553333333333333,102.603,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,5,5,3,0.4648333333333333,0.4333714557266553,0.4503333333333333,102.629,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,5,5,4,0.3191666666666666,0.3107302249517244,0.3086666666666666,102.659,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,10,10,0,0.5603333333333333,0.5666792755939548,0.5586666666666666,102.89,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,10,10,1,0.5821666666666667,0.567053875754419,0.5793333333333334,102.776,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,10,10,2,0.5723333333333334,0.5761538562204603,0.55,102.719,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,10,10,3,0.5578333333333333,0.5499167329061255,0.534,102.729,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,10,10,4,0.5253333333333333,0.511762172063059,0.518,102.651,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,20,20,0,0.6668333333333333,0.6672989922865324,0.6496666666666666,102.747,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,20,20,1,0.6335,0.628229219571684,0.62,102.709,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,20,20,2,0.6655,0.6656514846305872,0.655,102.645,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,20,20,3,0.6568333333333334,0.651831946005512,0.64,102.679,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,20,20,4,0.657,0.6545482579110875,0.646,102.66,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,50,50,0,0.793,0.7929073575188184,0.7706666666666667,102.827,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,50,50,1,0.7491666666666666,0.7478725435337374,0.7283333333333334,102.745,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,50,50,2,0.7868333333333334,0.7863657278441002,0.7746666666666666,102.725,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,50,50,3,0.778,0.7747832613423553,0.7683333333333333,102.668,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,50,50,4,0.7453333333333333,0.7399208549383632,0.724,102.766,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,100,100,0,0.8401666666666666,0.8400770495013731,0.8313333333333334,102.692,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,100,100,1,0.8108333333333333,0.8101545192691496,0.7966666666666666,102.678,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,100,100,2,0.8393333333333334,0.8383686541176635,0.8196666666666667,102.681,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,100,100,3,0.8243333333333334,0.8233474996315978,0.811,102.655,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,100,100,4,0.8153333333333334,0.8109290239911078,0.807,102.732,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,200,200,0,0.869,0.8691712597389449,0.8586666666666667,102.627,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,200,200,1,0.819,0.8177099865216008,0.805,102.775,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,200,200,2,0.7681666666666667,0.7653626422462879,0.7606666666666667,102.661,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,200,200,3,0.773,0.7712019999844995,0.7736666666666666,102.749,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,200,200,4,0.8626666666666667,0.8615253524745705,0.8546666666666667,102.65,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,500,500,0,0.8741666666666666,0.8743693708971263,0.8676666666666667,102.785,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,500,500,1,0.8476666666666667,0.8463390474233922,0.8373333333333334,102.682,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,500,500,2,0.8313333333333334,0.8314655349500863,0.815,102.664,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,500,500,3,0.8698333333333333,0.8692661892062293,0.851,102.655,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,500,500,4,0.8485,0.8477367038500437,0.8396666666666667,102.689,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,full,11000,0,0.9403333333333334,0.9406127072174768,0.9316666666666666,102.649,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,full,11000,1,0.9471666666666668,0.9471487776126606,0.931,102.792,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,full,11000,2,0.9475,0.947424670201265,0.936,102.856,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,full,11000,3,0.9461666666666668,0.9465066616224206,0.939,102.981,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase5_finetune,full,11000,4,0.9436666666666668,0.9439013857148888,0.9343333333333332,102.772,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,1,1,0,0.2,0.0666666666666666,0.2,2.659,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,1,1,1,0.2,0.0666666666666666,0.2,2.677,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,1,1,2,0.2,0.0666666666666666,0.2,2.67,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,1,1,3,0.2,0.0666666666666666,0.2,2.857,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,1,1,4,0.2,0.0666666666666666,0.2,2.923,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,2,2,0,0.266,0.1522738157436433,0.2653333333333333,2.662,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,2,2,1,0.3396666666666667,0.194941113196571,0.341,2.855,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,2,2,2,0.2553333333333333,0.1497130778267701,0.2566666666666666,2.611,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,2,2,3,0.2335,0.1366621174338853,0.224,3.047,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,2,2,4,0.2033333333333333,0.1154307061878094,0.2083333333333333,2.824,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,5,5,0,0.3845,0.3800991857591448,0.3806666666666666,2.76,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,5,5,1,0.4168333333333333,0.3788705542131551,0.4123333333333333,2.796,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,5,5,2,0.4281666666666666,0.4177589112287297,0.4363333333333333,2.833,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,5,5,3,0.3508333333333333,0.3118104281932242,0.3506666666666667,2.829,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,5,5,4,0.2858333333333333,0.2769926843940436,0.2756666666666666,2.764,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,10,10,0,0.4293333333333333,0.4327914352403182,0.429,2.792,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,10,10,1,0.4593333333333333,0.435160361399778,0.4393333333333333,2.79,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,10,10,2,0.4591666666666666,0.4576753540764742,0.4586666666666666,2.955,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,10,10,3,0.3188333333333333,0.3217955607869878,0.3076666666666666,2.759,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,10,10,4,0.3955,0.3925361912083954,0.386,2.665,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,20,20,0,0.4898333333333333,0.4989831328643745,0.4826666666666667,2.638,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,20,20,1,0.4888333333333333,0.471783254999243,0.488,2.639,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,20,20,2,0.4983333333333333,0.4911066848915431,0.5043333333333333,2.974,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,20,20,3,0.3958333333333333,0.3919448798744449,0.3866666666666666,2.829,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,20,20,4,0.4643333333333333,0.4631420770784652,0.473,2.938,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,50,50,0,0.4945,0.4969865835145594,0.4946666666666666,2.685,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,50,50,1,0.5173333333333333,0.5091226030552437,0.5163333333333333,3.053,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,50,50,2,0.5163333333333333,0.514320360232152,0.5133333333333333,2.861,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,50,50,3,0.5046666666666667,0.5077594433606482,0.518,2.686,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,50,50,4,0.4691666666666667,0.4683619261493702,0.47,2.785,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,100,100,0,0.5438333333333333,0.54596976127288,0.5376666666666666,2.801,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,100,100,1,0.5433333333333333,0.5380774586315645,0.5486666666666666,3.011,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,100,100,2,0.5443333333333333,0.5433570253807176,0.525,2.729,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,100,100,3,0.5193333333333333,0.5149300636400433,0.523,2.734,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,100,100,4,0.507,0.5036908207315456,0.5136666666666667,2.704,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,200,200,0,0.551,0.5547227387719033,0.5423333333333333,2.714,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,200,200,1,0.564,0.5580356364784088,0.5523333333333333,2.844,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,200,200,2,0.557,0.5557479564560388,0.5726666666666667,2.883,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,200,200,3,0.54,0.5340317676727876,0.5573333333333333,2.889,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,200,200,4,0.5563333333333333,0.554239736516005,0.5533333333333333,2.854,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,500,500,0,0.5921666666666666,0.595643834394527,0.5956666666666667,3.111,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,500,500,1,0.5911666666666666,0.5877650132890004,0.5833333333333334,2.969,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,500,500,2,0.589,0.586113630431054,0.5913333333333334,2.797,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,500,500,3,0.5786666666666667,0.5734536239646223,0.5786666666666667,2.858,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,500,500,4,0.5898333333333333,0.5882761083228967,0.582,2.971,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,full,11000,0,0.6213333333333333,0.6185848673893009,0.623,3.107,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,full,11000,1,0.6201666666666666,0.6193547612961872,0.6203333333333333,2.629,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,full,11000,2,0.6205,0.6147183874553848,0.6186666666666667,2.62,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,full,11000,3,0.6213333333333333,0.6185285253833877,0.6236666666666667,2.624,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_probe,full,11000,4,0.6168333333333333,0.6109982817415042,0.621,2.835,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,1,1,0,0.2,0.06666666666666667,0.2,8.493,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,1,1,1,0.2,0.06666666666666667,0.2,8.752,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,1,1,2,0.2,0.06666666666666667,0.2,8.865,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,1,1,3,0.2,0.06666666666666667,0.2,8.621,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,1,1,4,0.2,0.06666666666666667,0.2,8.794,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,2,2,0,0.21266666666666667,0.09156626506024097,0.21566666666666667,8.791,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,2,2,1,0.224,0.11231443640459651,0.223,8.598,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,2,2,2,0.22366666666666668,0.12810634439895913,0.22966666666666666,8.754,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,2,2,3,0.2095,0.10112183243321926,0.20133333333333334,8.752,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,2,2,4,0.19783333333333333,0.09434357857196796,0.20366666666666666,8.552,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,5,5,0,0.32216666666666666,0.2974420607793723,0.32133333333333336,8.851,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,5,5,1,0.32,0.2748745211902635,0.31166666666666665,8.707,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,5,5,2,0.334,0.31622920243081004,0.318,8.53,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,5,5,3,0.28633333333333333,0.2836858536962744,0.274,8.709,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,5,5,4,0.3318333333333333,0.3029699310568935,0.32366666666666666,8.747,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,10,10,0,0.338,0.3284605202389782,0.3363333333333333,8.6,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,10,10,1,0.38516666666666666,0.36179856076213823,0.37533333333333335,8.629,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,10,10,2,0.3436666666666667,0.3334451694243751,0.33666666666666667,8.729,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,10,10,3,0.3115,0.31191596190546167,0.29133333333333333,8.668,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,10,10,4,0.36766666666666664,0.36432828256243566,0.374,8.639,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,20,20,0,0.426,0.4230822843181901,0.436,8.905,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,20,20,1,0.465,0.4467622335227297,0.464,8.767,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,20,20,2,0.408,0.4003792720943878,0.39966666666666667,8.455,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,20,20,3,0.36033333333333334,0.3573718039029571,0.35233333333333333,8.741,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,20,20,4,0.4003333333333333,0.4067299649153001,0.412,8.755,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,50,50,0,0.4678333333333333,0.45918620849721775,0.47833333333333333,8.443,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,50,50,1,0.5111666666666667,0.5018959305346314,0.5096666666666667,8.731,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,50,50,2,0.4861666666666667,0.4859727440796946,0.49466666666666664,8.71,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,50,50,3,0.4866666666666667,0.4854550637494775,0.49433333333333335,8.596,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,50,50,4,0.46166666666666667,0.45588100469784437,0.46366666666666667,8.864,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,100,100,0,0.57,0.5639789149960748,0.5636666666666666,8.738,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,100,100,1,0.5425,0.536762880065478,0.548,8.578,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,100,100,2,0.5285,0.531420660270027,0.521,8.613,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,100,100,3,0.5308333333333334,0.5287803044704751,0.527,8.772,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,100,100,4,0.5276666666666666,0.5248411786840826,0.5396666666666666,8.718,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,200,200,0,0.5926666666666667,0.5914457871344386,0.5966666666666667,8.514,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,200,200,1,0.5833333333333334,0.579565562884573,0.5783333333333334,8.821,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,200,200,2,0.5708333333333333,0.5727423290701117,0.5756666666666667,8.719,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,200,200,3,0.565,0.5632624702460676,0.5623333333333334,8.489,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,200,200,4,0.5675,0.5631317362770114,0.5766666666666667,8.749,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,500,500,0,0.637,0.6361290376724443,0.6456666666666667,8.708,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,500,500,1,0.6163333333333333,0.6128182115935737,0.6136666666666667,8.536,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,500,500,2,0.627,0.6258078586280627,0.6346666666666667,8.788,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,500,500,3,0.6308333333333334,0.6293143572724849,0.6206666666666667,8.749,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,500,500,4,0.6105,0.6092382362828497,0.6153333333333333,8.597,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,full,11000,0,0.7501666666666666,0.7485422947101898,0.743,8.616,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,full,11000,1,0.7495,0.7488555202208715,0.7473333333333333,8.664,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,full,11000,2,0.7568333333333334,0.7560112173712225,0.7423333333333333,8.681,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,full,11000,3,0.7496666666666667,0.7490672897968792,0.7376666666666667,8.557,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
-phase6_ssl_finetune,full,11000,4,0.7488333333333334,0.7474303573685409,0.7453333333333333,8.731,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0
+technique,n,n_numeric,seed,test_accuracy,macro_f1,val_accuracy,train_time_sec,notes,steps,phase
+phase3_regularization_es,1,1,0,0.2,0.0666666666666666,0.2,88.732,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=800,800.0,
+phase3_regularization_es,1,1,1,0.2,0.0666666666666666,0.2,81.267,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=700,700.0,
+phase3_regularization_es,1,1,2,0.2,0.0666666666666666,0.2,119.101,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=1100,1100.0,
+phase3_regularization_es,1,1,3,0.2,0.0666666666666666,0.2,80.589,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=700,700.0,
+phase3_regularization_es,1,1,4,0.2,0.0666666666666666,0.2,76.838,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=700,700.0,
+phase3_regularization_es,2,2,0,0.2481666666666666,0.1380905307365144,0.2496666666666666,76.199,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=700,700.0,
+phase3_regularization_es,2,2,1,0.238,0.1318397080722843,0.2326666666666666,77.091,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=700,700.0,
+phase3_regularization_es,2,2,2,0.2216666666666666,0.1281879760337508,0.234,108.605,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=1000,1000.0,
+phase3_regularization_es,2,2,3,0.1976666666666666,0.0927426657585752,0.1943333333333333,68.862,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=700,700.0,
+phase3_regularization_es,2,2,4,0.2013333333333333,0.0858031173809037,0.2066666666666666,70.82,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=700,700.0,
+phase3_regularization_es,5,5,0,0.2881666666666667,0.2625558122008001,0.2943333333333333,167.605,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=1500,1500.0,
+phase3_regularization_es,5,5,1,0.2745,0.2352881517714164,0.2693333333333333,130.523,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=1200,1200.0,
+phase3_regularization_es,5,5,2,0.3473333333333333,0.3179731286839304,0.3256666666666666,144.389,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=1300,1300.0,
+phase3_regularization_es,5,5,3,0.3018333333333333,0.2987973726590102,0.294,276.013,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,5,5,4,0.3001666666666667,0.2736564848497338,0.296,264.043,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=2400,2400.0,
+phase3_regularization_es,10,10,0,0.2943333333333333,0.289128465377016,0.2886666666666667,157.577,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=2000,2000.0,
+phase3_regularization_es,10,10,1,0.3743333333333333,0.3634118728283306,0.3713333333333333,133.767,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=1700,1700.0,
+phase3_regularization_es,10,10,2,0.3275,0.3241940241365704,0.31,198.394,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,10,10,3,0.3263333333333333,0.3097626684380956,0.3173333333333333,180.266,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,10,10,4,0.328,0.3336591605812166,0.333,124.011,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=1700,1700.0,
+phase3_regularization_es,20,20,0,0.4376666666666666,0.4367569342017178,0.4303333333333333,116.864,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=1500,1500.0,
+phase3_regularization_es,20,20,1,0.4595,0.4377750616838626,0.4526666666666666,135.095,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=1700,1700.0,
+phase3_regularization_es,20,20,2,0.4096666666666667,0.4053392690073303,0.4043333333333333,198.032,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,20,20,3,0.3531666666666667,0.350746849833223,0.3483333333333333,181.382,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=2300,2300.0,
+phase3_regularization_es,20,20,4,0.3778333333333333,0.3804462181022029,0.3846666666666666,201.773,cfg=strong; wd=0.01; drop=0.4; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,50,50,0,0.4575,0.4583500259381207,0.455,161.222,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2000,2000.0,
+phase3_regularization_es,50,50,1,0.4916666666666666,0.4797860754788192,0.4873333333333333,201.52,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,50,50,2,0.4635,0.4551702817533585,0.472,121.068,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=1500,1500.0,
+phase3_regularization_es,50,50,3,0.4808333333333333,0.477241022370647,0.4756666666666667,78.703,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=1000,1000.0,
+phase3_regularization_es,50,50,4,0.4485,0.4445255872811502,0.4466666666666666,197.185,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,100,100,0,0.5418333333333333,0.5385148737702385,0.5373333333333333,172.874,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; early_stop_steps=2200,2200.0,
+phase3_regularization_es,100,100,1,0.5311666666666667,0.5208438629065831,0.537,148.615,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; early_stop_steps=1900,1900.0,
+phase3_regularization_es,100,100,2,0.519,0.5205952108338119,0.523,71.549,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; early_stop_steps=900,900.0,
+phase3_regularization_es,100,100,3,0.5143333333333333,0.5030170158697083,0.518,79.801,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; early_stop_steps=1000,1000.0,
+phase3_regularization_es,100,100,4,0.5113333333333333,0.5171396218247247,0.509,87.335,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; early_stop_steps=1100,1100.0,
+phase3_regularization_es,200,200,0,0.5706666666666667,0.5711832629898705,0.5653333333333334,196.043,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,200,200,1,0.5453333333333333,0.5399130702269223,0.5413333333333333,55.301,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=700,700.0,
+phase3_regularization_es,200,200,2,0.5446666666666666,0.5383740527906753,0.555,158.252,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=2000,2000.0,
+phase3_regularization_es,200,200,3,0.4915,0.4488873092054761,0.4996666666666666,56.792,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=700,700.0,
+phase3_regularization_es,200,200,4,0.5053333333333333,0.4927320842642315,0.515,64.566,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; early_stop_steps=700,700.0,
+phase3_regularization_es,500,500,0,0.568,0.5171151743577561,0.553,13.198,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,500,500,1,0.5793333333333334,0.5765779888359859,0.5806666666666667,9.385,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,500,500,2,0.5521666666666667,0.5338128935703367,0.543,9.426,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,500,500,3,0.5766666666666667,0.561731312939112,0.5666666666666667,9.324,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,500,500,4,0.5698333333333333,0.5775900425836209,0.5786666666666667,9.272,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,full,11000,0,0.7526666666666667,0.7524370207549238,0.7436666666666667,9.503,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,full,11000,1,0.664,0.659257729639918,0.6593333333333333,9.515,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,full,11000,2,0.7286666666666667,0.7253822007024671,0.72,9.63,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,full,11000,3,0.732,0.7260978561766727,0.7266666666666667,9.361,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0,
+phase3_regularization_es,full,11000,4,0.7063333333333334,0.7048914055274103,0.6983333333333334,9.55,cfg=light; wd=0.0001; drop=0.1; ls=0.1; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,1,1,0,0.2,0.0666666666666666,0.2,279.203,n < C (1 < 5); aug=light; reg=very_strong; early_stop_steps=2300,2300.0,
+phase4_aug_light_es,1,1,1,0.2,0.0666666666666666,0.2,112.452,n < C (1 < 5); aug=light; reg=very_strong; early_stop_steps=900,900.0,
+phase4_aug_light_es,1,1,2,0.2,0.0666666666666666,0.2,223.305,n < C (1 < 5); aug=light; reg=very_strong; early_stop_steps=1900,1900.0,
+phase4_aug_light_es,1,1,3,0.2,0.0666666666666666,0.2,85.242,n < C (1 < 5); aug=light; reg=very_strong; early_stop_steps=700,700.0,
+phase4_aug_light_es,1,1,4,0.2,0.0666666666666666,0.2,283.938,n < C (1 < 5); aug=light; reg=very_strong; early_stop_steps=2300,2300.0,
+phase4_aug_light_es,2,2,0,0.241,0.1294366269539185,0.2413333333333333,86.018,n < C (2 < 5); aug=light; reg=light; early_stop_steps=700,700.0,
+phase4_aug_light_es,2,2,1,0.2398333333333333,0.1340814008256448,0.2353333333333333,84.941,n < C (2 < 5); aug=light; reg=light; early_stop_steps=700,700.0,
+phase4_aug_light_es,2,2,2,0.2046666666666666,0.1200831586253206,0.2103333333333333,85.335,n < C (2 < 5); aug=light; reg=light; early_stop_steps=700,700.0,
+phase4_aug_light_es,2,2,3,0.2018333333333333,0.0967403602304487,0.194,88.724,n < C (2 < 5); aug=light; reg=light; early_stop_steps=700,700.0,
+phase4_aug_light_es,2,2,4,0.2038333333333333,0.0894213756090909,0.2076666666666666,87.652,n < C (2 < 5); aug=light; reg=light; early_stop_steps=700,700.0,
+phase4_aug_light_es,5,5,0,0.2955,0.2842215664510811,0.309,298.291,aug=light; reg=very_strong; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,5,5,1,0.2776666666666667,0.2277123947499372,0.273,179.536,aug=light; reg=very_strong; early_stop_steps=1500,1500.0,
+phase4_aug_light_es,5,5,2,0.3563333333333333,0.3387405359823074,0.3373333333333333,298.393,aug=light; reg=very_strong; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,5,5,3,0.2933333333333333,0.2967660684375841,0.283,235.556,aug=light; reg=very_strong; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,5,5,4,0.3266666666666666,0.3168837185514815,0.3313333333333333,133.496,aug=light; reg=very_strong; early_stop_steps=1500,1500.0,
+phase4_aug_light_es,10,10,0,0.2898333333333333,0.2755302928537805,0.2766666666666666,155.797,aug=light; reg=strong; early_stop_steps=1800,1800.0,
+phase4_aug_light_es,10,10,1,0.3798333333333333,0.3722050887763106,0.3893333333333333,212.868,aug=light; reg=strong; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,10,10,2,0.3016666666666667,0.2909949176762743,0.2986666666666667,214.09,aug=light; reg=strong; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,10,10,3,0.3291666666666666,0.3318682551540236,0.3313333333333333,230.586,aug=light; reg=strong; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,10,10,4,0.3413333333333333,0.3500871602931206,0.336,287.408,aug=light; reg=strong; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,20,20,0,0.3963333333333333,0.4061628409658867,0.402,200.844,aug=light; reg=strong; early_stop_steps=1800,1800.0,
+phase4_aug_light_es,20,20,1,0.4656666666666667,0.4544519426880207,0.4616666666666666,273.011,aug=light; reg=strong; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,20,20,2,0.3751666666666666,0.3659000338326507,0.3853333333333333,231.863,aug=light; reg=strong; early_stop_steps=2100,2100.0,
+phase4_aug_light_es,20,20,3,0.3796666666666666,0.3669615394646496,0.3793333333333333,277.314,aug=light; reg=strong; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,20,20,4,0.3681666666666666,0.3682945255972247,0.3883333333333333,234.315,aug=light; reg=strong; early_stop_steps=2100,2100.0,
+phase4_aug_light_es,50,50,0,0.4453333333333333,0.4338756780677754,0.4386666666666666,78.614,aug=light; reg=light; early_stop_steps=700,700.0,
+phase4_aug_light_es,50,50,1,0.4968333333333333,0.4880568275210738,0.5016666666666667,224.688,aug=light; reg=light; early_stop_steps=2000,2000.0,
+phase4_aug_light_es,50,50,2,0.4328333333333333,0.4233635889115665,0.431,77.794,aug=light; reg=light; early_stop_steps=700,700.0,
+phase4_aug_light_es,50,50,3,0.4846666666666667,0.4856000638522405,0.4773333333333333,264.451,aug=light; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,50,50,4,0.447,0.4434659140708973,0.4413333333333333,141.431,aug=light; reg=light; early_stop_steps=2300,2300.0,
+phase4_aug_light_es,100,100,0,0.5178333333333334,0.5147142630640628,0.518,43.111,aug=light; reg=moderate; early_stop_steps=700,700.0,
+phase4_aug_light_es,100,100,1,0.5231666666666667,0.5251661168242009,0.5256666666666666,81.837,aug=light; reg=moderate; early_stop_steps=1200,1200.0,
+phase4_aug_light_es,100,100,2,0.5181666666666667,0.5176030541139856,0.5133333333333333,87.322,aug=light; reg=moderate; early_stop_steps=1400,1400.0,
+phase4_aug_light_es,100,100,3,0.4731666666666667,0.4774269671683003,0.469,43.663,aug=light; reg=moderate; early_stop_steps=700,700.0,
+phase4_aug_light_es,100,100,4,0.5283333333333333,0.5220300004618488,0.5296666666666666,75.778,aug=light; reg=moderate; early_stop_steps=800,800.0,
+phase4_aug_light_es,200,200,0,0.5586666666666666,0.5555857266089351,0.5526666666666666,73.307,aug=light; reg=very_strong; early_stop_steps=700,700.0,
+phase4_aug_light_es,200,200,1,0.5428333333333333,0.5270322547014274,0.541,85.685,aug=light; reg=very_strong; early_stop_steps=800,800.0,
+phase4_aug_light_es,200,200,2,0.5443333333333333,0.5105184890670695,0.55,77.206,aug=light; reg=very_strong; early_stop_steps=700,700.0,
+phase4_aug_light_es,200,200,3,0.5348333333333334,0.5375989395154622,0.548,93.388,aug=light; reg=very_strong; early_stop_steps=800,800.0,
+phase4_aug_light_es,200,200,4,0.5355,0.5029118112900338,0.542,83.35,aug=light; reg=very_strong; early_stop_steps=700,700.0,
+phase4_aug_light_es,500,500,0,0.6471666666666667,0.6410210303448539,0.6556666666666666,15.962,aug=light; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,500,500,1,0.6053333333333333,0.5988827122765824,0.603,15.412,aug=light; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,500,500,2,0.63,0.630421480812019,0.6243333333333333,15.37,aug=light; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,500,500,3,0.637,0.6311598701797387,0.6203333333333333,15.005,aug=light; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,500,500,4,0.6003333333333334,0.6058623892561043,0.5993333333333334,14.958,aug=light; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,full,11000,0,0.6368333333333334,0.6241373268138829,0.6346666666666667,14.996,aug=light; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,full,11000,1,0.6785,0.6677334549342596,0.6786666666666666,15.408,aug=light; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,full,11000,2,0.7503333333333333,0.7533140019245811,0.7466666666666667,15.272,aug=light; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,full,11000,3,0.7523333333333333,0.7512024912956065,0.7373333333333333,15.039,aug=light; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_light_es,full,11000,4,0.7026666666666667,0.7011368880091686,0.6946666666666667,14.98,aug=light; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_strong_es,1,1,0,0.2,0.0666666666666666,0.2,92.147,n < C (1 < 5); aug=strong; reg=very_strong; early_stop_steps=700,700.0,
+phase4_aug_strong_es,1,1,1,0.2,0.0666666666666666,0.2,92.591,n < C (1 < 5); aug=strong; reg=very_strong; early_stop_steps=700,700.0,
+phase4_aug_strong_es,1,1,2,0.2,0.0666666666666666,0.2,156.255,n < C (1 < 5); aug=strong; reg=very_strong; early_stop_steps=1200,1200.0,
+phase4_aug_strong_es,1,1,3,0.2,0.0666666666666666,0.2,94.135,n < C (1 < 5); aug=strong; reg=very_strong; early_stop_steps=700,700.0,
+phase4_aug_strong_es,1,1,4,0.2,0.0666666666666666,0.2,171.394,n < C (1 < 5); aug=strong; reg=very_strong; early_stop_steps=1300,1300.0,
+phase4_aug_strong_es,2,2,0,0.2246666666666666,0.1150750636391867,0.2306666666666666,118.121,n < C (2 < 5); aug=strong; reg=light; early_stop_steps=900,900.0,
+phase4_aug_strong_es,2,2,1,0.2346666666666666,0.1264531046281855,0.232,161.126,n < C (2 < 5); aug=strong; reg=light; early_stop_steps=1200,1200.0,
+phase4_aug_strong_es,2,2,2,0.1885,0.1134091581067772,0.1953333333333333,209.89,n < C (2 < 5); aug=strong; reg=light; early_stop_steps=1400,1400.0,
+phase4_aug_strong_es,2,2,3,0.2203333333333333,0.1271178542187437,0.2186666666666666,306.907,n < C (2 < 5); aug=strong; reg=light; early_stop_steps=2000,2000.0,
+phase4_aug_strong_es,2,2,4,0.2101666666666666,0.1149002597363197,0.2046666666666666,106.923,n < C (2 < 5); aug=strong; reg=light; early_stop_steps=700,700.0,
+phase4_aug_strong_es,5,5,0,0.2685,0.2486887239501383,0.2766666666666666,110.878,aug=strong; reg=very_strong; early_stop_steps=700,700.0,
+phase4_aug_strong_es,5,5,1,0.2648333333333333,0.245654561489863,0.2616666666666666,104.112,aug=strong; reg=very_strong; early_stop_steps=700,700.0,
+phase4_aug_strong_es,5,5,2,0.3166666666666666,0.2782396401366455,0.319,130.277,aug=strong; reg=very_strong; early_stop_steps=900,900.0,
+phase4_aug_strong_es,5,5,3,0.2928333333333333,0.3057615782866312,0.2906666666666667,132.112,aug=strong; reg=very_strong; early_stop_steps=1300,1300.0,
+phase4_aug_strong_es,5,5,4,0.368,0.3598721062984517,0.3713333333333333,75.518,aug=strong; reg=very_strong; early_stop_steps=800,800.0,
+phase4_aug_strong_es,10,10,0,0.3,0.2919612268732837,0.3013333333333333,142.581,aug=strong; reg=strong; early_stop_steps=1500,1500.0,
+phase4_aug_strong_es,10,10,1,0.3953333333333333,0.3982377938680693,0.3953333333333333,161.011,aug=strong; reg=strong; early_stop_steps=1700,1700.0,
+phase4_aug_strong_es,10,10,2,0.311,0.2939449314811979,0.3016666666666667,114.948,aug=strong; reg=strong; early_stop_steps=1200,1200.0,
+phase4_aug_strong_es,10,10,3,0.3366666666666666,0.3458505797756862,0.3393333333333333,131.914,aug=strong; reg=strong; early_stop_steps=1400,1400.0,
+phase4_aug_strong_es,10,10,4,0.3573333333333333,0.3380160306765728,0.37,67.672,aug=strong; reg=strong; early_stop_steps=700,700.0,
+phase4_aug_strong_es,20,20,0,0.4761666666666667,0.4631025287567005,0.487,177.166,aug=strong; reg=strong; early_stop_steps=1600,1600.0,
+phase4_aug_strong_es,20,20,1,0.4646666666666667,0.459177688231391,0.457,201.559,aug=strong; reg=strong; early_stop_steps=1300,1300.0,
+phase4_aug_strong_es,20,20,2,0.3706666666666666,0.3651886591556817,0.363,186.559,aug=strong; reg=strong; early_stop_steps=1200,1200.0,
+phase4_aug_strong_es,20,20,3,0.3565,0.3433071167759371,0.3613333333333333,266.091,aug=strong; reg=strong; early_stop_steps=1700,1700.0,
+phase4_aug_strong_es,20,20,4,0.35,0.3485830090213493,0.38,159.832,aug=strong; reg=strong; early_stop_steps=1100,1100.0,
+phase4_aug_strong_es,50,50,0,0.4466666666666666,0.4441608080168081,0.4646666666666667,104.666,aug=strong; reg=light; early_stop_steps=700,700.0,
+phase4_aug_strong_es,50,50,1,0.4755,0.4518377461739331,0.4756666666666667,99.957,aug=strong; reg=light; early_stop_steps=700,700.0,
+phase4_aug_strong_es,50,50,2,0.4716666666666667,0.4751683815451837,0.4843333333333333,218.275,aug=strong; reg=light; early_stop_steps=1500,1500.0,
+phase4_aug_strong_es,50,50,3,0.4478333333333333,0.448901279701977,0.4463333333333333,102.727,aug=strong; reg=light; early_stop_steps=700,700.0,
+phase4_aug_strong_es,50,50,4,0.4513333333333333,0.4463037558344372,0.45,182.72,aug=strong; reg=light; early_stop_steps=1300,1300.0,
+phase4_aug_strong_es,100,100,0,0.5436666666666666,0.543227914608658,0.5503333333333333,153.441,aug=strong; reg=moderate; early_stop_steps=1100,1100.0,
+phase4_aug_strong_es,100,100,1,0.5091666666666667,0.4992304722938138,0.52,98.228,aug=strong; reg=moderate; early_stop_steps=700,700.0,
+phase4_aug_strong_es,100,100,2,0.5278333333333334,0.5191160344100203,0.5276666666666666,119.542,aug=strong; reg=moderate; early_stop_steps=800,800.0,
+phase4_aug_strong_es,100,100,3,0.5193333333333333,0.51532975009999,0.5196666666666667,178.809,aug=strong; reg=moderate; early_stop_steps=1200,1200.0,
+phase4_aug_strong_es,100,100,4,0.5145,0.4951268445988296,0.517,114.355,aug=strong; reg=moderate; early_stop_steps=700,700.0,
+phase4_aug_strong_es,200,200,0,0.5676666666666667,0.5478232886362264,0.5723333333333334,134.325,aug=strong; reg=very_strong; early_stop_steps=900,900.0,
+phase4_aug_strong_es,200,200,1,0.5356666666666666,0.5223956696400492,0.54,119.495,aug=strong; reg=very_strong; early_stop_steps=800,800.0,
+phase4_aug_strong_es,200,200,2,0.5691666666666667,0.5588413059716856,0.585,243.07,aug=strong; reg=very_strong; early_stop_steps=1500,1500.0,
+phase4_aug_strong_es,200,200,3,0.5543333333333333,0.542231282917869,0.564,191.425,aug=strong; reg=very_strong; early_stop_steps=1200,1200.0,
+phase4_aug_strong_es,200,200,4,0.5546666666666666,0.5486456780287111,0.5643333333333334,150.038,aug=strong; reg=very_strong; early_stop_steps=900,900.0,
+phase4_aug_strong_es,500,500,0,0.6408333333333334,0.6352372388423558,0.648,20.392,aug=strong; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_strong_es,500,500,1,0.5856666666666667,0.5758738453279284,0.5783333333333334,19.532,aug=strong; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_strong_es,500,500,2,0.6231666666666666,0.6140254279548149,0.62,20.337,aug=strong; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_strong_es,500,500,3,0.672,0.6723604082221069,0.6676666666666666,19.718,aug=strong; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_strong_es,500,500,4,0.635,0.634716144277073,0.6433333333333333,20.089,aug=strong; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_strong_es,full,11000,0,0.6863333333333334,0.6747907831776391,0.6826666666666666,20.38,aug=strong; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_strong_es,full,11000,1,0.704,0.6997828939859142,0.71,19.581,aug=strong; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_strong_es,full,11000,2,0.6505,0.6172764019710995,0.6453333333333333,20.166,aug=strong; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_strong_es,full,11000,3,0.7071666666666667,0.7015845020487478,0.702,19.559,aug=strong; reg=light; early_stop_steps=2500,2500.0,
+phase4_aug_strong_es,full,11000,4,0.7221666666666666,0.7101384330697696,0.7126666666666667,20.181,aug=strong; reg=light; early_stop_steps=2500,2500.0,
+phase2_baseline,1,1,0,0.2,0.0666666666666666,0.2,629.691,steps=2500; n < C (1 < 5): missing-class ceiling 20%,2500.0,
+phase2_baseline,1,1,1,0.2,0.0666666666666666,0.2,428.251,steps=2500; n < C (1 < 5): missing-class ceiling 20%,2500.0,
+phase2_baseline,1,1,2,0.2,0.0666666666666666,0.2,274.97,steps=2500; n < C (1 < 5): missing-class ceiling 20%,2500.0,
+phase2_baseline,1,1,3,0.2,0.0666666666666666,0.2,234.51,steps=2500; n < C (1 < 5): missing-class ceiling 20%,2500.0,
+phase2_baseline,1,1,4,0.2,0.0666666666666666,0.2,226.937,steps=2500; n < C (1 < 5): missing-class ceiling 20%,2500.0,
+phase2_baseline,2,2,0,0.2515,0.1471905031337078,0.2523333333333333,224.028,steps=2500; n < C (2 < 5): missing-class ceiling 40%,2500.0,
+phase2_baseline,2,2,1,0.2361666666666666,0.1291279069767442,0.2316666666666666,213.522,steps=2500; n < C (2 < 5): missing-class ceiling 40%,2500.0,
+phase2_baseline,2,2,2,0.184,0.1059528043226376,0.184,213.724,steps=2500; n < C (2 < 5): missing-class ceiling 40%,2500.0,
+phase2_baseline,2,2,3,0.1966666666666666,0.0897986875845792,0.1893333333333333,219.496,steps=2500; n < C (2 < 5): missing-class ceiling 40%,2500.0,
+phase2_baseline,2,2,4,0.2025,0.0883235584158179,0.2103333333333333,219.793,steps=2500; n < C (2 < 5): missing-class ceiling 40%,2500.0,
+phase2_baseline,5,5,0,0.3073333333333333,0.2871046369926865,0.3206666666666666,210.381,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,5,5,1,0.2708333333333333,0.2169382134243299,0.2606666666666666,162.372,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,5,5,2,0.3078333333333333,0.2851383264222558,0.2906666666666667,175.018,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,5,5,3,0.2513333333333333,0.2434303782346013,0.2466666666666666,173.277,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,5,5,4,0.3271666666666666,0.3217838430513409,0.332,158.372,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,10,10,0,0.2981666666666667,0.2805604516146373,0.2883333333333333,132.781,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,10,10,1,0.3728333333333333,0.3611243134786479,0.369,100.162,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,10,10,2,0.2903333333333333,0.2844523516210953,0.295,147.257,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,10,10,3,0.2778333333333333,0.2805136122018538,0.277,173.204,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,10,10,4,0.3263333333333333,0.323553140043546,0.331,164.181,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,20,20,0,0.4113333333333333,0.4073955954012421,0.4216666666666667,164.579,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,20,20,1,0.4503333333333333,0.4343209605722068,0.433,165.401,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,20,20,2,0.3623333333333333,0.3596562895432446,0.3663333333333333,157.83,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,20,20,3,0.3565,0.3509353823435415,0.3476666666666667,154.639,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,20,20,4,0.3615,0.3637396727426886,0.3746666666666666,157.764,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,50,50,0,0.4455,0.4447199270237171,0.4446666666666666,159.645,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,50,50,1,0.4906666666666666,0.4855278193291638,0.494,158.015,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,50,50,2,0.4596666666666666,0.4582708570584386,0.4573333333333333,159.076,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,50,50,3,0.4635,0.463746460236186,0.471,215.16,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,50,50,4,0.4346666666666666,0.4335063336714045,0.44,233.174,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,100,100,0,0.5401666666666667,0.5343370342676568,0.5376666666666666,267.881,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,100,100,1,0.514,0.5095476484091865,0.53,251.969,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,100,100,2,0.535,0.5354341168951638,0.5396666666666666,287.949,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,100,100,3,0.5181666666666667,0.5152434689024915,0.5143333333333333,252.518,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,100,100,4,0.5071666666666667,0.5042828955137928,0.5073333333333333,251.258,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,200,200,0,0.5691666666666667,0.5701395716560781,0.565,252.955,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,200,200,1,0.5586666666666666,0.5586805958892539,0.56,237.171,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,200,200,2,0.546,0.546649977301964,0.558,248.245,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,200,200,3,0.5473333333333333,0.5438854903946768,0.5466666666666666,244.759,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,200,200,4,0.5483333333333333,0.5432449021902153,0.5603333333333333,255.833,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,500,500,0,0.6201666666666666,0.621139964401028,0.6246666666666667,251.623,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,500,500,1,0.5766666666666667,0.5733569067778836,0.5856666666666667,244.084,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,500,500,2,0.6146666666666667,0.6137919469139225,0.62,263.778,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,500,500,3,0.6078333333333333,0.6046703401763025,0.6106666666666667,251.393,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,500,500,4,0.5991666666666666,0.5938962074284067,0.6103333333333333,240.433,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,full,11000,0,0.7505,0.7475472332826745,0.7433333333333333,248.262,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,full,11000,1,0.6595,0.6434626121868898,0.6636666666666666,251.924,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,full,11000,2,0.7296666666666667,0.7316699199718618,0.7226666666666667,250.19,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,full,11000,3,0.7188333333333333,0.7128855220149285,0.7063333333333334,248.71,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase2_baseline,full,11000,4,0.7486666666666667,0.7474185956216918,0.7353333333333333,180.521,steps=2500; batch=64; no_aug; no_reg,2500.0,
+phase3_regularization,1,1,0,0.2,0.0666666666666666,0.2,11.532,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,1,1,1,0.2,0.0666666666666666,0.2,9.544,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,1,1,2,0.2,0.0666666666666666,0.2,9.436,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,1,1,3,0.2,0.0666666666666666,0.2,9.257,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,1,1,4,0.2,0.0666666666666666,0.2,9.529,n < C (1 < 5); cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,2,2,0,0.2395,0.1354323607427055,0.2353333333333333,9.554,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,2,2,1,0.2161666666666666,0.0977715576457028,0.2126666666666666,9.461,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,2,2,2,0.2221666666666666,0.1268005175036895,0.234,9.439,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,2,2,3,0.1993333333333333,0.0949606867596939,0.1953333333333333,9.557,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,2,2,4,0.2005,0.0844636844636844,0.2036666666666666,9.868,n < C (2 < 5); cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,5,5,0,0.2803333333333333,0.2431384910130135,0.2863333333333333,9.803,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,5,5,1,0.2623333333333333,0.2207339713441519,0.2546666666666666,9.459,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,5,5,2,0.3311666666666666,0.2977723146681125,0.313,9.85,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,5,5,3,0.296,0.2985099775616843,0.2886666666666667,9.791,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,5,5,4,0.3021666666666666,0.2710538678151014,0.294,9.782,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,10,10,0,0.2713333333333333,0.2418790910139273,0.258,9.52,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,10,10,1,0.375,0.3565672525859656,0.3716666666666666,9.696,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,10,10,2,0.323,0.3145399630862012,0.308,9.836,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,10,10,3,0.3146666666666666,0.3104868077374219,0.31,9.773,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,10,10,4,0.3245,0.3234776529937962,0.317,9.757,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,20,20,0,0.3881666666666666,0.3765398289244336,0.3856666666666666,9.778,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,20,20,1,0.4518333333333333,0.4195838428710871,0.4453333333333333,10.19,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,20,20,2,0.3911666666666666,0.3871596644489442,0.392,9.915,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,20,20,3,0.3738333333333333,0.3530820049437548,0.3706666666666666,9.953,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,20,20,4,0.3546666666666667,0.3566512585125011,0.3623333333333333,9.85,cfg=strong; wd=0.01; drop=0.4; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,50,50,0,0.4496666666666666,0.4481169161757863,0.443,9.972,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,50,50,1,0.4856666666666667,0.4482777028135089,0.4806666666666667,9.885,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,50,50,2,0.4536666666666666,0.4487111720916628,0.4546666666666666,9.78,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,50,50,3,0.4585,0.4462325889968186,0.452,9.658,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,50,50,4,0.4521666666666666,0.4455888579346996,0.4546666666666666,9.53,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,100,100,0,0.5273333333333333,0.4861415467571915,0.5276666666666666,9.689,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,100,100,1,0.5325,0.5198561911006554,0.5403333333333333,9.849,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,100,100,2,0.497,0.4975013316526162,0.4933333333333333,10.143,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,100,100,3,0.5115,0.4712172761654275,0.5083333333333333,9.47,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,100,100,4,0.4993333333333333,0.4825766014815628,0.5046666666666667,9.622,cfg=moderate; wd=0.001; drop=0.25; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,200,200,0,0.5443333333333333,0.5296366832918141,0.5413333333333333,9.682,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,200,200,1,0.5391666666666667,0.523508456271933,0.5416666666666666,9.694,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,200,200,2,0.4413333333333333,0.4375147908021116,0.4446666666666666,9.449,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,200,200,3,0.4705,0.4421336255968402,0.4813333333333333,9.592,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,200,200,4,0.5023333333333333,0.4719322525719894,0.4943333333333333,9.663,cfg=very_strong; wd=0.01; drop=0.5; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,500,500,0,0.5663333333333334,0.5171228170366641,0.5526666666666666,9.777,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,500,500,1,0.5591666666666667,0.5545573182090185,0.5726666666666667,9.378,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,500,500,2,0.5575,0.536320402513305,0.55,9.561,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,500,500,3,0.5776666666666667,0.5678334995217202,0.5673333333333334,9.676,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,500,500,4,0.5685,0.5728986836276835,0.569,9.69,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,full,11000,0,0.7513333333333333,0.7504741852989871,0.7446666666666667,9.518,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,full,11000,1,0.66,0.6540308458104028,0.6603333333333333,9.493,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,full,11000,2,0.7215,0.718318337476107,0.714,9.635,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,full,11000,3,0.7275,0.7225545656974608,0.713,9.714,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase3_regularization,full,11000,4,0.6988333333333333,0.6969883488811893,0.6956666666666667,9.722,cfg=light; wd=0.0001; drop=0.1; ls=0.1; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,1,1,0,0.2,0.0666666666666666,0.2,16.838,n < C (1 < 5); aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,1,1,1,0.2,0.0666666666666666,0.2,15.593,n < C (1 < 5); aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,1,1,2,0.2,0.0666666666666666,0.2,15.55,n < C (1 < 5); aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,1,1,3,0.2,0.0666666666666666,0.2,16.048,n < C (1 < 5); aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,1,1,4,0.2,0.0666666666666666,0.2,16.415,n < C (1 < 5); aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,2,2,0,0.2203333333333333,0.1050769672593827,0.2226666666666666,15.838,n < C (2 < 5); aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,2,2,1,0.218,0.1006440969850039,0.219,15.649,n < C (2 < 5); aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,2,2,2,0.1933333333333333,0.1146880366999318,0.204,15.899,n < C (2 < 5); aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,2,2,3,0.204,0.0972658185175904,0.1973333333333333,16.264,n < C (2 < 5); aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,2,2,4,0.2051666666666666,0.0976954560694336,0.2126666666666666,15.711,n < C (2 < 5); aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,5,5,0,0.2911666666666667,0.2751391517840847,0.3046666666666666,15.738,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,5,5,1,0.2456666666666666,0.192962311116294,0.2413333333333333,15.748,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,5,5,2,0.3533333333333333,0.3370137051347936,0.3366666666666666,16.343,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,5,5,3,0.2893333333333333,0.288562825369585,0.281,15.864,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,5,5,4,0.3206666666666666,0.3118332596852335,0.3283333333333333,16.282,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,10,10,0,0.2835,0.2654820324144616,0.2723333333333333,15.805,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,10,10,1,0.3905,0.3778951689488845,0.3903333333333333,16.29,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,10,10,2,0.3013333333333333,0.2898465072801154,0.3026666666666666,15.746,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,10,10,3,0.3216666666666666,0.3275072911487767,0.319,16.144,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,10,10,4,0.3198333333333333,0.3267064285773943,0.32,15.967,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,20,20,0,0.3616666666666667,0.358313948945734,0.364,16.394,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,20,20,1,0.4568333333333333,0.4372147741163801,0.4556666666666666,16.041,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,20,20,2,0.3573333333333333,0.3461453211324528,0.354,15.835,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,20,20,3,0.3955,0.3772226285832632,0.4013333333333333,16.179,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,20,20,4,0.3226666666666666,0.324512356838392,0.3453333333333333,16.285,aug=light; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,50,50,0,0.4621666666666666,0.4627525758729311,0.4603333333333333,15.943,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,50,50,1,0.501,0.4838849305940186,0.498,15.907,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,50,50,2,0.4445,0.440956317992435,0.4443333333333333,16.641,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,50,50,3,0.459,0.457135469201875,0.457,16.206,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,50,50,4,0.428,0.4132156575086959,0.439,16.016,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,100,100,0,0.5445,0.5446634147077074,0.5443333333333333,16.057,aug=light; reg=moderate; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,100,100,1,0.5196666666666667,0.5059375021556154,0.5253333333333333,16.302,aug=light; reg=moderate; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,100,100,2,0.5246666666666666,0.5205087219088329,0.52,16.24,aug=light; reg=moderate; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,100,100,3,0.5121666666666667,0.50828682091813,0.5196666666666667,16.169,aug=light; reg=moderate; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,100,100,4,0.5088333333333334,0.5088893436375621,0.4983333333333333,16.109,aug=light; reg=moderate; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,200,200,0,0.551,0.5514215155010098,0.5546666666666666,16.915,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,200,200,1,0.5431666666666667,0.5200941257902407,0.5493333333333333,15.872,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,200,200,2,0.4873333333333333,0.4789483795290533,0.4756666666666667,15.751,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,200,200,3,0.5173333333333333,0.5152518872593087,0.5236666666666666,15.414,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,200,200,4,0.5245,0.5231961673192788,0.5216666666666666,16.511,aug=light; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,500,500,0,0.6491666666666667,0.6425919401462111,0.6526666666666666,15.608,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,500,500,1,0.6058333333333333,0.5952567552695489,0.6016666666666667,15.565,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,500,500,2,0.62,0.6154130190208977,0.6213333333333333,15.543,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,500,500,3,0.6323333333333333,0.6312016502257933,0.6233333333333333,16.166,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,500,500,4,0.6041666666666666,0.6075706900865759,0.6106666666666667,15.697,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,full,11000,0,0.6406666666666667,0.6276267716766781,0.6413333333333333,15.503,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,full,11000,1,0.6868333333333333,0.6786105578094751,0.7003333333333334,15.409,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,full,11000,2,0.7443333333333333,0.7476303577516601,0.7386666666666667,16.1,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,full,11000,3,0.7533333333333333,0.7517011645243032,0.7423333333333333,15.731,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_light,full,11000,4,0.7156666666666667,0.7145613616317126,0.7026666666666667,15.488,aug=light; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,1,1,0,0.2,0.0666666666666666,0.2,21.001,n < C (1 < 5); aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,1,1,1,0.2,0.0666666666666666,0.2,20.018,n < C (1 < 5); aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,1,1,2,0.2,0.0666666666666666,0.2,20.77,n < C (1 < 5); aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,1,1,3,0.2,0.0666666666666666,0.2,20.178,n < C (1 < 5); aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,1,1,4,0.2,0.0666666666666666,0.2,20.978,n < C (1 < 5); aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,2,2,0,0.2186666666666666,0.1141221585305015,0.2266666666666666,20.753,n < C (2 < 5); aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,2,2,1,0.232,0.1225544242618561,0.231,20.028,n < C (2 < 5); aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,2,2,2,0.182,0.1104106557319097,0.1903333333333333,20.941,n < C (2 < 5); aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,2,2,3,0.2278333333333333,0.1314012657738494,0.2243333333333333,20.201,n < C (2 < 5); aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,2,2,4,0.2493333333333333,0.1529646285710665,0.241,20.584,n < C (2 < 5); aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,5,5,0,0.2456666666666666,0.2300822462253981,0.2533333333333333,20.791,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,5,5,1,0.2741666666666666,0.2548901299875933,0.2706666666666666,20.07,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,5,5,2,0.3003333333333333,0.2842208438816038,0.3073333333333333,20.889,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,5,5,3,0.2851666666666667,0.2814493550952065,0.2806666666666667,20.233,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,5,5,4,0.3396666666666667,0.295826420845994,0.3303333333333333,20.595,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,10,10,0,0.2715,0.2776768509625045,0.2733333333333333,20.735,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,10,10,1,0.3855,0.3869410897564813,0.3903333333333333,19.94,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,10,10,2,0.298,0.282682549751461,0.2836666666666667,21.03,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,10,10,3,0.3433333333333333,0.338758684742524,0.3383333333333333,20.732,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,10,10,4,0.3331666666666666,0.3332296173884573,0.3373333333333333,20.895,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,20,20,0,0.4538333333333333,0.465038829059995,0.479,21.355,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,20,20,1,0.4425,0.4326782334342394,0.4306666666666666,21.306,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,20,20,2,0.3685,0.359796934138454,0.3646666666666666,21.709,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,20,20,3,0.3836666666666666,0.3535985129143608,0.3856666666666666,21.585,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,20,20,4,0.3353333333333333,0.338682876572761,0.3456666666666667,20.525,aug=strong; reg=strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,50,50,0,0.456,0.4475046320119601,0.478,20.606,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,50,50,1,0.4913333333333333,0.4737896237368267,0.489,20.902,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,50,50,2,0.4528333333333333,0.4487260922271547,0.4466666666666666,20.114,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,50,50,3,0.4896666666666666,0.4867608846848035,0.5,20.995,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,50,50,4,0.4026666666666667,0.3911872167532274,0.399,20.067,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,100,100,0,0.4963333333333333,0.4831202799449384,0.4976666666666666,20.821,aug=strong; reg=moderate; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,100,100,1,0.5458333333333333,0.5432585435188837,0.5556666666666666,20.902,aug=strong; reg=moderate; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,100,100,2,0.4795,0.4880844555732195,0.4806666666666667,20.055,aug=strong; reg=moderate; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,100,100,3,0.4566666666666666,0.4307849045955574,0.4493333333333333,21.045,aug=strong; reg=moderate; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,100,100,4,0.5268333333333334,0.5342896715422456,0.52,20.868,aug=strong; reg=moderate; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,200,200,0,0.582,0.5818509474450494,0.5816666666666667,20.535,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,200,200,1,0.5803333333333334,0.572919593785634,0.5776666666666667,20.932,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,200,200,2,0.5116666666666667,0.4810967765447641,0.521,19.909,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,200,200,3,0.496,0.4836272731971011,0.5133333333333333,20.85,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,200,200,4,0.5688333333333333,0.575407876132426,0.574,20.624,aug=strong; reg=very_strong; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,500,500,0,0.6455,0.6384489864834049,0.646,20.284,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,500,500,1,0.586,0.5767499699014181,0.576,20.982,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,500,500,2,0.6231666666666666,0.6143499735816236,0.6213333333333333,20.178,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,500,500,3,0.6783333333333333,0.6780587370052036,0.6696666666666666,21.923,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,500,500,4,0.6271666666666667,0.6284876571816351,0.6383333333333333,21.934,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,full,11000,0,0.6713333333333333,0.6564589960898278,0.671,21.087,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,full,11000,1,0.7028333333333333,0.6991622880634708,0.7106666666666667,20.875,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,full,11000,2,0.661,0.6343333640457857,0.649,21.28,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,full,11000,3,0.703,0.695732920864369,0.698,20.37,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase4_aug_strong,full,11000,4,0.7183333333333334,0.7025515856979767,0.7096666666666667,21.192,aug=strong; reg=light; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,1,1,0,0.2,0.0666666666666666,0.2,3.099,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,1,1,1,0.2,0.0666666666666666,0.2,2.801,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,1,1,2,0.2,0.0666666666666666,0.2,2.902,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,1,1,3,0.2,0.0666666666666666,0.2,2.913,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,1,1,4,0.2,0.0666666666666666,0.2,3.182,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,2,2,0,0.3401666666666667,0.1945869712356737,0.331,2.973,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,2,2,1,0.2885,0.1638821349724988,0.2943333333333333,2.941,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,2,2,2,0.3268333333333333,0.1906724738439858,0.3203333333333333,2.807,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,2,2,3,0.2386666666666666,0.1259646502364949,0.2353333333333333,2.977,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,2,2,4,0.1866666666666666,0.1067939035169518,0.1923333333333333,2.839,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,5,5,0,0.6243333333333333,0.6129220927675536,0.6353333333333333,2.823,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,5,5,1,0.5625,0.5372148405921835,0.5586666666666666,2.753,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,5,5,2,0.5943333333333334,0.5871497960892744,0.5853333333333334,2.772,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,5,5,3,0.572,0.5318174713423509,0.5666666666666667,3.046,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,5,5,4,0.4056666666666667,0.3829954757510594,0.387,2.856,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,10,10,0,0.6416666666666667,0.6347589558338962,0.65,2.682,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,10,10,1,0.6223333333333333,0.6054086603546576,0.6223333333333333,2.815,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,10,10,2,0.6646666666666666,0.6688694774190184,0.67,2.913,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,10,10,3,0.6351666666666667,0.6235547441906855,0.6336666666666667,2.957,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,10,10,4,0.6333333333333333,0.6140044568676712,0.6233333333333333,2.696,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,20,20,0,0.7393333333333333,0.7377246984359367,0.7386666666666667,2.781,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,20,20,1,0.665,0.6586722523887995,0.6543333333333333,2.671,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,20,20,2,0.735,0.7362039339569076,0.7373333333333333,3.159,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,20,20,3,0.7121666666666666,0.7076758737846105,0.6986666666666667,2.623,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,20,20,4,0.696,0.6883177848257187,0.6843333333333333,2.819,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,50,50,0,0.8155,0.814181687672907,0.813,2.741,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,50,50,1,0.7596666666666667,0.7571290928744133,0.7493333333333333,2.772,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,50,50,2,0.7826666666666666,0.7837787351769452,0.7643333333333333,3.019,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,50,50,3,0.793,0.7899317159516062,0.79,2.757,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,50,50,4,0.7835,0.7769971207220816,0.7746666666666666,2.721,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,100,100,0,0.8243333333333334,0.8230000548367343,0.8303333333333334,2.65,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,100,100,1,0.8236666666666667,0.8230835614723508,0.8026666666666666,2.857,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,100,100,2,0.8126666666666666,0.8125808585858193,0.8003333333333333,2.744,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,100,100,3,0.8173333333333334,0.8167613156148847,0.8116666666666666,2.702,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,100,100,4,0.8196666666666667,0.8155459143530855,0.807,2.72,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,200,200,0,0.833,0.8327628264964755,0.8343333333333334,2.89,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,200,200,1,0.8503333333333334,0.8502563045169349,0.8333333333333334,2.879,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,200,200,2,0.8355,0.8351002924071154,0.8303333333333334,2.743,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,200,200,3,0.8361666666666666,0.8358404961866543,0.825,2.786,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,200,200,4,0.8446666666666667,0.8437025035957267,0.828,2.961,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,500,500,0,0.8595,0.859785661156784,0.8523333333333334,3.032,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,500,500,1,0.862,0.8622475877531282,0.8496666666666667,2.739,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,500,500,2,0.8656666666666667,0.8661271406403783,0.8563333333333333,2.727,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,500,500,3,0.852,0.8513441670418052,0.8436666666666667,2.703,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,500,500,4,0.8665,0.866429423942962,0.8533333333333334,2.811,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,full,11000,0,0.9051666666666668,0.905495636778642,0.8913333333333333,2.907,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,full,11000,1,0.907,0.9070164369767004,0.8976666666666666,2.744,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,full,11000,2,0.9063333333333332,0.906658430345914,0.8953333333333333,2.74,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,full,11000,3,0.9043333333333332,0.9039584864342798,0.8936666666666667,2.653,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_linear_probe,full,11000,4,0.9038333333333334,0.9038215049757364,0.8953333333333333,2.927,resnet18_frozen_probe; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,1,1,0,0.2,0.0666666666666666,0.2,99.19,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,1,1,1,0.2,0.0666666666666666,0.2,102.638,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,1,1,2,0.2,0.0666666666666666,0.2,102.711,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,1,1,3,0.2,0.0666666666666666,0.2,102.697,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,1,1,4,0.2,0.0666666666666666,0.2,102.594,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,2,2,0,0.2565,0.1386937627411022,0.2513333333333333,102.749,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,2,2,1,0.2698333333333333,0.1665412248792654,0.2663333333333333,102.526,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,2,2,2,0.2216666666666666,0.1122658079625292,0.2173333333333333,102.561,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,2,2,3,0.2326666666666666,0.1175132942760149,0.2263333333333333,102.701,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,2,2,4,0.2023333333333333,0.0749629087307141,0.2016666666666666,102.682,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,5,5,0,0.5293333333333333,0.5303424904258397,0.5293333333333333,102.592,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,5,5,1,0.4503333333333333,0.4065461490656185,0.4456666666666666,102.645,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,5,5,2,0.4711666666666667,0.450156396245822,0.4553333333333333,102.603,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,5,5,3,0.4648333333333333,0.4333714557266553,0.4503333333333333,102.629,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,5,5,4,0.3191666666666666,0.3107302249517244,0.3086666666666666,102.659,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,10,10,0,0.5603333333333333,0.5666792755939548,0.5586666666666666,102.89,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,10,10,1,0.5821666666666667,0.567053875754419,0.5793333333333334,102.776,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,10,10,2,0.5723333333333334,0.5761538562204603,0.55,102.719,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,10,10,3,0.5578333333333333,0.5499167329061255,0.534,102.729,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,10,10,4,0.5253333333333333,0.511762172063059,0.518,102.651,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,20,20,0,0.6668333333333333,0.6672989922865324,0.6496666666666666,102.747,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,20,20,1,0.6335,0.628229219571684,0.62,102.709,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,20,20,2,0.6655,0.6656514846305872,0.655,102.645,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,20,20,3,0.6568333333333334,0.651831946005512,0.64,102.679,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,20,20,4,0.657,0.6545482579110875,0.646,102.66,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,50,50,0,0.793,0.7929073575188184,0.7706666666666667,102.827,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,50,50,1,0.7491666666666666,0.7478725435337374,0.7283333333333334,102.745,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,50,50,2,0.7868333333333334,0.7863657278441002,0.7746666666666666,102.725,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,50,50,3,0.778,0.7747832613423553,0.7683333333333333,102.668,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,50,50,4,0.7453333333333333,0.7399208549383632,0.724,102.766,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,100,100,0,0.8401666666666666,0.8400770495013731,0.8313333333333334,102.692,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,100,100,1,0.8108333333333333,0.8101545192691496,0.7966666666666666,102.678,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,100,100,2,0.8393333333333334,0.8383686541176635,0.8196666666666667,102.681,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,100,100,3,0.8243333333333334,0.8233474996315978,0.811,102.655,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,100,100,4,0.8153333333333334,0.8109290239911078,0.807,102.732,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,200,200,0,0.869,0.8691712597389449,0.8586666666666667,102.627,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,200,200,1,0.819,0.8177099865216008,0.805,102.775,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,200,200,2,0.7681666666666667,0.7653626422462879,0.7606666666666667,102.661,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,200,200,3,0.773,0.7712019999844995,0.7736666666666666,102.749,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,200,200,4,0.8626666666666667,0.8615253524745705,0.8546666666666667,102.65,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,500,500,0,0.8741666666666666,0.8743693708971263,0.8676666666666667,102.785,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,500,500,1,0.8476666666666667,0.8463390474233922,0.8373333333333334,102.682,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,500,500,2,0.8313333333333334,0.8314655349500863,0.815,102.664,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,500,500,3,0.8698333333333333,0.8692661892062293,0.851,102.655,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,500,500,4,0.8485,0.8477367038500437,0.8396666666666667,102.689,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,full,11000,0,0.9403333333333334,0.9406127072174768,0.9316666666666666,102.649,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,full,11000,1,0.9471666666666668,0.9471487776126606,0.931,102.792,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,full,11000,2,0.9475,0.947424670201265,0.936,102.856,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,full,11000,3,0.9461666666666668,0.9465066616224206,0.939,102.981,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase5_finetune,full,11000,4,0.9436666666666668,0.9439013857148888,0.9343333333333332,102.772,resnet18_finetune_128; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,1,1,0,0.2,0.0666666666666666,0.2,2.659,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,1,1,1,0.2,0.0666666666666666,0.2,2.677,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,1,1,2,0.2,0.0666666666666666,0.2,2.67,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,1,1,3,0.2,0.0666666666666666,0.2,2.857,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,1,1,4,0.2,0.0666666666666666,0.2,2.923,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,2,2,0,0.266,0.1522738157436433,0.2653333333333333,2.662,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,2,2,1,0.3396666666666667,0.194941113196571,0.341,2.855,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,2,2,2,0.2553333333333333,0.1497130778267701,0.2566666666666666,2.611,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,2,2,3,0.2335,0.1366621174338853,0.224,3.047,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,2,2,4,0.2033333333333333,0.1154307061878094,0.2083333333333333,2.824,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,5,5,0,0.3845,0.3800991857591448,0.3806666666666666,2.76,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,5,5,1,0.4168333333333333,0.3788705542131551,0.4123333333333333,2.796,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,5,5,2,0.4281666666666666,0.4177589112287297,0.4363333333333333,2.833,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,5,5,3,0.3508333333333333,0.3118104281932242,0.3506666666666667,2.829,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,5,5,4,0.2858333333333333,0.2769926843940436,0.2756666666666666,2.764,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,10,10,0,0.4293333333333333,0.4327914352403182,0.429,2.792,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,10,10,1,0.4593333333333333,0.435160361399778,0.4393333333333333,2.79,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,10,10,2,0.4591666666666666,0.4576753540764742,0.4586666666666666,2.955,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,10,10,3,0.3188333333333333,0.3217955607869878,0.3076666666666666,2.759,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,10,10,4,0.3955,0.3925361912083954,0.386,2.665,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,20,20,0,0.4898333333333333,0.4989831328643745,0.4826666666666667,2.638,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,20,20,1,0.4888333333333333,0.471783254999243,0.488,2.639,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,20,20,2,0.4983333333333333,0.4911066848915431,0.5043333333333333,2.974,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,20,20,3,0.3958333333333333,0.3919448798744449,0.3866666666666666,2.829,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,20,20,4,0.4643333333333333,0.4631420770784652,0.473,2.938,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,50,50,0,0.4945,0.4969865835145594,0.4946666666666666,2.685,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,50,50,1,0.5173333333333333,0.5091226030552437,0.5163333333333333,3.053,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,50,50,2,0.5163333333333333,0.514320360232152,0.5133333333333333,2.861,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,50,50,3,0.5046666666666667,0.5077594433606482,0.518,2.686,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,50,50,4,0.4691666666666667,0.4683619261493702,0.47,2.785,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,100,100,0,0.5438333333333333,0.54596976127288,0.5376666666666666,2.801,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,100,100,1,0.5433333333333333,0.5380774586315645,0.5486666666666666,3.011,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,100,100,2,0.5443333333333333,0.5433570253807176,0.525,2.729,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,100,100,3,0.5193333333333333,0.5149300636400433,0.523,2.734,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,100,100,4,0.507,0.5036908207315456,0.5136666666666667,2.704,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,200,200,0,0.551,0.5547227387719033,0.5423333333333333,2.714,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,200,200,1,0.564,0.5580356364784088,0.5523333333333333,2.844,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,200,200,2,0.557,0.5557479564560388,0.5726666666666667,2.883,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,200,200,3,0.54,0.5340317676727876,0.5573333333333333,2.889,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,200,200,4,0.5563333333333333,0.554239736516005,0.5533333333333333,2.854,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,500,500,0,0.5921666666666666,0.595643834394527,0.5956666666666667,3.111,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,500,500,1,0.5911666666666666,0.5877650132890004,0.5833333333333334,2.969,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,500,500,2,0.589,0.586113630431054,0.5913333333333334,2.797,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,500,500,3,0.5786666666666667,0.5734536239646223,0.5786666666666667,2.858,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,500,500,4,0.5898333333333333,0.5882761083228967,0.582,2.971,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,full,11000,0,0.6213333333333333,0.6185848673893009,0.623,3.107,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,full,11000,1,0.6201666666666666,0.6193547612961872,0.6203333333333333,2.629,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,full,11000,2,0.6205,0.6147183874553848,0.6186666666666667,2.62,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,full,11000,3,0.6213333333333333,0.6185285253833877,0.6236666666666667,2.624,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_probe,full,11000,4,0.6168333333333333,0.6109982817415042,0.621,2.835,rotnet_ssl_probe; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,1,1,0,0.2,0.0666666666666666,0.2,8.493,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,1,1,1,0.2,0.0666666666666666,0.2,8.752,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,1,1,2,0.2,0.0666666666666666,0.2,8.865,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,1,1,3,0.2,0.0666666666666666,0.2,8.621,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,1,1,4,0.2,0.0666666666666666,0.2,8.794,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,2,2,0,0.2126666666666666,0.0915662650602409,0.2156666666666666,8.791,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,2,2,1,0.224,0.1123144364045965,0.223,8.598,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,2,2,2,0.2236666666666666,0.1281063443989591,0.2296666666666666,8.754,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,2,2,3,0.2095,0.1011218324332192,0.2013333333333333,8.752,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,2,2,4,0.1978333333333333,0.0943435785719679,0.2036666666666666,8.552,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,5,5,0,0.3221666666666666,0.2974420607793723,0.3213333333333333,8.851,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,5,5,1,0.32,0.2748745211902635,0.3116666666666666,8.707,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,5,5,2,0.334,0.31622920243081,0.318,8.53,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,5,5,3,0.2863333333333333,0.2836858536962744,0.274,8.709,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,5,5,4,0.3318333333333333,0.3029699310568935,0.3236666666666666,8.747,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,10,10,0,0.338,0.3284605202389782,0.3363333333333333,8.6,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,10,10,1,0.3851666666666666,0.3617985607621382,0.3753333333333333,8.629,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,10,10,2,0.3436666666666667,0.3334451694243751,0.3366666666666666,8.729,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,10,10,3,0.3115,0.3119159619054616,0.2913333333333333,8.668,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,10,10,4,0.3676666666666666,0.3643282825624356,0.374,8.639,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,20,20,0,0.426,0.4230822843181901,0.436,8.905,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,20,20,1,0.465,0.4467622335227297,0.464,8.767,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,20,20,2,0.408,0.4003792720943878,0.3996666666666666,8.455,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,20,20,3,0.3603333333333333,0.3573718039029571,0.3523333333333333,8.741,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,20,20,4,0.4003333333333333,0.4067299649153001,0.412,8.755,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,50,50,0,0.4678333333333333,0.4591862084972177,0.4783333333333333,8.443,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,50,50,1,0.5111666666666667,0.5018959305346314,0.5096666666666667,8.731,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,50,50,2,0.4861666666666667,0.4859727440796946,0.4946666666666666,8.71,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,50,50,3,0.4866666666666667,0.4854550637494775,0.4943333333333333,8.596,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,50,50,4,0.4616666666666666,0.4558810046978443,0.4636666666666666,8.864,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,100,100,0,0.57,0.5639789149960748,0.5636666666666666,8.738,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,100,100,1,0.5425,0.536762880065478,0.548,8.578,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,100,100,2,0.5285,0.531420660270027,0.521,8.613,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,100,100,3,0.5308333333333334,0.5287803044704751,0.527,8.772,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,100,100,4,0.5276666666666666,0.5248411786840826,0.5396666666666666,8.718,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,200,200,0,0.5926666666666667,0.5914457871344386,0.5966666666666667,8.514,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,200,200,1,0.5833333333333334,0.579565562884573,0.5783333333333334,8.821,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,200,200,2,0.5708333333333333,0.5727423290701117,0.5756666666666667,8.719,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,200,200,3,0.565,0.5632624702460676,0.5623333333333334,8.489,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,200,200,4,0.5675,0.5631317362770114,0.5766666666666667,8.749,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,500,500,0,0.637,0.6361290376724443,0.6456666666666667,8.708,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,500,500,1,0.6163333333333333,0.6128182115935737,0.6136666666666667,8.536,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,500,500,2,0.627,0.6258078586280627,0.6346666666666667,8.788,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,500,500,3,0.6308333333333334,0.6293143572724849,0.6206666666666667,8.749,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,500,500,4,0.6105,0.6092382362828497,0.6153333333333333,8.597,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,full,11000,0,0.7501666666666666,0.7485422947101898,0.743,8.616,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,full,11000,1,0.7495,0.7488555202208715,0.7473333333333333,8.664,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,full,11000,2,0.7568333333333334,0.7560112173712225,0.7423333333333333,8.681,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,full,11000,3,0.7496666666666667,0.7490672897968792,0.7376666666666667,8.557,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase6_ssl_finetune,full,11000,4,0.7488333333333334,0.7474303573685409,0.7453333333333333,8.731,rotnet_ssl_finetune; res=32; no_aug; ckpt=final_step; steps=2500,2500.0,
+phase8_protonet_frozen,1,1,0,0.2,0.0666666666666666,0.2,0.0208,"ckpt=non_parametric,res=224,frozen_resnet18_cached,n_lt_C_ceiling",0.0,phase8
+phase8_protonet_frozen,1,1,1,0.2,0.0666666666666666,0.2,0.0185,"ckpt=non_parametric,res=224,frozen_resnet18_cached,n_lt_C_ceiling",0.0,phase8
+phase8_protonet_frozen,1,1,2,0.2,0.0666666666666666,0.2,0.023,"ckpt=non_parametric,res=224,frozen_resnet18_cached,n_lt_C_ceiling",0.0,phase8
+phase8_protonet_frozen,1,1,3,0.2,0.0666666666666666,0.2,0.0217,"ckpt=non_parametric,res=224,frozen_resnet18_cached,n_lt_C_ceiling",0.0,phase8
+phase8_protonet_frozen,1,1,4,0.2,0.0666666666666666,0.2,0.0151,"ckpt=non_parametric,res=224,frozen_resnet18_cached,n_lt_C_ceiling",0.0,phase8
+phase8_protonet_frozen,2,2,0,0.3201666666666666,0.1828107705804199,0.3143333333333333,0.0165,"ckpt=non_parametric,res=224,frozen_resnet18_cached,n_lt_C_ceiling",0.0,phase8
+phase8_protonet_frozen,2,2,1,0.3326666666666666,0.1991023124691623,0.338,0.0166,"ckpt=non_parametric,res=224,frozen_resnet18_cached,n_lt_C_ceiling",0.0,phase8
+phase8_protonet_frozen,2,2,2,0.2813333333333333,0.1577831827406349,0.2826666666666667,0.0166,"ckpt=non_parametric,res=224,frozen_resnet18_cached,n_lt_C_ceiling",0.0,phase8
+phase8_protonet_frozen,2,2,3,0.2338333333333333,0.1220294059581621,0.2303333333333333,0.0168,"ckpt=non_parametric,res=224,frozen_resnet18_cached,n_lt_C_ceiling",0.0,phase8
+phase8_protonet_frozen,2,2,4,0.2071666666666666,0.12147893640368,0.2073333333333333,0.0176,"ckpt=non_parametric,res=224,frozen_resnet18_cached,n_lt_C_ceiling",0.0,phase8
+phase8_protonet_frozen,5,5,0,0.6466666666666666,0.6367575466253086,0.6486666666666666,0.0178,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,5,5,1,0.5761666666666667,0.5570278874921397,0.5696666666666667,0.0172,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,5,5,2,0.5468333333333333,0.541745165246446,0.5386666666666666,0.0195,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,5,5,3,0.5891666666666666,0.5638341085301125,0.5843333333333334,0.0178,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,5,5,4,0.4866666666666667,0.4700846980126535,0.478,0.0173,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,10,10,0,0.6578333333333334,0.6602615077343502,0.664,0.0171,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,10,10,1,0.6375,0.6260757381369413,0.6223333333333333,0.0173,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,10,10,2,0.6373333333333333,0.639662250967483,0.6386666666666667,0.0187,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,10,10,3,0.6376666666666667,0.6268162880154718,0.6386666666666667,0.0171,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,10,10,4,0.6606666666666666,0.6419611486969413,0.6576666666666666,0.0177,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,20,20,0,0.73,0.7249798728788663,0.7203333333333334,0.0164,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,20,20,1,0.6843333333333333,0.679168099580456,0.6743333333333333,0.0167,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,20,20,2,0.7081666666666667,0.7097346623363056,0.702,0.0166,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,20,20,3,0.7473333333333333,0.7469720762860861,0.743,0.0173,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,20,20,4,0.7208333333333333,0.7174831560557415,0.7096666666666667,0.016,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,50,50,0,0.8153333333333334,0.8148794821332247,0.804,0.0168,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,50,50,1,0.7588333333333334,0.7557856812823396,0.7576666666666667,0.0172,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,50,50,2,0.7905,0.7925896027999632,0.7773333333333333,0.0166,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,50,50,3,0.8063333333333333,0.803197468521007,0.8073333333333333,0.0168,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,50,50,4,0.789,0.7816896665528271,0.7796666666666666,0.0179,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,100,100,0,0.8268333333333333,0.8261072966967804,0.818,0.0191,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,100,100,1,0.809,0.8085392590350333,0.7996666666666666,0.017,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,100,100,2,0.8263333333333334,0.8263977011161492,0.8096666666666666,0.0163,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,100,100,3,0.8355,0.8342836340474096,0.8256666666666667,0.0169,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,100,100,4,0.8183333333333334,0.8147504876811134,0.8146666666666667,0.0169,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,200,200,0,0.8305,0.8294037597745684,0.8196666666666667,0.0195,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,200,200,1,0.8285,0.8280941265922077,0.8146666666666667,0.0174,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,200,200,2,0.8403333333333334,0.8397164180592995,0.828,0.0173,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,200,200,3,0.8355,0.8343634735283263,0.8253333333333334,0.0165,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,200,200,4,0.839,0.837299183028675,0.8303333333333334,0.0168,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,500,500,0,0.8406666666666667,0.8400648686811888,0.8303333333333334,0.0184,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,500,500,1,0.845,0.8447327934637887,0.8313333333333334,0.0201,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,500,500,2,0.8493333333333334,0.849315991809782,0.832,0.018,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,500,500,3,0.8463333333333334,0.845696833811623,0.833,0.018,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,500,500,4,0.8468333333333333,0.8460800527561337,0.8373333333333334,0.0181,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,full,11000,0,0.8503333333333334,0.8500058312229484,0.834,0.0633,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,full,11000,1,0.8503333333333334,0.8500058312229484,0.834,0.0671,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,full,11000,2,0.8503333333333334,0.8500058312229484,0.834,0.0637,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,full,11000,3,0.8503333333333334,0.8500058312229484,0.834,0.0631,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_protonet_frozen,full,11000,4,0.8503333333333334,0.8500058312229484,0.834,0.0777,"ckpt=non_parametric,res=224,frozen_resnet18_cached",0.0,phase8
+phase8_knn_cosine,1,1,0,0.2,0.0666666666666666,0.2,0.0188,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=1,n_lt_C_ceiling",0.0,phase8
+phase8_knn_cosine,1,1,1,0.2,0.0666666666666666,0.2,0.0149,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=1,n_lt_C_ceiling",0.0,phase8
+phase8_knn_cosine,1,1,2,0.2,0.0666666666666666,0.2,0.0141,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=1,n_lt_C_ceiling",0.0,phase8
+phase8_knn_cosine,1,1,3,0.2,0.0666666666666666,0.2,0.0142,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=1,n_lt_C_ceiling",0.0,phase8
+phase8_knn_cosine,1,1,4,0.2,0.0666666666666666,0.2,0.0143,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=1,n_lt_C_ceiling",0.0,phase8
+phase8_knn_cosine,2,2,0,0.3201666666666666,0.1828107705804199,0.3143333333333333,0.0151,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=2,n_lt_C_ceiling",0.0,phase8
+phase8_knn_cosine,2,2,1,0.3326666666666666,0.1991023124691623,0.338,0.0151,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=2,n_lt_C_ceiling",0.0,phase8
+phase8_knn_cosine,2,2,2,0.2813333333333333,0.1577831827406349,0.2826666666666667,0.0155,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=2,n_lt_C_ceiling",0.0,phase8
+phase8_knn_cosine,2,2,3,0.2338333333333333,0.1220294059581621,0.2303333333333333,0.0175,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=2,n_lt_C_ceiling",0.0,phase8
+phase8_knn_cosine,2,2,4,0.2071666666666666,0.12147893640368,0.2073333333333333,0.0162,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=2,n_lt_C_ceiling",0.0,phase8
+phase8_knn_cosine,5,5,0,0.6466666666666666,0.6367575466253086,0.6486666666666666,0.0176,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,5,5,1,0.5761666666666667,0.5570278874921397,0.5696666666666667,0.0186,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,5,5,2,0.5468333333333333,0.541745165246446,0.5386666666666666,0.0185,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,5,5,3,0.5891666666666666,0.5638341085301125,0.5843333333333334,0.019,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,5,5,4,0.4866666666666667,0.4700846980126535,0.478,0.018,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,10,10,0,0.6528333333333334,0.6508926879756445,0.652,0.0199,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,10,10,1,0.5898333333333333,0.5615055829522484,0.5866666666666667,0.0197,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,10,10,2,0.6453333333333333,0.6432510677008937,0.647,0.0197,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,10,10,3,0.6203333333333333,0.596788231667524,0.6206666666666667,0.0192,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,10,10,4,0.6441666666666667,0.6216556544832089,0.6326666666666667,0.0187,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,20,20,0,0.7251666666666666,0.7198772818034409,0.7136666666666667,0.0214,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,20,20,1,0.6375,0.6254846967216666,0.6266666666666667,0.0201,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,20,20,2,0.7161666666666666,0.7150386330982552,0.7016666666666667,0.022,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,20,20,3,0.6646666666666666,0.6573279638002563,0.6603333333333333,0.0219,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,20,20,4,0.6755,0.6735211634125174,0.6686666666666666,0.0203,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,50,50,0,0.7586666666666667,0.7554798195947775,0.7523333333333333,0.0263,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,50,50,1,0.731,0.7268879589826975,0.718,0.0282,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,50,50,2,0.7576666666666667,0.755690096349081,0.7376666666666667,0.0292,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,50,50,3,0.753,0.7497538463563074,0.7453333333333333,0.028,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,50,50,4,0.7228333333333333,0.7167952140355871,0.715,0.0267,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,100,100,0,0.7746666666666666,0.7712643910343269,0.7763333333333333,0.0377,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,100,100,1,0.778,0.776232329637026,0.7703333333333333,0.0362,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,100,100,2,0.7846666666666666,0.7844966616898204,0.7706666666666667,0.038,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,100,100,3,0.7765,0.7756511997163225,0.7656666666666667,0.0343,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,100,100,4,0.786,0.7820323303128143,0.7726666666666666,0.0327,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,200,200,0,0.8138333333333333,0.8117489412451274,0.8063333333333333,0.0546,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,200,200,1,0.7851666666666667,0.7838596417309468,0.7883333333333333,0.0505,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,200,200,2,0.7901666666666667,0.7879417626346967,0.7853333333333333,0.0525,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,200,200,3,0.7956666666666666,0.7949017303344796,0.7946666666666666,0.0504,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,200,200,4,0.797,0.7942592397279921,0.7896666666666666,0.0627,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,500,500,0,0.836,0.8345785270578776,0.8203333333333334,0.0758,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,500,500,1,0.8176666666666667,0.817072171523263,0.8076666666666666,0.0725,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,500,500,2,0.8303333333333334,0.8298949262384268,0.813,0.0749,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,500,500,3,0.8225,0.821729449535003,0.81,0.0748,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,500,500,4,0.834,0.8325464658776314,0.8246666666666667,0.07,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,full,11000,0,0.8896666666666667,0.8894396522097445,0.8743333333333333,1.3212,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,full,11000,1,0.8896666666666667,0.8894396522097445,0.8743333333333333,1.2859,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,full,11000,2,0.8896666666666667,0.8894396522097445,0.8743333333333333,1.3373,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,full,11000,3,0.8896666666666667,0.8894396522097445,0.8743333333333333,1.4092,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
+phase8_knn_cosine,full,11000,4,0.8896666666666667,0.8894396522097445,0.8743333333333333,1.9329,"ckpt=non_parametric,res=224,frozen_resnet18_cached,k=5",0.0,phase8
