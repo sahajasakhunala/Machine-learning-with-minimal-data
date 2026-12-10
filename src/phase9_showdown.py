@@ -25,7 +25,7 @@ from src.config import (
 # (technique, display_name, protocol, matched_ref, batch_json_name)
 SHOWDOWN_SPECS: List[Tuple[str, str, str, str, Optional[str]]] = [
     ("phase2_baseline", "Phase 2: Scratch Baseline", "32x32 SmallCNN, 2500 steps", "— (Anchor)", None),
-    ("phase3_reg_best", "Phase 3: Regularized (WD+DO)", "32x32 SmallCNN, 2500 steps", "phase2_baseline", "batch3_paired_analysis.json"),
+    ("phase3_wd_dropout", "Phase 3: Regularized (WD+DO)", "32x32 SmallCNN, 2500 steps", "phase2_baseline", "batch3_paired_analysis.json"),
     ("phase4_aug_light", "Phase 4a: Light Aug (Crop+Flip)", "32x32 SmallCNN, 2500 steps", "phase2_baseline", "batch3_paired_analysis.json"),
     ("phase4_aug_strong", "Phase 4b: Strong Aug (+Jitter+Cutout)", "32x32 SmallCNN, 2500 steps", "phase2_baseline", "batch3_paired_analysis.json"),
     ("phase5_linear_probe", "Phase 5a: ResNet-18 Linear Probe", "224x224 frozen ResNet-18, 2500 steps", "phase2_baseline (recipe)", "batch4_paired_analysis.json"),
