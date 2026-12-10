@@ -212,7 +212,7 @@ def main() -> None:
                         "n_numeric": n_num,
                         "seed": seed,
                         "test_accuracy": test_acc,
-                        "test_macro_f1": test_f1,
+                        "macro_f1": test_f1,
                         "val_accuracy": val_acc,
                         "train_time_sec": round(time.time() - t0, 4),
                         "steps": 0,
@@ -222,8 +222,9 @@ def main() -> None:
             accs = [r["test_accuracy"] for r in all_rows if r["technique"] == tech and r["n"] == str(nk)]
             print(f"  {tech} n={str(nk):>4}: test_acc = {np.mean(accs):.3f} ± {np.std(accs, ddof=1):.3f}")
 
-    upsert_results_csv(all_rows, RESULTS_CSV)
-    pd.DataFrame(all_rows).to_csv(RESULTS_DIR / "phase8_checkpoint.csv", index=False)
+    df_out = pd.DataFrame(all_rows)
+    upsert_results_csv(df_out, RESULTS_CSV)
+    df_out.to_csv(RESULTS_DIR / "phase8_checkpoint.csv", index=False)
 
     summary = {
         "protocol_exception_note": (
