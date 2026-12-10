@@ -158,7 +158,7 @@ def plot_phase8_curves() -> None:
 
     thresh_path = RESULTS_DIR / "reliability_threshold.json"
     if thresh_path.exists():
-        thresh = json.loads(thresh_path.read_text(encoding="utf-8"))["reliability_threshold"] * 100.0
+        thresh = json.loads(thresh_path.read_text(encoding="utf-8"))["threshold"] * 100.0
         ax.axhline(thresh, color="black", linestyle=":", linewidth=1.5, label=f"Reliability Threshold ({thresh:.2f}%)")
 
     ax.set_xscale("log")
