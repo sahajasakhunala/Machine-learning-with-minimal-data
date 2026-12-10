@@ -50,7 +50,9 @@ def _lookup_paired_row(batch_file: Optional[str], tech: str, ref: str, n_key: st
     comp_key = f"{tech}__vs__{ref_clean}"
     comps = data.get("comparisons", {})
     if comp_key in comps:
-        for r in comps[comp_key].get("rungs", []):
+        entry = comps[comp_key]
+        rungs = entry if isinstance(entry, list) else entry.get("rungs", [])
+        for r in rungs:
             if str(r["n"]) == str(n_key):
                 return r
     return None
