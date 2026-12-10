@@ -180,6 +180,7 @@ def main() -> None:
     print(f"Running Phase 8 on device={device}")
     bundle = build_and_save_splits()
     train_pool, val_data, test_data = _load_or_extract_features(device)
+    global_to_local = {int(g): i for i, g in enumerate(bundle.train_pool_idx.tolist())}
 
     all_rows: List[dict] = []
     for tech in (TECH_PROTONET, TECH_KNN):
@@ -189,8 +190,9 @@ def main() -> None:
             for seed in DEFAULT_SEEDS:
                 t0 = time.time()
                 pos = get_subset_indices(bundle, nk, seed)
-                x_sup = train_pool["x"][pos]
-                y_sup = train_pool["y"][pos]
+                local_pos = [global_to_local[int(g)] for g in pos]
+                x_sup = train_pool["x"][local_pos]
+                y_sup = train_pool["y"][local_pos]
 
                 if tech == TECH_PROTONET:
                     val_acc, _ = _eval_protonet(x_sup, y_sup, val_data["x"], val_data["y"])
