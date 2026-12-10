@@ -41,9 +41,12 @@ def _load_or_extract_features(device: torch.device) -> Tuple[dict, dict, dict]:
 
     bundle = build_and_save_splits()
     print("Extracting & caching frozen ResNet-18 (224x224) features for Phase 8...")
-    feat_train_pool, y_train_pool = extract_resnet18_features(bundle, bundle.train_pool_idx, device)
-    feat_val, y_val = extract_resnet18_features(bundle, bundle.val_idx, device)
-    feat_test, y_test = extract_resnet18_features(bundle, bundle.test_idx, device)
+    feat_train_pool = extract_resnet18_features(bundle.images, bundle.train_pool_idx, device)
+    y_train_pool = torch.from_numpy(bundle.labels[bundle.train_pool_idx]).long()
+    feat_val = extract_resnet18_features(bundle.images, bundle.val_idx, device)
+    y_val = torch.from_numpy(bundle.labels[bundle.val_idx]).long()
+    feat_test = extract_resnet18_features(bundle.images, bundle.test_idx, device)
+    y_test = torch.from_numpy(bundle.labels[bundle.test_idx]).long()
 
     payload = {
         "train_pool": {"x": feat_train_pool, "y": y_train_pool},
